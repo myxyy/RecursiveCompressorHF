@@ -42,6 +42,8 @@ def parse_args():
                    help="recursive / logkv / mamba2 / serial mamba2-logkv / gated mamba2-logkv-gated")
     p.add_argument("--phase-emb", action="store_true",
                    help="logkv: 学習可能位相埋め込み(位置のC進数桁)を有効化")
+    p.add_argument('--compression-query', choices=['last', 'next'], default='last')
+    p.add_argument('--compression-key', choices=['attention', 'mean'], default='attention')
     p.add_argument("--phase-levels", type=int, default=16,
                    help="logkv: 位相埋め込みに使う桁数(周期 C^phase_levels)。訓練で全桁値が"
                         "出現する範囲に制限すると域外でも未学習ベクトルを踏まない")
@@ -99,6 +101,8 @@ def parse_args():
                    help="訓練中の簡易汎化チェック間隔 (0で無効)")
     p.add_argument("--save-interval", type=int, default=10000)
     args = p.parse_args()
+    if args.arch != 'logkv' and (args.compression_query != 'last' or args.compression_key != 'attention'):
+        p.error('compression options require --arch logkv')
     if args.no_level_bias and (args.arch != 'logkv' or args.learnable_decay or args.level_amplify):
         p.error('--no-level-bias requires --arch logkv without --learnable-decay/--level-amplify')
     if args.conv_kernel_size is None:
@@ -184,6 +188,8 @@ def main(task=copying_task):
             v_norm_only=args.v_norm_only,
             self_slot=args.self_slot,
             conv_kernel_size=args.conv_kernel_size,
+            compression_query=args.compression_query,
+            compression_key=args.compression_key,
             pad_token_id=None, bos_token_id=None, eos_token_id=None, **extra,
         )
         model = model_cls(config).to(device)
