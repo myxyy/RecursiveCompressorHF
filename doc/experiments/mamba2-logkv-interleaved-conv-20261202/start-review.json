@@ -1,0 +1,28 @@
+{
+  "copying": {
+    "state": "training",
+    "source_hashes_match": true,
+    "last_metrics": {
+      "step": 100,
+      "loss": 0.9161383509635925,
+      "ema_loss": 1.2026933605858936,
+      "token_acc": 0.116171875,
+      "string_acc": 0.0,
+      "lr": 2.9999999999999997e-05,
+      "elapsed_sec": 34.2
+    }
+  },
+  "selective-copying": {
+    "state": "training",
+    "source_hashes_match": true,
+    "last_metrics": {
+      "step": 100,
+      "loss": 0.016213087365031242,
+      "ema_loss": 1.22257494677362,
+      "token_acc": 0.1171875,
+      "string_acc": 0.0,
+      "lr": 2.9999999999999997e-05,
+      "elapsed_sec": 31.4
+    }
+  }
+}

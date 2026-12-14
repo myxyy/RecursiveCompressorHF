@@ -1,0 +1,83 @@
+{
+  "conv_kernel_size": 4,
+  "state": "complete",
+  "started_unix": 1796193376.2178094,
+  "pid": 78838,
+  "tasks": {
+    "copying": {
+      "state": "complete",
+      "commands": [
+        [
+          "/home/myxy/RecursiveCompressor/.venv/bin/python",
+          "-m",
+          "exp.mamba2_logkv.campaign",
+          "preflight",
+          "--root",
+          "/mnt/raid0/RecursiveCompressor/experiments/mamba2-logkv-interleaved-conv-20261202/copying",
+          "--task",
+          "copying",
+          "--gpu",
+          "0",
+          "--layout",
+          "interleaved",
+          "--conv-kernel-size",
+          "4"
+        ],
+        [
+          "/home/myxy/RecursiveCompressor/.venv/bin/python",
+          "-m",
+          "exp.mamba2_logkv.campaign",
+          "run",
+          "--root",
+          "/mnt/raid0/RecursiveCompressor/experiments/mamba2-logkv-interleaved-conv-20261202/copying",
+          "--task",
+          "copying",
+          "--gpu",
+          "0",
+          "--layout",
+          "interleaved",
+          "--conv-kernel-size",
+          "4"
+        ]
+      ]
+    },
+    "selective-copying": {
+      "state": "complete",
+      "commands": [
+        [
+          "/home/myxy/RecursiveCompressor/.venv/bin/python",
+          "-m",
+          "exp.mamba2_logkv.campaign",
+          "preflight",
+          "--root",
+          "/mnt/raid0/RecursiveCompressor/experiments/mamba2-logkv-interleaved-conv-20261202/selective-copying",
+          "--task",
+          "selective-copying",
+          "--gpu",
+          "1",
+          "--layout",
+          "interleaved",
+          "--conv-kernel-size",
+          "4"
+        ],
+        [
+          "/home/myxy/RecursiveCompressor/.venv/bin/python",
+          "-m",
+          "exp.mamba2_logkv.campaign",
+          "run",
+          "--root",
+          "/mnt/raid0/RecursiveCompressor/experiments/mamba2-logkv-interleaved-conv-20261202/selective-copying",
+          "--task",
+          "selective-copying",
+          "--gpu",
+          "1",
+          "--layout",
+          "interleaved",
+          "--conv-kernel-size",
+          "4"
+        ]
+      ]
+    }
+  },
+  "finished_unix": 1796202353.0346718
+}

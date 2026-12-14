@@ -1,0 +1,12 @@
+{
+  "copying": {
+    "config_matches": true,
+    "parameters": 9221216,
+    "preflight_steps": 300
+  },
+  "selective-copying": {
+    "config_matches": true,
+    "parameters": 9221216,
+    "preflight_steps": 300
+  }
+}

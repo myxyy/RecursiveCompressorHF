@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "cells": 492,
+  "source_files": 64,
+  "jobs": [
+    {
+      "variant": "last-mean-amplify",
+      "task": "copying",
+      "steps": 50000,
+      "best_step": 45600,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "a35c06c78b30c5cadc6c10aedb6a5c0e49269ab5cf2376492ada6b36f9be6ed9",
+          "evaluation_sha256": "c4ae3f561621cd0eda444c1e6bfb25332cf1683f69bebfb50fcbed4125991e0f"
+        },
+        "final": {
+          "weights_sha256": "539f87b12ace634915e789a8ef02f3ae696888da9f5c3c1b9bdd5e95b206da29",
+          "evaluation_sha256": "b9a7fe71912221bf307cfcec83708a0fa330fbdea6a1e432a42d8a30302450c0"
+        }
+      }
+    },
+    {
+      "variant": "last-mean-amplify",
+      "task": "selective-copying",
+      "steps": 50000,
+      "best_step": 47700,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "f0763b1f52dae865a513e2567fd45edfe6d70e45ddb5ed0d25628f7c4a672926",
+          "evaluation_sha256": "d3a8560a69b7fb3027a7131db52558eff5edad4d13b2b850666097c0aa07b70b"
+        },
+        "final": {
+          "weights_sha256": "f5fcdf89d0ad97f997ff4a5a2647a8d07de3cb8edd320f6539d6369c6905c451",
+          "evaluation_sha256": "a5a4350607690a0b6a91cbcdfb29bff5f55d10e5aff9346c30381250c3d0c7ff"
+        }
+      }
+    },
+    {
+      "variant": "next-attention-amplify",
+      "task": "copying",
+      "steps": 50000,
+      "best_step": 47100,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "f32b6acae49739b9f7da527927b62a9f2a93e9a4c8b0d536c4cca13272be6608",
+          "evaluation_sha256": "6d38aa2b99d4aaee1f6b52e7b164012301e97cbe8b45a3a28d1092dea40154c9"
+        },
+        "final": {
+          "weights_sha256": "84ccde47a2c954530afaf95c3532079a1609aa5e3ce30d041142e4c14d18e109",
+          "evaluation_sha256": "6fc92e2c6438e689238dc8c11c3a7b4d907acb6d1c70a3d4ebdc35e044a0db81"
+        }
+      }
+    },
+    {
+      "variant": "next-attention-amplify",
+      "task": "selective-copying",
+      "steps": 50000,
+      "best_step": 48700,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "09277afd736d109538bc9ee166cb3a8e6da6f42970e218fa64c384387e1b6a09",
+          "evaluation_sha256": "f92f39d2990c9a71ced038173bce239adef8e9b65565070f7383d8ab73405a0e"
+        },
+        "final": {
+          "weights_sha256": "6e3d1534299f15369d24e8ddc0644c10c8a5f217f7c5be008dd7a8ffb10230b0",
+          "evaluation_sha256": "ddf9720c5c13360ca92fb876f9b00484be450bfd3aa5d3ff5e15892882eef157"
+        }
+      }
+    },
+    {
+      "variant": "next-mean-decay",
+      "task": "copying",
+      "steps": 50000,
+      "best_step": 46900,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "8843a4fe1accf1054a84608a07d6beb88416f98ccea6f7db1682884a09c7cb45",
+          "evaluation_sha256": "2698a4496d43f6a360604925d7b1f7113c3e6404fdf6be9e2141067296158d01"
+        },
+        "final": {
+          "weights_sha256": "1593fb9ad111802f4727e3e8bf1fc62c74dc15ced290ec4f3ea279cb0535ef59",
+          "evaluation_sha256": "5ff1eb9b737f5d0ca6f6f1f33c26640672dae598be09111da0d3b5d7cec39ce0"
+        }
+      }
+    },
+    {
+      "variant": "next-mean-decay",
+      "task": "selective-copying",
+      "steps": 50000,
+      "best_step": 49000,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "0b7385cf2b1cf46fdc99025118a249e86577a474791d9b3446133e35f52f2375",
+          "evaluation_sha256": "ad9158cd44bde2cc1676084b1121101bcb4dd8453189cb5a53e38a7a2e2fccaa"
+        },
+        "final": {
+          "weights_sha256": "0bfb3689e6d5a48353975a7856f1074ad81f37a3c38325a356866550328eb760",
+          "evaluation_sha256": "8cf829e3c5bfb90d65639796fd67b8a7793697548f33912e84a0a57a5a6bcf39"
+        }
+      }
+    }
+  ],
+  "source_hashes_match": true,
+  "predictions_recounted": true,
+  "reference_targets_match": true,
+  "exactly_one_condition_changed": true,
+  "best_selection_matches_training": true,
+  "started_jst": "2026-11-22T02:05:28.706388+09:00",
+  "finished_jst": "2026-11-22T04:25:42.333810+09:00",
+  "elapsed_seconds": 8413.62742137909
+}

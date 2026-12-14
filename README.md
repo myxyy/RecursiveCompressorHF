@@ -106,6 +106,24 @@ uv run torchrun --standalone --nproc_per_node=6 --module training.train_logkv_pi
 既存モデルから方式を変更する場合は、新しいrun名でpipelineの`--start-checkpoint`と組み合わせます。
 [訓練コマンド・設定の保存と再開・検証方法](doc/logkv-compression-options.md)を参照してください。
 
+### Copying / Selective Copyingの比較実験
+
+全実験は完了し、best/finalの予測・設定・重み・固定ソースを監査済みです。
+各条件1 seedで、過去の標準構成とは実装revisionが異なる点に注意してください。
+
+| 構成 | 評価セル数 | 主な結果・記録 |
+|---|---:|---|
+| next Query・mean Key・増幅 | 164 | [短〜中距離のSelective改善と長距離保持の低下](doc/logkv-next-mean-amplify.md) |
+| 上記の3要素を一つずつ除去 | 492 | [平均Keyを除くと長距離の桁保持が改善](doc/logkv-compression-ablation.md) |
+| next・mean・amplifyをそれぞれ単独で有効化 | 492 | [next単独のCopyingはT131072まで全評価点で完全一致100%](doc/logkv-compression-singletons.md) |
+| `(Mamba2 → LogKV) × 2` | 164 | [Selectiveの中距離改善、一部の桁に偏る長距離保持](doc/mamba2-logkv-interleaved.md) |
+| `(Mamba2 → Conv → LogKV) × 2` | 164 | [Selective T8192でbest173/final73例の完全一致、長距離の偏りとfinalの短距離低下は残存](doc/mamba2-logkv-interleaved-conv.md) |
+
+複合モデルは`--arch mamba2-logkv --hybrid-layout interleaved`で選択します。
+LogKV直前のConvは既定で無効、`--conv-kernel-size 4`で追加できます。
+Mamba2内蔵のConvはどちらの構成でも有効です。重み・大容量成果物はRAIDに保持し、
+リポジトリには実験条件・比較表・グラフ・監査コードと記録を保存しています。
+
 ### テキスト生成
 
 ```bash

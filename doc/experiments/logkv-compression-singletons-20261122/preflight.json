@@ -1,0 +1,79 @@
+{
+  "state": "complete",
+  "suite": "single-only",
+  "started_unix": 1795320827.5112746,
+  "pid": 2869351,
+  "jobs": [
+    {
+      "gpu": 0,
+      "variant": "next-attention-decay",
+      "task": "copying"
+    },
+    {
+      "gpu": 1,
+      "variant": "next-attention-decay",
+      "task": "selective-copying"
+    },
+    {
+      "gpu": 2,
+      "variant": "last-mean-decay",
+      "task": "copying"
+    },
+    {
+      "gpu": 3,
+      "variant": "last-mean-decay",
+      "task": "selective-copying"
+    },
+    {
+      "gpu": 4,
+      "variant": "last-attention-amplify",
+      "task": "copying"
+    },
+    {
+      "gpu": 5,
+      "variant": "last-attention-amplify",
+      "task": "selective-copying"
+    }
+  ],
+  "gpu_limit": 6,
+  "timings": {
+    "next-attention-decay/copying": {
+      "seconds": 43.26944372896105,
+      "steps": 300,
+      "peak_bytes": 12709548544,
+      "gpu": "NVIDIA GeForce RTX 3090"
+    },
+    "next-attention-decay/selective-copying": {
+      "seconds": 41.377848118077964,
+      "steps": 300,
+      "peak_bytes": 12813638144,
+      "gpu": "NVIDIA GeForce RTX 3090"
+    },
+    "last-mean-decay/copying": {
+      "seconds": 45.84433467313647,
+      "steps": 300,
+      "peak_bytes": 12961346048,
+      "gpu": "NVIDIA GeForce RTX 3090"
+    },
+    "last-mean-decay/selective-copying": {
+      "seconds": 43.11740312119946,
+      "steps": 300,
+      "peak_bytes": 13051877888,
+      "gpu": "NVIDIA GeForce RTX 3090"
+    },
+    "last-attention-amplify/copying": {
+      "seconds": 43.934755698777735,
+      "steps": 300,
+      "peak_bytes": 12966711808,
+      "gpu": "NVIDIA GeForce RTX 3090"
+    },
+    "last-attention-amplify/selective-copying": {
+      "seconds": 42.56291196960956,
+      "steps": 300,
+      "peak_bytes": 13057300992,
+      "gpu": "NVIDIA GeForce RTX 3090"
+    }
+  },
+  "estimated_hours": 3.44078633676421,
+  "elapsed_seconds": 60.06867551803589
+}

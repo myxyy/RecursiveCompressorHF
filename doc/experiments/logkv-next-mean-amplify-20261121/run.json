@@ -1,0 +1,9 @@
+{
+  "state": "running",
+  "started_unix": 1795272624.93767,
+  "pid": 2313834,
+  "tasks": [
+    "copying",
+    "selective-copying"
+  ]
+}

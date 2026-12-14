@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "cells": 492,
+  "initial_weights_match": true,
+  "model_task_trainer_source_match_reference": true,
+  "saved_settings_checked": true,
+  "source_hashes_match": true,
+  "predictions_recounted": true,
+  "reference_targets_match": true,
+  "seeds": 1
+}

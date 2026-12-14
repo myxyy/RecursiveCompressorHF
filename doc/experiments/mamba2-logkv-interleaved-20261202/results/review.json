@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "cells": 164,
+  "tasks": {
+    "copying": {
+      "passed": true,
+      "cells": 82,
+      "best_step": 26300,
+      "final_step": 50000,
+      "paired_targets_verified": true,
+      "placements_verified": false,
+      "sources_weights_predictions_verified": true,
+      "source_manifest_sha256": "0ef9fca0b75be6fe701669ea0b809e58b129192dd264ff30ef30150ec96be1e7",
+      "result_sha256": {
+        "best": "f0c9b539a3dbc9ac3321c07bb261deda54c22c23e28c67d036be7047a05f989d",
+        "final": "0c7c12fb9f2e3e85eb2884455c82f70fe7c19a090a7a8c5a1c17347feb8d575d"
+      },
+      "state_formula_verified": true,
+      "logkv_metrics_sha256": "f9f88bf55c076aeb7589967553d792b18d8285d7a61ee814f188cd277b73347d",
+      "serial_metrics_sha256": "bd63398e55702bf6d6bab5e008583f2724a72653bd8471e09a1d4f27d902432a",
+      "mamba_metrics_sha256": "5dc45cebd44ce3a583d54c5da0c96453f9615bc7ef2add776101fddb4b96ca9a",
+      "final_training_metrics": {
+        "step": 50000,
+        "loss": 2.384986601100536e-06,
+        "ema_loss": 2.1914404856313412e-05,
+        "token_acc": 0.99996875,
+        "string_acc": 0.9996875,
+        "lr": 0.0003,
+        "elapsed_sec": 7397.2
+      },
+      "gpu_work": false
+    },
+    "selective-copying": {
+      "passed": true,
+      "cells": 82,
+      "best_step": 49900,
+      "final_step": 50000,
+      "paired_targets_verified": true,
+      "placements_verified": true,
+      "sources_weights_predictions_verified": true,
+      "source_manifest_sha256": "2b48d4452aa429f3a7bbe9fca59f2ad90bb38a45e3f9537599a821c711127805",
+      "result_sha256": {
+        "best": "ee781caacb62cd4bd4784dd8b0edfa76f21fdf18d2a26b86545eb22fcbefc036",
+        "final": "b6254d490163b17ad25d9de10ef4dc8feefcd5010b24781d04625ad8bb913f6a"
+      },
+      "state_formula_verified": true,
+      "logkv_metrics_sha256": "f9f88bf55c076aeb7589967553d792b18d8285d7a61ee814f188cd277b73347d",
+      "serial_metrics_sha256": "43a32a832cfdc1bbc61debd2f16f1a980932bdb77817437cfffc6bf59c0b12e3",
+      "mamba_metrics_sha256": "6e2d3484a2fa742d8bd12e7558fb6fe284748089c1144f4588ad0abbcdc64d04",
+      "final_training_metrics": {
+        "step": 50000,
+        "loss": 1.1563713542273035e-06,
+        "ema_loss": 2.2026130341591872e-07,
+        "token_acc": 1.0,
+        "string_acc": 1.0,
+        "lr": 0.0003,
+        "elapsed_sec": 7588.3
+      },
+      "gpu_work": false
+    }
+  },
+  "finished": "2026-12-02T06:08:36.035679+00:00"
+}

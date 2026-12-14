@@ -1,0 +1,11 @@
+{
+  "state": "complete",
+  "started_unix": 1795272540.9240305,
+  "pid": 2312829,
+  "tasks": [
+    "copying",
+    "selective-copying"
+  ],
+  "estimated_hours": 3.205312407176717,
+  "elapsed_seconds": 50.054298400878906
+}

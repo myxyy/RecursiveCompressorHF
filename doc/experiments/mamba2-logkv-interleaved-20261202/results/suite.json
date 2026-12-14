@@ -1,0 +1,74 @@
+{
+  "state": "complete",
+  "started_unix": 1796183063.591871,
+  "pid": 7574,
+  "tasks": {
+    "copying": {
+      "state": "complete",
+      "commands": [
+        [
+          "/home/myxy/RecursiveCompressor/.venv/bin/python",
+          "-m",
+          "exp.mamba2_logkv.campaign",
+          "preflight",
+          "--root",
+          "/mnt/raid0/RecursiveCompressor/experiments/mamba2-logkv-interleaved-20261202/copying",
+          "--task",
+          "copying",
+          "--gpu",
+          "0",
+          "--layout",
+          "interleaved"
+        ],
+        [
+          "/home/myxy/RecursiveCompressor/.venv/bin/python",
+          "-m",
+          "exp.mamba2_logkv.campaign",
+          "run",
+          "--root",
+          "/mnt/raid0/RecursiveCompressor/experiments/mamba2-logkv-interleaved-20261202/copying",
+          "--task",
+          "copying",
+          "--gpu",
+          "0",
+          "--layout",
+          "interleaved"
+        ]
+      ]
+    },
+    "selective-copying": {
+      "state": "complete",
+      "commands": [
+        [
+          "/home/myxy/RecursiveCompressor/.venv/bin/python",
+          "-m",
+          "exp.mamba2_logkv.campaign",
+          "preflight",
+          "--root",
+          "/mnt/raid0/RecursiveCompressor/experiments/mamba2-logkv-interleaved-20261202/selective-copying",
+          "--task",
+          "selective-copying",
+          "--gpu",
+          "1",
+          "--layout",
+          "interleaved"
+        ],
+        [
+          "/home/myxy/RecursiveCompressor/.venv/bin/python",
+          "-m",
+          "exp.mamba2_logkv.campaign",
+          "run",
+          "--root",
+          "/mnt/raid0/RecursiveCompressor/experiments/mamba2-logkv-interleaved-20261202/selective-copying",
+          "--task",
+          "selective-copying",
+          "--gpu",
+          "1",
+          "--layout",
+          "interleaved"
+        ]
+      ]
+    }
+  },
+  "finished_unix": 1796191568.708815
+}

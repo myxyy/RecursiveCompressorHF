@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "gpu": 0,
+      "variant": "last-mean-amplify",
+      "task": "copying",
+      "first_100_steps_match_preflight": true,
+      "saved_config": {
+        "compression_query": "last",
+        "compression_key": "mean",
+        "level_amplify": true
+      }
+    },
+    {
+      "gpu": 1,
+      "variant": "last-mean-amplify",
+      "task": "selective-copying",
+      "first_100_steps_match_preflight": true,
+      "saved_config": {
+        "compression_query": "last",
+        "compression_key": "mean",
+        "level_amplify": true
+      }
+    },
+    {
+      "gpu": 2,
+      "variant": "next-attention-amplify",
+      "task": "copying",
+      "first_100_steps_match_preflight": true,
+      "saved_config": {
+        "compression_query": "next",
+        "compression_key": "attention",
+        "level_amplify": true
+      }
+    },
+    {
+      "gpu": 3,
+      "variant": "next-attention-amplify",
+      "task": "selective-copying",
+      "first_100_steps_match_preflight": true,
+      "saved_config": {
+        "compression_query": "next",
+        "compression_key": "attention",
+        "level_amplify": true
+      }
+    },
+    {
+      "gpu": 4,
+      "variant": "next-mean-decay",
+      "task": "copying",
+      "first_100_steps_match_preflight": true,
+      "saved_config": {
+        "compression_query": "next",
+        "compression_key": "mean",
+        "level_amplify": false
+      }
+    },
+    {
+      "gpu": 5,
+      "variant": "next-mean-decay",
+      "task": "selective-copying",
+      "first_100_steps_match_preflight": true,
+      "saved_config": {
+        "compression_query": "next",
+        "compression_key": "mean",
+        "level_amplify": false
+      }
+    }
+  ]
+}

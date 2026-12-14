@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "cells": 82,
+  "best_step": 42900,
+  "final_step": 50000,
+  "paired_targets_verified": true,
+  "placements_verified": false,
+  "sources_weights_predictions_verified": true,
+  "source_manifest_sha256": "86729ac8260b451efc6eb8c6cbcc2f574904b5e25840c8326b0a648b94203e5b",
+  "result_sha256": {
+    "best": "b4fef2c92d4e877a563662436a6b1de98e29f0caa7edb7141db869010be817ff",
+    "final": "613ac48ba568164a578e298300e29aab27566553a9470003ff8c071192389c26"
+  },
+  "state_formula_verified": true,
+  "logkv_metrics_sha256": "f9f88bf55c076aeb7589967553d792b18d8285d7a61ee814f188cd277b73347d",
+  "serial_metrics_sha256": "bd63398e55702bf6d6bab5e008583f2724a72653bd8471e09a1d4f27d902432a",
+  "no_conv_metrics_sha256": "c6259b1ce92582384eb833af31e1aa29143627aa50ffd89694c092206b00571b",
+  "mamba_metrics_sha256": "5dc45cebd44ce3a583d54c5da0c96453f9615bc7ef2add776101fddb4b96ca9a",
+  "final_training_metrics": {
+    "step": 50000,
+    "loss": 2.661844291651505e-07,
+    "ema_loss": 4.836059937151035e-07,
+    "token_acc": 1.0,
+    "string_acc": 1.0,
+    "lr": 0.0003,
+    "elapsed_sec": 7795.3
+  },
+  "gpu_work": false
+}

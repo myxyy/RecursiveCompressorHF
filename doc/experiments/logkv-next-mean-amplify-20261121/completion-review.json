@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "source_files": 55,
+  "cells": 164,
+  "source_and_analysis_code_hashes_match": true,
+  "tasks": {
+    "copying": {
+      "steps": 50000,
+      "best": {
+        "step": 37000,
+        "string_acc": 1.0,
+        "token_acc": 1.0,
+        "ema_loss": 2.1170148195775455e-07
+      },
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "b21555bd5beb92e4c36e6dd05062605d7f4b1c48c4bcc1d1ffcd42ec56a22f82",
+          "evaluation_sha256": "3d3c4d2f65c73f077ceb743b6cfec5ecbcee6098e4563fa21ee2ea190d258b37"
+        },
+        "final": {
+          "weights_sha256": "fe439686f980d55451d9492512ceeadcd1b97ba91e2723d68326bc7013d95183",
+          "evaluation_sha256": "1dd670bd7bec42e8b25e0190c6c7651e66c4d1541a7d385bc0dbacfca3fe10bb"
+        }
+      }
+    },
+    "selective-copying": {
+      "steps": 50000,
+      "best": {
+        "step": 47300,
+        "string_acc": 0.97765625,
+        "token_acc": 0.997390625,
+        "ema_loss": 0.00019429139904001934
+      },
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "e69fccfeb0817094179881472e4797fa3cda99541278723c820729bba32c21e8",
+          "evaluation_sha256": "26ad7cc2b7fa0ad7c512e4fe40169469cbc86b92c4be1731e3ec8d45e93ec487"
+        },
+        "final": {
+          "weights_sha256": "a12a0abee625223e5e1e32070cef64bbd45226503225997081af5c3c1141b1a7",
+          "evaluation_sha256": "e9f1f5ca0f4edbaf8e2393d97a6a5caa243647c1e0140ec88e1c85254a0b722d"
+        }
+      }
+    }
+  },
+  "started_unix": 1795272624.93767,
+  "elapsed_seconds": 7280.3122408390045
+}

@@ -1,0 +1,28 @@
+{
+  "copying": {
+    "passed": true,
+    "changed_fields": {
+      "num_params": [
+        9221216,
+        9227360
+      ],
+      "conv_kernel_size": [
+        0,
+        4
+      ]
+    }
+  },
+  "selective-copying": {
+    "passed": true,
+    "changed_fields": {
+      "num_params": [
+        9221216,
+        9227360
+      ],
+      "conv_kernel_size": [
+        0,
+        4
+      ]
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "files": {
+    "baseline-metrics.json": "f9f88bf55c076aeb7589967553d792b18d8285d7a61ee814f188cd277b73347d",
+    "initial_model/generation_config.json": "2e11517fc619af7814da10e9f7c6d013af9c528683c6d0c701b8e13025320914",
+    "initial_model/model.safetensors": "67eda48099dab1a373190ef0e0a947b316eed15ee82f4daaf50ecb3afbef520e",
+    "initial_model/config.json": "07cb1d29f5fc44cca5c188fb9742aa7b7e576be88a2b620cb4a5526a72a831d0",
+    "source/uv.lock": "d98cda8ae75c53bd11603d7ea97b556b292776125c77aafd2866c37c1cfc14e0",
+    "source/pyproject.toml": "5126e2393503d1fb26c9371cb4f3387ef85349b72dbee0558306d9e5a26a68eb",
+    "source/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/exp/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/models/logkv/configuration.py": "ece2a226c7d7a3e2462e7cc75f95db8f25120eaf264d64ba2b0429f169fc1ad1",
+    "source/models/logkv/pipeline.py": "78d7a9865c4bced570734015641a23d28212a018a0771ea108ae99739ea5a2ee",
+    "source/models/logkv/attention.py": "4cb61c21c1a5e158bdaf0b95895f5f1bbd4bdb00222d3c0b16c0b11a0ddab671",
+    "source/models/logkv/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/models/logkv/modeling.py": "c9f3eb532fd4005785e25c878d15a09f565314fe9b4a833205b5a5b9670a4007",
+    "source/models/mamba2_logkv/configuration.py": "73561d5e9668bcf25570fadef2e9e7781b4f94cf5e149bc1add66e1cad8de26d",
+    "source/models/mamba2_logkv/__init__.py": "3a7fdf06f6cc1fa0e27c18577eab1a15dac2880f63128433d926a78490f835c5",
+    "source/models/mamba2_logkv/modeling.py": "74578c688ae98f6e90b03cf781426219c0ddeeab53ee422daba1bf8b833a2936",
+    "source/models/recursive_compressor/configuration.py": "e74eae2220420d2f6da1c014921df1a2ed3d014a876e8eeab2c21d7d45fe1611",
+    "source/models/recursive_compressor/pipeline.py": "b153875bc8ac56753ca0dcb2828b91cca86a444edebc382554ec7160125f5245",
+    "source/models/recursive_compressor/attention.py": "848369c347e223afc3f4cab4ce39d2583c3efbf897b9a88a036cbf507007c74c",
+    "source/models/recursive_compressor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/models/recursive_compressor/modeling.py": "273ed5d384cf47bea41f0fd38c6ac956d7c58206c783715ebc66fb655a40f3d6",
+    "source/models/mamba2/configuration.py": "8dbe1d6d36ab202ef04b0587b692b76eb2a6727b948989a3e71401407f5bfc5e",
+    "source/models/mamba2/__init__.py": "98accfc0c0db2a9e9a71f55689ae454efc20d4804fa218e8d6cec6d62941b4dd",
+    "source/models/mamba2/modeling.py": "0cef60cd75a86ea28b0ce716a53364b248fc1ea4e0c3061e172dec5ff63cf9dd",
+    "source/models/mamba2/streaming.py": "9d57c7cf2cee91332a12f7448fd0aa57c913db38f5e8300d0af645bc02ba18b6",
+    "source/models/mamba2_logkv_gated/configuration.py": "52c0910f93a11f88389256ffe3f0b14c0d24951f014464e4f80bbf6983b84752",
+    "source/models/mamba2_logkv_gated/__init__.py": "53d2b4f6e3bfdd542f414924891d80f2453153f034aec373f4dc9b8686a7e8ca",
+    "source/models/mamba2_logkv_gated/modeling.py": "4667669a39f86eea12374c6923d4537989b0b153a73e2dfbe27f6a28da741a08",
+    "source/exp/copying/train.py": "865c93c64fe2e1c2dfa2510b91c156bdf734d2afd9f3b30c8a67202a0b1e06f4",
+    "source/exp/copying/evaluate.py": "4135ee9ae91f02f01dde08dad35f2768feccac7af8c710f1e84f4f4d16bc588e",
+    "source/exp/copying/compression_ablation.py": "86ce57b86ddf788cf9e6c1189ec01ee20a242d300cb6e5fc941cb25e3078bf3d",
+    "source/exp/copying/test_runners.py": "bfe97fa4552ac79c8a78f0d6d0f4069852b505cb358a4fff9801c1141efb0d1c",
+    "source/exp/copying/summarize_compression.py": "5a963cd9fc44608b8e32b10400c86f2acc6f6b6aee6929e7f9393069c132a475",
+    "source/exp/copying/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/exp/copying/test_compression_ablation.py": "0ddb60aba61b2d5ce81623bf9ebde410f34988771b6e9a37ee74be2e3afb551b",
+    "source/exp/copying/compression_campaign.py": "a5aff68106bdffb6aca34e7e8d4939894f9757f5506a3818341b17c23e2c6fad",
+    "source/exp/copying/task.py": "03b87b7f8085cbb4575a92f401fb3f7ba9f40ac07b5b80952d3c1a5d5a75fbc4",
+    "source/exp/copying/test_task.py": "4bdb46cdf8db053610e3491594711e40d852ef7d0ae8584f6b0db199446faf3e",
+    "source/exp/mamba2_copying/evaluate.py": "96b1ab572cc9a050ab37251758084f89a0b3bc1dc514303aae35702b7438ba05",
+    "source/exp/mamba2_copying/__init__.py": "799dc1087f9bd578e585f0a2916a5d339b605e30ede2b24b85cf0ca7e3a83420",
+    "source/exp/mamba2_copying/campaign.py": "01576af099ba97823790e9e1e88f3fea91d06b5bcdf371d6a5fc1762e0cc144b",
+    "source/exp/mamba2_logkv/evaluate.py": "fcc2a75f40a14e4135e16195b88c18fda3fe515d07912f824d0fc706847ebe1f",
+    "source/exp/mamba2_logkv/__init__.py": "62ffca161576e8a4b95a0204f15cd9bf2c844bba3cebe552efa7ca6122aa9c81",
+    "source/exp/mamba2_logkv/campaign.py": "74f8c90383cfa596e309e4294e4e477cb846d2280d444afcf0f0b2f8e51fe1de",
+    "source/exp/selective_copying/train.py": "71cab491916ac4e25a0fc8b316286855ed791ebc61aede75c07f0be4b789e77e",
+    "source/exp/selective_copying/evaluate.py": "024812b0406240d3f362a73fea9a3338d2e784b745f309cff79b250c59a23e67",
+    "source/exp/selective_copying/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/exp/selective_copying/test_selective_task.py": "aaa882819877b95444ce5db2138f3e2a4180a2e48c096a16b57201858323a20b",
+    "source/exp/selective_copying/task.py": "ed263c064196b82da32bb138717b4ea3892ff8eebe3a02b4b797790267cf1d05",
+    "source/exp/mamba2_logkv_gated/evaluate.py": "d66cf1857c8cdbd439baeab442c3634e406eeee2af1cf87578c5810d0dfcc102",
+    "source/exp/mamba2_logkv_gated/__init__.py": "e0b09979ef8401427bfc32bdbace02c1ff7655ec2eefe765110ca8b194e573f9",
+    "source/exp/mamba2_logkv_gated/campaign.py": "0a9a69cf395e8f1ba3cc05a5343f634b2a384907e0ced6e92cce6a250fb4a3c1",
+    "source/exp/variable_memory/train.py": "c11be156303427c406eecc1cc01233d8bdc6dcfece0c620f03a2203c955909a8",
+    "source/exp/variable_memory/evaluate.py": "e4fdb6810272854c02818689513b292045a6f2a815cf63d2918499f75e14e897",
+    "source/exp/variable_memory/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/exp/variable_memory/common.py": "b77b60badcb55eba98a3e3567ee2860be017c3838c85d6f96b1a634751147942",
+    "source/exp/variable_memory/task.py": "53d2a7cefec5cc746a8056c0412cc69376cd85c438debd3696298b3a67224ea5",
+    "source/exp/variable_memory/test_study.py": "ca76a12a24bfee81f02a36cd2cddc3eaf68172b23aea5ea9fd297ec63cc27658",
+    "reference/copying/run_config.json": "a0e79df2c73f49fa8cbc613d602e7ee9cc649ea8e5cac83c56995be2d569abc8",
+    "reference/copying/best.json": "3d3c4d2f65c73f077ceb743b6cfec5ecbcee6098e4563fa21ee2ea190d258b37",
+    "reference/copying/final.json": "1dd670bd7bec42e8b25e0190c6c7651e66c4d1541a7d385bc0dbacfca3fe10bb",
+    "reference/selective-copying/run_config.json": "a0e79df2c73f49fa8cbc613d602e7ee9cc649ea8e5cac83c56995be2d569abc8",
+    "reference/selective-copying/best.json": "26ad7cc2b7fa0ad7c512e4fe40169469cbc86b92c4be1731e3ec8d45e93ec487",
+    "reference/selective-copying/final.json": "e9f1f5ca0f4edbaf8e2393d97a6a5caa243647c1e0140ec88e1c85254a0b722d"
+  },
+  "base_commit": "72903fa6227385494156bb71307e8e103c4be875",
+  "initial_source": "/mnt/raid0/RecursiveCompressor/experiments/logkv-causal-conv-20260914/initial_model",
+  "prepared_at": "2026-11-21T17:03:56.492042+00:00",
+  "reference": "/mnt/raid0/RecursiveCompressor/experiments/logkv-next-mean-amplify-20261121",
+  "same_model_task_and_trainer_source": true,
+  "variants": {
+    "last-mean-amplify": {
+      "compression_query": "last",
+      "compression_key": "mean",
+      "level_amplify": true
+    },
+    "next-attention-amplify": {
+      "compression_query": "next",
+      "compression_key": "attention",
+      "level_amplify": true
+    },
+    "next-mean-decay": {
+      "compression_query": "next",
+      "compression_key": "mean",
+      "level_amplify": false
+    }
+  },
+  "gpu_jobs": [
+    {
+      "gpu": 0,
+      "variant": "last-mean-amplify",
+      "task": "copying"
+    },
+    {
+      "gpu": 1,
+      "variant": "last-mean-amplify",
+      "task": "selective-copying"
+    },
+    {
+      "gpu": 2,
+      "variant": "next-attention-amplify",
+      "task": "copying"
+    },
+    {
+      "gpu": 3,
+      "variant": "next-attention-amplify",
+      "task": "selective-copying"
+    },
+    {
+      "gpu": 4,
+      "variant": "next-mean-decay",
+      "task": "copying"
+    },
+    {
+      "gpu": 5,
+      "variant": "next-mean-decay",
+      "task": "selective-copying"
+    }
+  ]
+}

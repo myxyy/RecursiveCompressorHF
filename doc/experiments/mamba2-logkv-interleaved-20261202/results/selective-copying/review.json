@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "cells": 82,
+  "best_step": 49900,
+  "final_step": 50000,
+  "paired_targets_verified": true,
+  "placements_verified": true,
+  "sources_weights_predictions_verified": true,
+  "source_manifest_sha256": "2b48d4452aa429f3a7bbe9fca59f2ad90bb38a45e3f9537599a821c711127805",
+  "result_sha256": {
+    "best": "ee781caacb62cd4bd4784dd8b0edfa76f21fdf18d2a26b86545eb22fcbefc036",
+    "final": "b6254d490163b17ad25d9de10ef4dc8feefcd5010b24781d04625ad8bb913f6a"
+  },
+  "state_formula_verified": true,
+  "logkv_metrics_sha256": "f9f88bf55c076aeb7589967553d792b18d8285d7a61ee814f188cd277b73347d",
+  "serial_metrics_sha256": "43a32a832cfdc1bbc61debd2f16f1a980932bdb77817437cfffc6bf59c0b12e3",
+  "mamba_metrics_sha256": "6e2d3484a2fa742d8bd12e7558fb6fe284748089c1144f4588ad0abbcdc64d04",
+  "final_training_metrics": {
+    "step": 50000,
+    "loss": 1.1563713542273035e-06,
+    "ema_loss": 2.2026130341591872e-07,
+    "token_acc": 1.0,
+    "string_acc": 1.0,
+    "lr": 0.0003,
+    "elapsed_sec": 7588.3
+  },
+  "gpu_work": false
+}

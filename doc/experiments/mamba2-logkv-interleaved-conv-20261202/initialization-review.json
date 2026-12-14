@@ -1,0 +1,19 @@
+{
+  "previous_frozen_source": {
+    "shared_initial_sha256": "9fab99fb492778db00c9aaf11bb9f4381918c8ff64873421ac8c4d9f62b80121",
+    "parameters": 9221216,
+    "rng_sha256": "bb0d1c4d750b6b7397b8df60564b58f3d3b3f4cda191ee884348647f2d3f425e"
+  },
+  "current_no_conv": {
+    "shared_initial_sha256": "9fab99fb492778db00c9aaf11bb9f4381918c8ff64873421ac8c4d9f62b80121",
+    "parameters": 9221216,
+    "rng_sha256": "bb0d1c4d750b6b7397b8df60564b58f3d3b3f4cda191ee884348647f2d3f425e"
+  },
+  "current_with_conv": {
+    "shared_initial_sha256": "9fab99fb492778db00c9aaf11bb9f4381918c8ff64873421ac8c4d9f62b80121",
+    "parameters": 9227360,
+    "rng_sha256": "bb0d1c4d750b6b7397b8df60564b58f3d3b3f4cda191ee884348647f2d3f425e"
+  },
+  "passed": true,
+  "method": "Reconstruct seed0 initialization using previous frozen source and current source; exclude added causal_conv parameters from shared hash."
+}

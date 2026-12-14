@@ -1,0 +1,40 @@
+{
+  "state": "complete",
+  "suite": "single-only",
+  "started_unix": 1795320900.1764467,
+  "pid": 2870310,
+  "jobs": [
+    {
+      "gpu": 0,
+      "variant": "next-attention-decay",
+      "task": "copying"
+    },
+    {
+      "gpu": 1,
+      "variant": "next-attention-decay",
+      "task": "selective-copying"
+    },
+    {
+      "gpu": 2,
+      "variant": "last-mean-decay",
+      "task": "copying"
+    },
+    {
+      "gpu": 3,
+      "variant": "last-mean-decay",
+      "task": "selective-copying"
+    },
+    {
+      "gpu": 4,
+      "variant": "last-attention-amplify",
+      "task": "copying"
+    },
+    {
+      "gpu": 5,
+      "variant": "last-attention-amplify",
+      "task": "selective-copying"
+    }
+  ],
+  "gpu_limit": 6,
+  "elapsed_seconds": 8353.757441282272
+}

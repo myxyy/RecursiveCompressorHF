@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "cells": 492,
+  "combined_cells": 1312,
+  "combined_sources_match": true,
+  "source_files": 65,
+  "jobs": [
+    {
+      "variant": "next-attention-decay",
+      "task": "copying",
+      "steps": 50000,
+      "best_step": 36700,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "dd1cf3a5dbc3efa5d10b5ca0923ee688c08cb7414af79ea875e39646877fcbfe",
+          "evaluation_sha256": "39e873107cfd2e26df588f59b21061317245ad21f6ba2db5f6100629d5f12cc0"
+        },
+        "final": {
+          "weights_sha256": "ae6d59342400a33f084bf65c6907e65c843667cd4f678fda17c71014cb8aa7ea",
+          "evaluation_sha256": "c1791dfbbcc4dd998bf74ad4fe187ea9763318339872997554e0c365391b58f1"
+        }
+      }
+    },
+    {
+      "variant": "next-attention-decay",
+      "task": "selective-copying",
+      "steps": 50000,
+      "best_step": 49000,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "f5ea231ac7ae1458710af487e206e8f57199a208d63da0058c337976420d2112",
+          "evaluation_sha256": "c592c67a2b2e3d98d2bf593dd52f93508069a0641bae4d021b2bc044a9a23534"
+        },
+        "final": {
+          "weights_sha256": "4846f8bef6bca8ecfb5d4a6a61d4b1b7c424ef28088daa9d5bbd3ba2c7ceacb0",
+          "evaluation_sha256": "1d5126a04b2eeb785a81a8455eff1571290a4cf66959eb0ae694cbc182bad14f"
+        }
+      }
+    },
+    {
+      "variant": "last-mean-decay",
+      "task": "copying",
+      "steps": 50000,
+      "best_step": 49700,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "a1f367ac93c7570b3a24e638ac971895967e7618b323aaae5504492693032974",
+          "evaluation_sha256": "5b05df665dd211df4a46a9308ab834a4d7244efd3d8ef5fcf975fabd01d5e403"
+        },
+        "final": {
+          "weights_sha256": "08e4b276d91812230cfabaa2178404df03c3f2f5e9f6e1e28b7da568deb97f1a",
+          "evaluation_sha256": "3f340979c20d8977f101c88d0c54ec05536fe7898849a14e5df34f2450c2b5ed"
+        }
+      }
+    },
+    {
+      "variant": "last-mean-decay",
+      "task": "selective-copying",
+      "steps": 50000,
+      "best_step": 49000,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "7353422c21ee7536d0849018ad3f8f8e5d2854d3e8133eb1849075f7e01ffd19",
+          "evaluation_sha256": "3b34a4982368fca5c0c85b547b15126ebdf8139ce330b7c003257b8940bdf997"
+        },
+        "final": {
+          "weights_sha256": "8d5eff28f91c3fd8471b6489270f12c23361105e4fd99fd0d139109fc5a92f52",
+          "evaluation_sha256": "50c1a9721f313743a852277d3447c41ddc83e79236313b5b972b73db9894105f"
+        }
+      }
+    },
+    {
+      "variant": "last-attention-amplify",
+      "task": "copying",
+      "steps": 50000,
+      "best_step": 14100,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "442c09c08867bc113226caeedf92d476e95a6ff682dd0dad17603230d176ff5c",
+          "evaluation_sha256": "6ac1e540d5888fd24fe57bc00b033adda79a1c452a2da96383d7b8750b686ae9"
+        },
+        "final": {
+          "weights_sha256": "94dd8ab6eaddda7246bec7f99d9c58f66751844f62c0a0a82075ad406ec76f88",
+          "evaluation_sha256": "ef1248a792a60d5917b436622a682544c81a414ba1ff54d21d261c813b7b6188"
+        }
+      }
+    },
+    {
+      "variant": "last-attention-amplify",
+      "task": "selective-copying",
+      "steps": 50000,
+      "best_step": 48700,
+      "checkpoints": {
+        "best": {
+          "weights_sha256": "f0794d35b39c3495f2805ad34364c5e8657621d8863509746b2c622319cb155d",
+          "evaluation_sha256": "8c451cf901a574c83cc1cbeb356062fc35744ee2cb0d03298377d3611459850c"
+        },
+        "final": {
+          "weights_sha256": "31cc8b20eeabb114dad6c48dd2e7aed1b4e9bd5d6edd5b7203f7cbb095ec989c",
+          "evaluation_sha256": "195b7f60da5390c32e3cc1c2a38da408a43810b6e3303b7cc30231365375a650"
+        }
+      }
+    }
+  ],
+  "source_hashes_match": true,
+  "predictions_recounted": true,
+  "reference_targets_match": true,
+  "exactly_one_standard_condition_changed": true,
+  "best_selection_matches_training": true,
+  "started_jst": "2026-11-22T13:15:00.176447+09:00",
+  "finished_jst": "2026-11-22T15:34:13.933888+09:00",
+  "elapsed_seconds": 8353.757441282272
+}
