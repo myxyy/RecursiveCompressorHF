@@ -39,7 +39,7 @@ def parse_args():
     p = argparse.ArgumentParser(description="Copy task training")
     p.add_argument("--run-name", type=str, required=True)
     p.add_argument("--arch", choices=["recursive", "logkv", "mamba2", "mamba2-logkv", "mamba2-logkv-gated"], default="recursive",
-                   help="recursive / logkv / mamba2 / serial mamba2-logkv / gated mamba2-logkv-gated")
+                   help="recursive / logkv / mamba2 / serial/interleaved mamba2-logkv / gated mamba2-logkv-gated")
     p.add_argument("--phase-emb", action="store_true",
                    help="logkv: 学習可能位相埋め込み(位置のC進数桁)を有効化")
     p.add_argument('--compression-query', choices=['last', 'next'], default='last')
@@ -62,7 +62,7 @@ def parse_args():
     p.add_argument("--self-slot", action=argparse.BooleanOptionalAction, default=True,
                    help="クエリ自身のトークンのk/vを1スロット追加 (通常のcausal maskと同じ意味論)")
     p.add_argument("--conv-kernel-size", type=int, default=None,
-                   help="LogKVのcausal convolution幅（既定4、直列mamba2-logkvのみ既定0）")
+                   help="LogKVのcausal convolution幅（既定4、mamba2-logkvは既定0）")
     p.add_argument("--max-t", type=int, default=2028,
                    help="訓練時のTの上限 (T ~ U[1, max_t]、系列長は T+20)")
     p.add_argument("--steps", type=int, default=50000)
@@ -80,9 +80,10 @@ def parse_args():
     p.add_argument("--chunk-size", type=int, default=4)
     p.add_argument("--compress-size", type=int, default=1)
     p.add_argument("--retrieve-size", type=int, default=4)
+    p.add_argument("--hybrid-layout", choices=["serial", "interleaved"], default="serial")
     p.add_argument("--mamba-d-state", type=int, default=128)
     p.add_argument("--mamba-num-layers", type=int, default=2,
-                   help="mamba2-logkv: prefix Mamba-2 layers; --num-layers sets LogKV layers")
+                   help="mamba2-logkv: Mamba-2 count; interleaved requires equal --num-layers")
     p.add_argument("--mamba-d-conv", type=int, default=4)
     p.add_argument("--mamba-expand", type=int, default=2)
     p.add_argument("--mamba-headdim", type=int, default=64)
@@ -101,6 +102,8 @@ def parse_args():
                    help="訓練中の簡易汎化チェック間隔 (0で無効)")
     p.add_argument("--save-interval", type=int, default=10000)
     args = p.parse_args()
+    if args.hybrid_layout != 'serial' and args.arch != 'mamba2-logkv':
+        p.error('--hybrid-layout interleaved requires --arch mamba2-logkv')
     if args.arch != 'logkv' and (args.compression_query != 'last' or args.compression_key != 'attention'):
         p.error('compression options require --arch logkv')
     if args.no_level_bias and (args.arch != 'logkv' or args.learnable_decay or args.level_amplify):
@@ -201,7 +204,7 @@ def main(task=copying_task):
             from models.mamba2_logkv.configuration import Mamba2LogKVConfig
             from models.mamba2_logkv.modeling import Mamba2LogKVLM
             config_cls, model_cls = Mamba2LogKVConfig, Mamba2LogKVLM
-            extra = dict(num_logkv_layers=args.num_layers, num_heads=args.num_heads,
+            extra = dict(hybrid_layout=args.hybrid_layout, num_logkv_layers=args.num_layers, num_heads=args.num_heads,
                          d_ff=args.d_ff, chunk_size=args.chunk_size,
                          conv_kernel_size=args.conv_kernel_size, phase_emb=args.phase_emb,
                          phase_levels=args.phase_levels, learnable_decay=args.learnable_decay,

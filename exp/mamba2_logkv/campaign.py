@@ -66,10 +66,10 @@ def execute(command, log, cwd, env, deadline):
         raise RuntimeError(f'Child exited {code}; inspect {log}')
 
 
-def train_command(name, steps, task='copying'):
+def train_command(name, steps, task='copying', layout='serial', conv_kernel_size=0):
     module = 'exp.copying.train' if task == 'copying' else 'exp.selective_copying.train'
     return [sys.executable,'-m',module,'--arch','mamba2-logkv','--run-name',name,
-            '--d-model','512','--num-layers','2','--mamba-num-layers','2','--conv-kernel-size','0','--mamba-d-state','128',
+            '--hybrid-layout',layout,'--d-model','512','--num-layers','2','--mamba-num-layers','2','--conv-kernel-size',str(conv_kernel_size),'--mamba-d-state','128',
             '--mamba-headdim','64','--mamba-d-conv','4','--mamba-expand','2',
             '--mamba-scan-chunk-size','256','--max-t','2028','--t-dist','loguniform',
             '--steps',str(steps),'--batch-size','64','--grad-accum','1','--lr','0.0003',
@@ -83,6 +83,8 @@ def main():
     signal.signal(signal.SIGTERM, stop)
     p=argparse.ArgumentParser()
     p.add_argument('mode',choices=['preflight','run'])
+    p.add_argument('--conv-kernel-size', type=int, choices=[0, 4], default=0)
+    p.add_argument('--layout', choices=['serial', 'interleaved'], default='serial')
     p.add_argument('--root',type=Path,required=True)
     p.add_argument('--task',choices=['copying','selective-copying'],default='copying')
     p.add_argument('--gpu',type=int,choices=range(6),default=0)
@@ -95,7 +97,7 @@ def main():
         if record.exists() or (root/'exp'/args.task/'preflight').exists():
             raise FileExistsError('Use a fresh campaign root for a new preflight')
         start=time.time()
-        info=dict(task=args.task,gpu=args.gpu,started=stamp(),started_unix=start,deadline_unix=start+7*3600,
+        info=dict(conv_kernel_size=args.conv_kernel_size,layout=args.layout,task=args.task,gpu=args.gpu,started=stamp(),started_unix=start,deadline_unix=start+7*3600,
                   source=hashes(REPO),base_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=REPO,text=True).strip())
         info['allocator'] = env['PYTORCH_ALLOC_CONF']
         info['packages'] = {name:importlib.metadata.version(name) for name in
@@ -108,7 +110,7 @@ def main():
             str(path):hashlib.sha256(upstream.locate_file(path).read_bytes()).hexdigest()
             for path in upstream.files if str(path).endswith('.py')
         }
-        command=train_command('preflight',300,args.task)
+        command=train_command('preflight',300,args.task,args.layout,args.conv_kernel_size)
         execute(command,root/'preflight-train.log',REPO,env,info['deadline_unix'])
         records=[json.loads(line) for line in (root/'exp'/args.task/'preflight/train_log.jsonl').read_text().splitlines()]
         seconds_per_step=(records[-1]['elapsed_sec']-records[0]['elapsed_sec'])/200
@@ -128,6 +130,10 @@ def main():
         print(json.dumps(info,indent=2),flush=True)
         return
     info=json.loads(record.read_text())
+    if info.get('conv_kernel_size', 0) != args.conv_kernel_size:
+        raise ValueError('Conv kernel differs from preflight')
+    if info.get('layout', 'serial') != args.layout:
+        raise ValueError('Layout differs from preflight')
     if info['gpu'] != args.gpu:
         raise ValueError('GPU differs from preflight')
     if info.get('task','copying') != args.task:
@@ -147,7 +153,7 @@ def main():
         dest.parent.mkdir(parents=True,exist_ok=True)
         shutil.copy2(REPO/name,dest)
     status=dict(state='training',task=args.task,started=stamp(),pid=os.getpid(),gpus=[args.gpu],
-                preflight=info,train_command=train_command('hybrid',50000,args.task))
+                preflight=info,train_command=train_command('hybrid',50000,args.task,args.layout,args.conv_kernel_size))
     write(status_path,status)
     try:
         execute(status['train_command'],root/'train.log',snapshot,env,info['deadline_unix'])

@@ -53,7 +53,11 @@ def evaluate(model_dir, samples=256, max_exp=17, task=copying_task):
                 predicted.extend(logits.argmax(-1).tolist())
                 margins.extend((correct-wrong).tolist())
                 state_bytes = sum(t.numel()*t.element_size() for t in state_tensors(hidden))//b
-                for levels, total in hidden['logkv']:
+                for layer_state in hidden['logkv']:
+                    if model.config.conv_kernel_size:
+                        conv_cache, layer_state = layer_state
+                        assert conv_cache.shape == (b, model.config.conv_kernel_size - 1, model.config.d_model)
+                    levels, total = layer_state
                     assert total == ids.shape[1]
                     digits, n = 0, total
                     while n:
