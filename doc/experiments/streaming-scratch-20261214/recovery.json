@@ -1,0 +1,1542 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "task": "pcfg",
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": null,
+          "tokens_until_valid_end": null,
+          "control_first_valid_end": 17052,
+          "censored": true
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": null,
+          "tokens_until_valid_end": null,
+          "control_first_valid_end": 19872,
+          "censored": true
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": null,
+          "tokens_until_valid_end": null,
+          "control_first_valid_end": null,
+          "censored": true
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": null,
+          "tokens_until_valid_end": null,
+          "control_first_valid_end": null,
+          "censored": true
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": null,
+          "tokens_until_valid_end": null,
+          "control_first_valid_end": 4994,
+          "censored": true
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 48356,
+          "tokens_until_valid_end": 44260,
+          "control_first_valid_end": 62216,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": null,
+          "tokens_until_valid_end": null,
+          "control_first_valid_end": null,
+          "censored": true
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 9237,
+          "tokens_until_valid_end": 5141,
+          "control_first_valid_end": 16157,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 10486,
+          "tokens_until_valid_end": 6390,
+          "control_first_valid_end": 5341,
+          "censored": false
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 10633,
+          "tokens_until_valid_end": 6537,
+          "control_first_valid_end": 10665,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 10826,
+          "tokens_until_valid_end": 6730,
+          "control_first_valid_end": 10826,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 10594,
+          "tokens_until_valid_end": 6498,
+          "control_first_valid_end": 10924,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 9461,
+          "tokens_until_valid_end": 5365,
+          "control_first_valid_end": 4187,
+          "censored": false
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 9959,
+          "tokens_until_valid_end": 5863,
+          "control_first_valid_end": 9971,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4555,
+          "tokens_until_valid_end": 459,
+          "control_first_valid_end": 5170,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4156,
+          "tokens_until_valid_end": 60,
+          "control_first_valid_end": 6043,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": null,
+          "tokens_until_valid_end": null,
+          "control_first_valid_end": 35938,
+          "censored": true
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 58395,
+          "tokens_until_valid_end": 54299,
+          "control_first_valid_end": null,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 5131,
+          "tokens_until_valid_end": 1035,
+          "control_first_valid_end": 35567,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 35655,
+          "tokens_until_valid_end": 31559,
+          "control_first_valid_end": 35655,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": null,
+          "tokens_until_valid_end": null,
+          "control_first_valid_end": 35938,
+          "censored": true
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 58395,
+          "tokens_until_valid_end": 54299,
+          "control_first_valid_end": null,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 5131,
+          "tokens_until_valid_end": 1035,
+          "control_first_valid_end": 35567,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 35655,
+          "tokens_until_valid_end": 31559,
+          "control_first_valid_end": 35655,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4166,
+          "tokens_until_valid_end": 70,
+          "control_first_valid_end": 4187,
+          "censored": false
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4318,
+          "tokens_until_valid_end": 222,
+          "control_first_valid_end": 4296,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4309,
+          "tokens_until_valid_end": 213,
+          "control_first_valid_end": 4309,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4394,
+          "tokens_until_valid_end": 298,
+          "control_first_valid_end": 4172,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4166,
+          "tokens_until_valid_end": 70,
+          "control_first_valid_end": 4187,
+          "censored": false
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4318,
+          "tokens_until_valid_end": 222,
+          "control_first_valid_end": 4296,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4309,
+          "tokens_until_valid_end": 213,
+          "control_first_valid_end": 4309,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4394,
+          "tokens_until_valid_end": 298,
+          "control_first_valid_end": 4172,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4184,
+          "tokens_until_valid_end": 88,
+          "control_first_valid_end": 4129,
+          "censored": false
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4745,
+          "tokens_until_valid_end": 649,
+          "control_first_valid_end": 5086,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4309,
+          "tokens_until_valid_end": 213,
+          "control_first_valid_end": 4233,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4649,
+          "tokens_until_valid_end": 553,
+          "control_first_valid_end": 4156,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4187,
+          "tokens_until_valid_end": 91,
+          "control_first_valid_end": 4187,
+          "censored": false
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4224,
+          "tokens_until_valid_end": 128,
+          "control_first_valid_end": 4224,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4229,
+          "tokens_until_valid_end": 133,
+          "control_first_valid_end": 4229,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4989,
+          "tokens_until_valid_end": 893,
+          "control_first_valid_end": 4296,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4166,
+          "tokens_until_valid_end": 70,
+          "control_first_valid_end": 4184,
+          "censored": false
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4224,
+          "tokens_until_valid_end": 128,
+          "control_first_valid_end": 4224,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4237,
+          "tokens_until_valid_end": 141,
+          "control_first_valid_end": 4217,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 5206,
+          "tokens_until_valid_end": 1110,
+          "control_first_valid_end": 4394,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "pcfg",
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4166,
+          "tokens_until_valid_end": 70,
+          "control_first_valid_end": 4184,
+          "censored": false
+        },
+        {
+          "replica": 1,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4224,
+          "tokens_until_valid_end": 128,
+          "control_first_valid_end": 4224,
+          "censored": false
+        },
+        {
+          "replica": 2,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 4237,
+          "tokens_until_valid_end": 141,
+          "control_first_valid_end": 4217,
+          "censored": false
+        },
+        {
+          "replica": 3,
+          "injection_position": 4096,
+          "paired_prefix_equal": true,
+          "first_valid_end": 5206,
+          "tokens_until_valid_end": 1110,
+          "control_first_valid_end": 4394,
+          "censored": false
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": true,
+          "control_full_answer_correct": true,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "best",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    },
+    {
+      "task": "dialogue",
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "final",
+      "events": [
+        {
+          "replica": 0,
+          "key": 22,
+          "turn": 547,
+          "position": 4101,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            25,
+            5
+          ],
+          "forced_answer": [
+            26,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 562
+        },
+        {
+          "replica": 1,
+          "key": 23,
+          "turn": 544,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            38,
+            5
+          ],
+          "forced_answer": [
+            39,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 546
+        },
+        {
+          "replica": 2,
+          "key": 14,
+          "turn": 545,
+          "position": 4099,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            33,
+            5
+          ],
+          "forced_answer": [
+            34,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 563
+        },
+        {
+          "replica": 3,
+          "key": 23,
+          "turn": 545,
+          "position": 4096,
+          "paired_prefix_equal": true,
+          "pre_injection_value_correct": false,
+          "control_full_answer_correct": false,
+          "target": [
+            30,
+            5
+          ],
+          "forced_answer": [
+            31,
+            5
+          ],
+          "outcome": "overwritten_before_requery",
+          "next_turn": 547
+        }
+      ]
+    }
+  ],
+  "note": "A correct sentence or answer is an operational recovery event, not proof of future stability."
+}

@@ -1,0 +1,5010 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "best",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 5036,
+          "first_token_correct": 5036
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7167,
+          "first_token_correct": 7167
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4378,
+          "first_token_correct": 4378
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16808,
+          "first_token_correct": 16808
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 227,
+          "first_token_correct": 227
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2423,
+          "first_token_correct": 2423
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3600,
+          "first_token_correct": 3600
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2133,
+          "first_token_correct": 2133
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 8256,
+          "first_token_correct": 8256
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 100,
+          "first_token_correct": 100
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "best",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4699,
+          "first_token_correct": 4699
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7167,
+          "first_token_correct": 7167
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4378,
+          "first_token_correct": 4378
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16353,
+          "first_token_correct": 16353
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 109,
+          "first_token_correct": 109
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2173,
+          "first_token_correct": 2173
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3600,
+          "first_token_correct": 3600
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2133,
+          "first_token_correct": 2133
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7939,
+          "first_token_correct": 7939
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 33,
+          "first_token_correct": 33
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "best",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4699,
+          "first_token_correct": 4699
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7167,
+          "first_token_correct": 7167
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4378,
+          "first_token_correct": 4378
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16353,
+          "first_token_correct": 16353
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 109,
+          "first_token_correct": 109
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2173,
+          "first_token_correct": 2173
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3600,
+          "first_token_correct": 3600
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2133,
+          "first_token_correct": 2133
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7939,
+          "first_token_correct": 7939
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 33,
+          "first_token_correct": 33
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "final",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 5005,
+          "first_token_correct": 5005
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7163,
+          "first_token_correct": 7163
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4379,
+          "first_token_correct": 4379
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16775,
+          "first_token_correct": 16775
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 228,
+          "first_token_correct": 228
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2404,
+          "first_token_correct": 2404
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3598,
+          "first_token_correct": 3598
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2134,
+          "first_token_correct": 2134
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 8236,
+          "first_token_correct": 8236
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 100,
+          "first_token_correct": 100
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "final",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4641,
+          "first_token_correct": 4641
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7161,
+          "first_token_correct": 7161
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4379,
+          "first_token_correct": 4379
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16299,
+          "first_token_correct": 16299
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 118,
+          "first_token_correct": 118
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2144,
+          "first_token_correct": 2144
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3597,
+          "first_token_correct": 3597
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2134,
+          "first_token_correct": 2134
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7906,
+          "first_token_correct": 7906
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 31,
+          "first_token_correct": 31
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 0,
+      "checkpoint": "final",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4641,
+          "first_token_correct": 4641
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7161,
+          "first_token_correct": 7161
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4379,
+          "first_token_correct": 4379
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16299,
+          "first_token_correct": 16299
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 118,
+          "first_token_correct": 118
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2144,
+          "first_token_correct": 2144
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3597,
+          "first_token_correct": 3597
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2134,
+          "first_token_correct": 2134
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7906,
+          "first_token_correct": 7906
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 31,
+          "first_token_correct": 31
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "best",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 554,
+          "first_token_correct": 554
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 888,
+          "first_token_correct": 888
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 1327,
+          "first_token_correct": 1327
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2802,
+          "first_token_correct": 2802
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 33,
+          "first_token_correct": 33
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 38,
+          "first_token_correct": 38
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 24,
+          "first_token_correct": 24
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 81,
+          "first_token_correct": 81
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 262,
+          "first_token_correct": 262
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 438,
+          "first_token_correct": 438
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 674,
+          "first_token_correct": 674
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1382,
+          "first_token_correct": 1382
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 8,
+          "first_token_correct": 8
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "best",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 512,
+          "first_token_correct": 512
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 826,
+          "first_token_correct": 826
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 926,
+          "first_token_correct": 926
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2289,
+          "first_token_correct": 2289
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 25,
+          "first_token_correct": 25
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 29,
+          "first_token_correct": 29
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 25,
+          "first_token_correct": 25
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 73,
+          "first_token_correct": 73
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 247,
+          "first_token_correct": 247
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 401,
+          "first_token_correct": 401
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 471,
+          "first_token_correct": 471
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1123,
+          "first_token_correct": 1123
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 4,
+          "first_token_correct": 4
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "best",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 508,
+          "first_token_correct": 508
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 813,
+          "first_token_correct": 813
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 940,
+          "first_token_correct": 940
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2286,
+          "first_token_correct": 2286
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 25,
+          "first_token_correct": 25
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 29,
+          "first_token_correct": 29
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 25,
+          "first_token_correct": 25
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 73,
+          "first_token_correct": 73
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 242,
+          "first_token_correct": 242
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 400,
+          "first_token_correct": 400
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 477,
+          "first_token_correct": 477
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1124,
+          "first_token_correct": 1124
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 5,
+          "first_token_correct": 5
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "final",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 554,
+          "first_token_correct": 554
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 888,
+          "first_token_correct": 888
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 1327,
+          "first_token_correct": 1327
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2802,
+          "first_token_correct": 2802
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 33,
+          "first_token_correct": 33
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 38,
+          "first_token_correct": 38
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 24,
+          "first_token_correct": 24
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 81,
+          "first_token_correct": 81
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 262,
+          "first_token_correct": 262
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 438,
+          "first_token_correct": 438
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 674,
+          "first_token_correct": 674
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1382,
+          "first_token_correct": 1382
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 8,
+          "first_token_correct": 8
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "final",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 512,
+          "first_token_correct": 512
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 826,
+          "first_token_correct": 826
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 926,
+          "first_token_correct": 926
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2289,
+          "first_token_correct": 2289
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 25,
+          "first_token_correct": 25
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 29,
+          "first_token_correct": 29
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 25,
+          "first_token_correct": 25
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 73,
+          "first_token_correct": 73
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 247,
+          "first_token_correct": 247
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 401,
+          "first_token_correct": 401
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 471,
+          "first_token_correct": 471
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1123,
+          "first_token_correct": 1123
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 4,
+          "first_token_correct": 4
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 0,
+      "checkpoint": "final",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 508,
+          "first_token_correct": 508
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 813,
+          "first_token_correct": 813
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 940,
+          "first_token_correct": 940
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2286,
+          "first_token_correct": 2286
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 25,
+          "first_token_correct": 25
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 29,
+          "first_token_correct": 29
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 25,
+          "first_token_correct": 25
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 73,
+          "first_token_correct": 73
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 242,
+          "first_token_correct": 242
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 400,
+          "first_token_correct": 400
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 477,
+          "first_token_correct": 477
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1124,
+          "first_token_correct": 1124
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 5,
+          "first_token_correct": 5
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "best",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4669,
+          "first_token_correct": 4669
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7130,
+          "first_token_correct": 7130
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4379,
+          "first_token_correct": 4379
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16380,
+          "first_token_correct": 16380
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 202,
+          "first_token_correct": 202
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2227,
+          "first_token_correct": 2227
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3579,
+          "first_token_correct": 3579
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2134,
+          "first_token_correct": 2134
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 8027,
+          "first_token_correct": 8027
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 87,
+          "first_token_correct": 87
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "best",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4151,
+          "first_token_correct": 4151
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7128,
+          "first_token_correct": 7128
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4379,
+          "first_token_correct": 4379
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 15729,
+          "first_token_correct": 15729
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 71,
+          "first_token_correct": 71
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 1878,
+          "first_token_correct": 1878
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3578,
+          "first_token_correct": 3578
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2134,
+          "first_token_correct": 2134
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7608,
+          "first_token_correct": 7608
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 18,
+          "first_token_correct": 18
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "best",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4151,
+          "first_token_correct": 4151
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7128,
+          "first_token_correct": 7128
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4379,
+          "first_token_correct": 4379
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 15729,
+          "first_token_correct": 15729
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 71,
+          "first_token_correct": 71
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 1878,
+          "first_token_correct": 1878
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3578,
+          "first_token_correct": 3578
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2134,
+          "first_token_correct": 2134
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7608,
+          "first_token_correct": 7608
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 18,
+          "first_token_correct": 18
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "final",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4643,
+          "first_token_correct": 4643
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7109,
+          "first_token_correct": 7109
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4379,
+          "first_token_correct": 4379
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16328,
+          "first_token_correct": 16328
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 197,
+          "first_token_correct": 197
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2218,
+          "first_token_correct": 2218
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3568,
+          "first_token_correct": 3568
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2134,
+          "first_token_correct": 2134
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 8003,
+          "first_token_correct": 8003
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 83,
+          "first_token_correct": 83
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "final",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4105,
+          "first_token_correct": 4105
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7103,
+          "first_token_correct": 7103
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4379,
+          "first_token_correct": 4379
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 15660,
+          "first_token_correct": 15660
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 73,
+          "first_token_correct": 73
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 1862,
+          "first_token_correct": 1862
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3566,
+          "first_token_correct": 3566
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2134,
+          "first_token_correct": 2134
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7582,
+          "first_token_correct": 7582
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 20,
+          "first_token_correct": 20
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 1,
+      "checkpoint": "final",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4105,
+          "first_token_correct": 4105
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7103,
+          "first_token_correct": 7103
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4379,
+          "first_token_correct": 4379
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 15660,
+          "first_token_correct": 15660
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 73,
+          "first_token_correct": 73
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 1862,
+          "first_token_correct": 1862
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3566,
+          "first_token_correct": 3566
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2134,
+          "first_token_correct": 2134
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7582,
+          "first_token_correct": 7582
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 20,
+          "first_token_correct": 20
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "best",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 1802,
+          "first_token_correct": 1802
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 3124,
+          "first_token_correct": 3124
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 2964,
+          "first_token_correct": 2964
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 7972,
+          "first_token_correct": 7972
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 82,
+          "first_token_correct": 82
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 45,
+          "first_token_correct": 45
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 131,
+          "first_token_correct": 131
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 90,
+          "first_token_correct": 90
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 267,
+          "first_token_correct": 267
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 1,
+          "first_token_correct": 1
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 881,
+          "first_token_correct": 881
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 1538,
+          "first_token_correct": 1538
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 1403,
+          "first_token_correct": 1403
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 3855,
+          "first_token_correct": 3855
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 33,
+          "first_token_correct": 33
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "best",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 1093,
+          "first_token_correct": 1093
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 2562,
+          "first_token_correct": 2562
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 2883,
+          "first_token_correct": 2883
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 6560,
+          "first_token_correct": 6560
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 22,
+          "first_token_correct": 22
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 30,
+          "first_token_correct": 30
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 116,
+          "first_token_correct": 116
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 88,
+          "first_token_correct": 88
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 234,
+          "first_token_correct": 234
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 525,
+          "first_token_correct": 525
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 1269,
+          "first_token_correct": 1269
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 1365,
+          "first_token_correct": 1365
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 3168,
+          "first_token_correct": 3168
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 9,
+          "first_token_correct": 9
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "best",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 1098,
+          "first_token_correct": 1098
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 2559,
+          "first_token_correct": 2559
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 2880,
+          "first_token_correct": 2880
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 6559,
+          "first_token_correct": 6559
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 22,
+          "first_token_correct": 22
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 30,
+          "first_token_correct": 30
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 116,
+          "first_token_correct": 116
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 88,
+          "first_token_correct": 88
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 234,
+          "first_token_correct": 234
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 526,
+          "first_token_correct": 526
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 1268,
+          "first_token_correct": 1268
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 1361,
+          "first_token_correct": 1361
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 3164,
+          "first_token_correct": 3164
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 9,
+          "first_token_correct": 9
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "final",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 1802,
+          "first_token_correct": 1802
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 3124,
+          "first_token_correct": 3124
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 2964,
+          "first_token_correct": 2964
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 7972,
+          "first_token_correct": 7972
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 82,
+          "first_token_correct": 82
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 45,
+          "first_token_correct": 45
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 131,
+          "first_token_correct": 131
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 90,
+          "first_token_correct": 90
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 267,
+          "first_token_correct": 267
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 1,
+          "first_token_correct": 1
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 881,
+          "first_token_correct": 881
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 1538,
+          "first_token_correct": 1538
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 1403,
+          "first_token_correct": 1403
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 3855,
+          "first_token_correct": 3855
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 33,
+          "first_token_correct": 33
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "final",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 1093,
+          "first_token_correct": 1093
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 2562,
+          "first_token_correct": 2562
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 2883,
+          "first_token_correct": 2883
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 6560,
+          "first_token_correct": 6560
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 22,
+          "first_token_correct": 22
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 30,
+          "first_token_correct": 30
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 116,
+          "first_token_correct": 116
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 88,
+          "first_token_correct": 88
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 234,
+          "first_token_correct": 234
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 525,
+          "first_token_correct": 525
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 1269,
+          "first_token_correct": 1269
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 1365,
+          "first_token_correct": 1365
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 3168,
+          "first_token_correct": 3168
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 9,
+          "first_token_correct": 9
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 1,
+      "checkpoint": "final",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 1098,
+          "first_token_correct": 1098
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 2559,
+          "first_token_correct": 2559
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 2880,
+          "first_token_correct": 2880
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 6559,
+          "first_token_correct": 6559
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 22,
+          "first_token_correct": 22
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 30,
+          "first_token_correct": 30
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 116,
+          "first_token_correct": 116
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 88,
+          "first_token_correct": 88
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 234,
+          "first_token_correct": 234
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 526,
+          "first_token_correct": 526
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 1268,
+          "first_token_correct": 1268
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 1361,
+          "first_token_correct": 1361
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 3164,
+          "first_token_correct": 3164
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 9,
+          "first_token_correct": 9
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "best",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4967,
+          "first_token_correct": 4967
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7151,
+          "first_token_correct": 7151
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4378,
+          "first_token_correct": 4378
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16716,
+          "first_token_correct": 16716
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 220,
+          "first_token_correct": 220
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2384,
+          "first_token_correct": 2384
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3587,
+          "first_token_correct": 3587
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2133,
+          "first_token_correct": 2133
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 8201,
+          "first_token_correct": 8201
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 97,
+          "first_token_correct": 97
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "best",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4615,
+          "first_token_correct": 4615
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7151,
+          "first_token_correct": 7151
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4378,
+          "first_token_correct": 4378
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16258,
+          "first_token_correct": 16258
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 114,
+          "first_token_correct": 114
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2132,
+          "first_token_correct": 2132
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3587,
+          "first_token_correct": 3587
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2133,
+          "first_token_correct": 2133
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7878,
+          "first_token_correct": 7878
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 26,
+          "first_token_correct": 26
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "best",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4615,
+          "first_token_correct": 4615
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7151,
+          "first_token_correct": 7151
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4378,
+          "first_token_correct": 4378
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16258,
+          "first_token_correct": 16258
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 114,
+          "first_token_correct": 114
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2132,
+          "first_token_correct": 2132
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3587,
+          "first_token_correct": 3587
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2133,
+          "first_token_correct": 2133
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7878,
+          "first_token_correct": 7878
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 26,
+          "first_token_correct": 26
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "final",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4967,
+          "first_token_correct": 4967
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7151,
+          "first_token_correct": 7151
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4378,
+          "first_token_correct": 4378
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16716,
+          "first_token_correct": 16716
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 220,
+          "first_token_correct": 220
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2384,
+          "first_token_correct": 2384
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3587,
+          "first_token_correct": 3587
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2133,
+          "first_token_correct": 2133
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 8201,
+          "first_token_correct": 8201
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 97,
+          "first_token_correct": 97
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "final",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4615,
+          "first_token_correct": 4615
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7151,
+          "first_token_correct": 7151
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4378,
+          "first_token_correct": 4378
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16258,
+          "first_token_correct": 16258
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 114,
+          "first_token_correct": 114
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2132,
+          "first_token_correct": 2132
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3587,
+          "first_token_correct": 3587
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2133,
+          "first_token_correct": 2133
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7878,
+          "first_token_correct": 7878
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 26,
+          "first_token_correct": 26
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "transformer",
+      "seed": 2,
+      "checkpoint": "final",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 4615,
+          "first_token_correct": 4615
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 7151,
+          "first_token_correct": 7151
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 4378,
+          "first_token_correct": 4378
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 16258,
+          "first_token_correct": 16258
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 114,
+          "first_token_correct": 114
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 141,
+          "first_token_correct": 141
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 245,
+          "first_token_correct": 245
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 130,
+          "first_token_correct": 130
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 518,
+          "first_token_correct": 518
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 2,
+          "first_token_correct": 2
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 2132,
+          "first_token_correct": 2132
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 3587,
+          "first_token_correct": 3587
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 2133,
+          "first_token_correct": 2133
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 7878,
+          "first_token_correct": 7878
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 26,
+          "first_token_correct": 26
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "best",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 466,
+          "first_token_correct": 466
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 961,
+          "first_token_correct": 961
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 1606,
+          "first_token_correct": 1606
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 3053,
+          "first_token_correct": 3053
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 20,
+          "first_token_correct": 20
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 15,
+          "first_token_correct": 15
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 36,
+          "first_token_correct": 36
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 39,
+          "first_token_correct": 39
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 90,
+          "first_token_correct": 90
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 214,
+          "first_token_correct": 214
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 497,
+          "first_token_correct": 497
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 789,
+          "first_token_correct": 789
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1506,
+          "first_token_correct": 1506
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 6,
+          "first_token_correct": 6
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "best",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 471,
+          "first_token_correct": 471
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 909,
+          "first_token_correct": 909
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 1316,
+          "first_token_correct": 1316
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2713,
+          "first_token_correct": 2713
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 17,
+          "first_token_correct": 17
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 35,
+          "first_token_correct": 35
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 36,
+          "first_token_correct": 36
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 90,
+          "first_token_correct": 90
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 219,
+          "first_token_correct": 219
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 451,
+          "first_token_correct": 451
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 637,
+          "first_token_correct": 637
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1313,
+          "first_token_correct": 1313
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 6,
+          "first_token_correct": 6
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "best",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 466,
+          "first_token_correct": 466
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 909,
+          "first_token_correct": 909
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 1316,
+          "first_token_correct": 1316
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2707,
+          "first_token_correct": 2707
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 16,
+          "first_token_correct": 16
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 35,
+          "first_token_correct": 35
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 36,
+          "first_token_correct": 36
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 90,
+          "first_token_correct": 90
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 214,
+          "first_token_correct": 214
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 456,
+          "first_token_correct": 456
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 635,
+          "first_token_correct": 635
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1310,
+          "first_token_correct": 1310
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 5,
+          "first_token_correct": 5
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "final",
+      "mode": "gold",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 466,
+          "first_token_correct": 466
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 961,
+          "first_token_correct": 961
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 1606,
+          "first_token_correct": 1606
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 3053,
+          "first_token_correct": 3053
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 20,
+          "first_token_correct": 20
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 15,
+          "first_token_correct": 15
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 36,
+          "first_token_correct": 36
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 39,
+          "first_token_correct": 39
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 90,
+          "first_token_correct": 90
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 214,
+          "first_token_correct": 214
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 497,
+          "first_token_correct": 497
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 789,
+          "first_token_correct": 789
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1506,
+          "first_token_correct": 1506
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 6,
+          "first_token_correct": 6
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "final",
+      "mode": "free",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 471,
+          "first_token_correct": 471
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 909,
+          "first_token_correct": 909
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 1316,
+          "first_token_correct": 1316
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2713,
+          "first_token_correct": 2713
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 17,
+          "first_token_correct": 17
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 35,
+          "first_token_correct": 35
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 36,
+          "first_token_correct": 36
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 90,
+          "first_token_correct": 90
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 219,
+          "first_token_correct": 219
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 451,
+          "first_token_correct": 451
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 637,
+          "first_token_correct": 637
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1313,
+          "first_token_correct": 1313
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 6,
+          "first_token_correct": 6
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    },
+    {
+      "arch": "logkv",
+      "seed": 2,
+      "checkpoint": "final",
+      "mode": "corrupt",
+      "groups": [
+        {
+          "region": "all",
+          "distance_bucket": "1024",
+          "questions": 5504,
+          "correct": 466,
+          "first_token_correct": 466
+        },
+        {
+          "region": "all",
+          "distance_bucket": "256",
+          "questions": 7169,
+          "correct": 909,
+          "first_token_correct": 909
+        },
+        {
+          "region": "all",
+          "distance_bucket": "64",
+          "questions": 4379,
+          "correct": 1316,
+          "first_token_correct": 1316
+        },
+        {
+          "region": "all",
+          "distance_bucket": "all",
+          "questions": 17309,
+          "correct": 2707,
+          "first_token_correct": 2707
+        },
+        {
+          "region": "all",
+          "distance_bucket": "larger",
+          "questions": 257,
+          "correct": 16,
+          "first_token_correct": 16
+        },
+        {
+          "region": "early",
+          "distance_bucket": "1024",
+          "questions": 141,
+          "correct": 19,
+          "first_token_correct": 19
+        },
+        {
+          "region": "early",
+          "distance_bucket": "256",
+          "questions": 245,
+          "correct": 35,
+          "first_token_correct": 35
+        },
+        {
+          "region": "early",
+          "distance_bucket": "64",
+          "questions": 130,
+          "correct": 36,
+          "first_token_correct": 36
+        },
+        {
+          "region": "early",
+          "distance_bucket": "all",
+          "questions": 518,
+          "correct": 90,
+          "first_token_correct": 90
+        },
+        {
+          "region": "early",
+          "distance_bucket": "larger",
+          "questions": 2,
+          "correct": 0,
+          "first_token_correct": 0
+        },
+        {
+          "region": "late",
+          "distance_bucket": "1024",
+          "questions": 2769,
+          "correct": 214,
+          "first_token_correct": 214
+        },
+        {
+          "region": "late",
+          "distance_bucket": "256",
+          "questions": 3601,
+          "correct": 456,
+          "first_token_correct": 456
+        },
+        {
+          "region": "late",
+          "distance_bucket": "64",
+          "questions": 2134,
+          "correct": 635,
+          "first_token_correct": 635
+        },
+        {
+          "region": "late",
+          "distance_bucket": "all",
+          "questions": 8624,
+          "correct": 1310,
+          "first_token_correct": 1310
+        },
+        {
+          "region": "late",
+          "distance_bucket": "larger",
+          "questions": 120,
+          "correct": 5,
+          "first_token_correct": 5
+        }
+      ],
+      "distance_distribution": {
+        "all": {
+          "count": 17309,
+          "mean": 233.5321509041539,
+          "median": 160.0,
+          "p95": 708.0,
+          "maximum": 2241,
+          "within_1024": 17052
+        },
+        "early": {
+          "count": 518,
+          "mean": 199.7972972972973,
+          "median": 136.5,
+          "p95": 564.15,
+          "maximum": 1278,
+          "within_1024": 516
+        },
+        "late": {
+          "count": 8624,
+          "mean": 234.36317254174398,
+          "median": 161.0,
+          "p95": 712.0,
+          "maximum": 2069,
+          "within_1024": 8504
+        }
+      }
+    }
+  ],
+  "note": "Distance is from the end of the latest user SET prompt to the start of the current GET prompt. It does not reset on correct assistant replies."
+}

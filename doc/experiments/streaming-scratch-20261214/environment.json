@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-12-14T14:56:34.849989+00:00",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "packages": {
+    "transformers": "5.4.0",
+    "numpy": "2.4.4",
+    "matplotlib": "3.11.1",
+    "pytest": "9.0.2"
+  },
+  "gpus": "0, NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.07\n1, NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.07\n2, NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.07\n3, NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.07\n4, NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.07\n5, NVIDIA GeForce RTX 3090, 24576 MiB, 595.112.07\n",
+  "tests": {
+    "command": "OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 uv run --no-sync python -m pytest exp/streaming -q --tb=short",
+    "passed": 30,
+    "seconds": 8.71
+  }
+}
