@@ -1,0 +1,1392 @@
+{
+  "data": {
+    "source": "JeanKaddour/minipile",
+    "cache_path": "/mnt/raid0/RecursiveCompressor/hf_cache/JeanKaddour___minipile/default/0.0.0/18ad1b0c701eaa0de03d3cecfdd769cbc70ffbd0",
+    "encoding": "utf-8",
+    "sha256_format": "int64 C-order tensor bytes including padding",
+    "train": {
+      "split": "train",
+      "shard": "minipile-train-00000-of-00012.arrow",
+      "documents_scanned": 4096,
+      "documents_used": 3979,
+      "validation_matches_removed": 0,
+      "source_bytes": 22857863,
+      "available_windows": 86862,
+      "windows": 32768,
+      "width": 257,
+      "stride": 257,
+      "sampling": "round-robin across documents in shard order",
+      "bytes_used": 8421376,
+      "targets": 8388608,
+      "sha256": "3c318457ac71570582468cc6a438ceaaf9e5eb0db4ff69cfe6b6fe88709c9fb2"
+    },
+    "validation": {
+      "split": "validation",
+      "shard": "minipile-validation.arrow",
+      "documents_scanned": 500,
+      "documents_used": 500,
+      "source_bytes": 2777386,
+      "width": 2049,
+      "padding": -100,
+      "full_prefixes": 241,
+      "bytes_used": 774487,
+      "targets": 773987,
+      "sha256": "a0351998384bd93ce74d44eb1211c16238d26b069b493c9d21735fa9e22f962e"
+    }
+  },
+  "training": {
+    "base": [
+      {
+        "phase": {
+          "parameters": 320304,
+          "weights_sha256": "6a4cf47ec038f7f75d16a6311a20f1a9efa3dfd3ec98d5eed84c0e710cdd2ec5",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "86a1297ecbbf40c6f7e42d39311518f60435cb3a3d7615d5af3f2a9afae375af",
+          "tokens": 3276800,
+          "last_ce": 2.188716411590576,
+          "split_steps": 0,
+          "peak_training_bytes": 530153472,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "c8e3724716511b02403448c064fa34e24acc1ff2fe6534a4aec75a5664188f61",
+          "reference_sha256": "b6bee54ecb1e46b14de5aaf19c3b3591143e33ecddb5543a1777d861c3925dda",
+          "historical": true
+        }
+      },
+      {
+        "phase": {
+          "parameters": 320304,
+          "weights_sha256": "7312e0b92c1f93f9c3ce9b34ad3ff7721e7895fb7096a7ed701ef66acc6b5b35",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "1b9e41e98dea08bdd4f2529112b2dac4b0111512cef2070f17a66d0fe6d533b0",
+          "tokens": 3276800,
+          "last_ce": 2.296988010406494,
+          "split_steps": 0,
+          "peak_training_bytes": 530153472,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "1ac851632f5c57653e14537d0e5191725200dd9dacd011f5e5772c6acc89b6ab",
+          "reference_sha256": "e99868523ef65361d66522fe221b0e38512f9802a4a237b5db011ed33fb5f273",
+          "historical": true
+        }
+      }
+    ],
+    "erase": [
+      {
+        "phase": {
+          "parameters": 321856,
+          "weights_sha256": "54b7f23da9ded1f282a212379bfe260379625a5ef48538e58d416f48e7a56e70",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "86a1297ecbbf40c6f7e42d39311518f60435cb3a3d7615d5af3f2a9afae375af",
+          "tokens": 3276800,
+          "last_ce": 2.2327356338500977,
+          "split_steps": 0,
+          "peak_training_bytes": 559341568,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "5d0d0e9b18e062af7b294f46af15cabf8727400704de5d1448d5155e3b110e02",
+          "reference_sha256": "6a4cf47ec038f7f75d16a6311a20f1a9efa3dfd3ec98d5eed84c0e710cdd2ec5",
+          "historical": false
+        }
+      },
+      {
+        "phase": {
+          "parameters": 321856,
+          "weights_sha256": "3248e652ea1be45c17d72c9d96302756aca171e6605d39fe4e171a2e7b26653a",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "1b9e41e98dea08bdd4f2529112b2dac4b0111512cef2070f17a66d0fe6d533b0",
+          "tokens": 3276800,
+          "last_ce": 2.3488757610321045,
+          "split_steps": 0,
+          "peak_training_bytes": 559316992,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "8ab68eaf05fdf23b498a70321150ebe7e93ecee9d9046d5ffcd51a2c10a22b99",
+          "reference_sha256": "7312e0b92c1f93f9c3ce9b34ad3ff7721e7895fb7096a7ed701ef66acc6b5b35",
+          "historical": false
+        }
+      }
+    ],
+    "sparse": [
+      {
+        "phase": {
+          "parameters": 321856,
+          "weights_sha256": "b4116673348bec9d5bff3c80aa662f1033db681ba66640ff33fc39125515aea7",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "86a1297ecbbf40c6f7e42d39311518f60435cb3a3d7615d5af3f2a9afae375af",
+          "tokens": 3276800,
+          "last_ce": 2.455587863922119,
+          "split_steps": 0,
+          "peak_training_bytes": 577888256,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "5d0d0e9b18e062af7b294f46af15cabf8727400704de5d1448d5155e3b110e02",
+          "reference_sha256": "6a4cf47ec038f7f75d16a6311a20f1a9efa3dfd3ec98d5eed84c0e710cdd2ec5",
+          "historical": false
+        }
+      },
+      {
+        "phase": {
+          "parameters": 321856,
+          "weights_sha256": "004334715099a8920b407edc7a8d334215e64bb2e2ec1b43e92e7ff70b8146f3",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "1b9e41e98dea08bdd4f2529112b2dac4b0111512cef2070f17a66d0fe6d533b0",
+          "tokens": 3276800,
+          "last_ce": 2.158921718597412,
+          "split_steps": 0,
+          "peak_training_bytes": 577036288,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "8ab68eaf05fdf23b498a70321150ebe7e93ecee9d9046d5ffcd51a2c10a22b99",
+          "reference_sha256": "7312e0b92c1f93f9c3ce9b34ad3ff7721e7895fb7096a7ed701ef66acc6b5b35",
+          "historical": false
+        }
+      }
+    ],
+    "motion": [
+      {
+        "phase": {
+          "parameters": 320304,
+          "weights_sha256": "f5bac6071cfd6ac90d05e8aa42ab2a09071bb1636e0a49e1cffe0209a2d2ca75",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "86a1297ecbbf40c6f7e42d39311518f60435cb3a3d7615d5af3f2a9afae375af",
+          "tokens": 3276800,
+          "last_ce": 2.4041106700897217,
+          "split_steps": 0,
+          "peak_training_bytes": 540102656,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "c8e3724716511b02403448c064fa34e24acc1ff2fe6534a4aec75a5664188f61",
+          "reference_sha256": "6a4cf47ec038f7f75d16a6311a20f1a9efa3dfd3ec98d5eed84c0e710cdd2ec5",
+          "historical": false
+        }
+      },
+      {
+        "phase": {
+          "parameters": 320304,
+          "weights_sha256": "b9a4d308e9adda976019cc6ab231b466f40484482abe98dd935d3642f9c91d31",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "1b9e41e98dea08bdd4f2529112b2dac4b0111512cef2070f17a66d0fe6d533b0",
+          "tokens": 3276800,
+          "last_ce": 2.253999710083008,
+          "split_steps": 0,
+          "peak_training_bytes": 540958720,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "1ac851632f5c57653e14537d0e5191725200dd9dacd011f5e5772c6acc89b6ab",
+          "reference_sha256": "7312e0b92c1f93f9c3ce9b34ad3ff7721e7895fb7096a7ed701ef66acc6b5b35",
+          "historical": false
+        }
+      }
+    ],
+    "replace": [
+      {
+        "phase": {
+          "parameters": 321872,
+          "weights_sha256": "e080b314e9a94ec07bb2c400d539e6a8f0a3cced981b6282b07f9621f4a5deae",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "86a1297ecbbf40c6f7e42d39311518f60435cb3a3d7615d5af3f2a9afae375af",
+          "tokens": 3276800,
+          "last_ce": 2.196484088897705,
+          "split_steps": 0,
+          "peak_training_bytes": 543625216,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "a2aba29ae664f7dbf5886b7699c0cebef7d3a444d9dc80879cf29480d085aec7",
+          "reference_sha256": "6a4cf47ec038f7f75d16a6311a20f1a9efa3dfd3ec98d5eed84c0e710cdd2ec5",
+          "historical": false
+        }
+      },
+      {
+        "phase": {
+          "parameters": 321872,
+          "weights_sha256": "d4f01c0f8c7aeb177531162199811db40994efc0865016379b6be63c293c193d",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "1b9e41e98dea08bdd4f2529112b2dac4b0111512cef2070f17a66d0fe6d533b0",
+          "tokens": 3276800,
+          "last_ce": 2.2682619094848633,
+          "split_steps": 0,
+          "peak_training_bytes": 543625216,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "469fd6d2d302bc8ec01fe40779bf05a9a11418b109a8fd08ab2a87b8adeff8cd",
+          "reference_sha256": "7312e0b92c1f93f9c3ce9b34ad3ff7721e7895fb7096a7ed701ef66acc6b5b35",
+          "historical": false
+        }
+      }
+    ],
+    "hybrid": [
+      {
+        "phase": {
+          "parameters": 321872,
+          "weights_sha256": "2d3dfcbd40fa27e41828cbc492068f086128f190a46b9cf850218d5d683ac129",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "86a1297ecbbf40c6f7e42d39311518f60435cb3a3d7615d5af3f2a9afae375af",
+          "tokens": 3276800,
+          "last_ce": 2.1015830039978027,
+          "split_steps": 0,
+          "peak_training_bytes": 542183424,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "a2aba29ae664f7dbf5886b7699c0cebef7d3a444d9dc80879cf29480d085aec7",
+          "reference_sha256": "6a4cf47ec038f7f75d16a6311a20f1a9efa3dfd3ec98d5eed84c0e710cdd2ec5",
+          "historical": false
+        }
+      },
+      {
+        "phase": {
+          "parameters": 321872,
+          "weights_sha256": "cdf38253a4d3c4cda12b5d89b9eab39b22cd47339caca41a0fd731da14f38a5c",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "1b9e41e98dea08bdd4f2529112b2dac4b0111512cef2070f17a66d0fe6d533b0",
+          "tokens": 3276800,
+          "last_ce": 2.2363948822021484,
+          "split_steps": 0,
+          "peak_training_bytes": 546312192,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "469fd6d2d302bc8ec01fe40779bf05a9a11418b109a8fd08ab2a87b8adeff8cd",
+          "reference_sha256": "7312e0b92c1f93f9c3ce9b34ad3ff7721e7895fb7096a7ed701ef66acc6b5b35",
+          "historical": false
+        }
+      }
+    ],
+    "control": [
+      {
+        "phase": {
+          "parameters": 320304,
+          "weights_sha256": "19ce6c8ef536a28048556c65dd23fda08353e221eec38718ae97339921d727e3",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "86a1297ecbbf40c6f7e42d39311518f60435cb3a3d7615d5af3f2a9afae375af",
+          "tokens": 3276800,
+          "last_ce": 2.2989909648895264,
+          "split_steps": 0,
+          "peak_training_bytes": 530677760,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "c8e3724716511b02403448c064fa34e24acc1ff2fe6534a4aec75a5664188f61",
+          "reference_sha256": "6a4cf47ec038f7f75d16a6311a20f1a9efa3dfd3ec98d5eed84c0e710cdd2ec5",
+          "historical": false
+        }
+      },
+      {
+        "phase": {
+          "parameters": 320304,
+          "weights_sha256": "adb936e08c9eaf818d298e1ef9535c46597b9d1ec9cbc4eba5e427268ed8eac2",
+          "checks": 9,
+          "steps": 800,
+          "data_sha256": "1b9e41e98dea08bdd4f2529112b2dac4b0111512cef2070f17a66d0fe6d533b0",
+          "tokens": 3276800,
+          "last_ce": 2.227281093597412,
+          "split_steps": 0,
+          "peak_training_bytes": 530677760,
+          "forward_passes": 800,
+          "micro_batch": null,
+          "init": "1ac851632f5c57653e14537d0e5191725200dd9dacd011f5e5772c6acc89b6ab",
+          "reference_sha256": "7312e0b92c1f93f9c3ce9b34ad3ff7721e7895fb7096a7ed701ef66acc6b5b35",
+          "historical": false
+        }
+      }
+    ]
+  },
+  "summary": {
+    "phase": {
+      "base": {
+        "carry": {
+          "0-256": 3.335112353657758,
+          "256-2048": 3.241059888758241,
+          "0-2048": 3.2564580183679217,
+          "1024-2048": 3.230287022036131,
+          "interior": 3.2414595179055894
+        },
+        "reset": {
+          "0-256": 3.335112353657758,
+          "256-2048": 3.257533403690264,
+          "0-2048": 3.2702345139467424,
+          "1024-2048": 3.238038456766239,
+          "interior": 3.2327686812721708
+        }
+      },
+      "erase": {
+        "carry": {
+          "0-256": 3.407136610947761,
+          "256-2048": 3.3059428337526144,
+          "0-2048": 3.322510128385548,
+          "1024-2048": 3.2922848351615235,
+          "interior": 3.305767085543029
+        },
+        "reset": {
+          "0-256": 3.407136610947761,
+          "256-2048": 3.329224436019488,
+          "0-2048": 3.341980101370729,
+          "1024-2048": 3.3097875887326422,
+          "interior": 3.3042059528109
+        }
+      },
+      "sparse": {
+        "carry": {
+          "0-256": 3.441598983693135,
+          "256-2048": 3.3366310512985633,
+          "0-2048": 3.35381624500506,
+          "1024-2048": 3.3215649592151175,
+          "interior": 3.3367230335838887
+        },
+        "reset": {
+          "0-256": 3.441598983693135,
+          "256-2048": 3.367399372239153,
+          "0-2048": 3.379547222222425,
+          "1024-2048": 3.3472617234863993,
+          "interior": 3.341011356471869
+        }
+      },
+      "motion": {
+        "carry": {
+          "0-256": 3.4814900141967415,
+          "256-2048": 3.417180702416304,
+          "0-2048": 3.427709327253117,
+          "1024-2048": 3.401660070940874,
+          "interior": 3.41850063149678
+        },
+        "reset": {
+          "0-256": 3.4814900141967415,
+          "256-2048": 3.4044066093030763,
+          "0-2048": 3.417026589657405,
+          "1024-2048": 3.385314990957723,
+          "interior": 3.384254601126079
+        }
+      },
+      "replace": {
+        "carry": {
+          "0-256": 3.329234003223819,
+          "256-2048": 3.232921735044334,
+          "0-2048": 3.2486898362845773,
+          "1024-2048": 3.2183081746242346,
+          "interior": 3.2336619025105287
+        },
+        "reset": {
+          "0-256": 3.329234003223819,
+          "256-2048": 3.2503296177704075,
+          "0-2048": 3.263247726352483,
+          "1024-2048": 3.23122325321354,
+          "interior": 3.2262085763387027
+        }
+      },
+      "hybrid": {
+        "carry": {
+          "0-256": 3.24519921495375,
+          "256-2048": 3.152400364980142,
+          "0-2048": 3.1675932546194456,
+          "1024-2048": 3.1411297652399695,
+          "interior": 3.1526380918967964
+        },
+        "reset": {
+          "0-256": 3.24519921495375,
+          "256-2048": 3.16630274656554,
+          "0-2048": 3.1792195589774805,
+          "1024-2048": 3.1460891225191476,
+          "interior": 3.1406735391011242
+        }
+      },
+      "control": {
+        "carry": {
+          "0-256": 3.3670339247838332,
+          "256-2048": 3.278691749766181,
+          "0-2048": 3.2931549992129248,
+          "1024-2048": 3.271679076806468,
+          "interior": 3.2796168915298374
+        },
+        "reset": {
+          "0-256": 3.3670339247838332,
+          "256-2048": 3.290209119667896,
+          "0-2048": 3.3027867624513934,
+          "1024-2048": 3.270557131121148,
+          "interior": 3.2664886962156094
+        }
+      }
+    }
+  },
+  "runs": {
+    "phase": {
+      "base": [
+        {
+          "task": "bytes",
+          "mode": "base",
+          "seed": 0,
+          "stage": "phase",
+          "weights_sha256": "6a4cf47ec038f7f75d16a6311a20f1a9efa3dfd3ec98d5eed84c0e710cdd2ec5",
+          "parameters": 320304,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 416246.3082645272,
+                "bpb": 3.2848756926080935
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2064849.4617167562,
+                "bpb": 3.1900849284407244
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2481095.7699812837,
+                "bpb": 3.2056039313079983
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 994524.3342938088,
+                "bpb": 3.1830482719905286
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1531373.8977733157,
+                "bpb": 3.191266479196847
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 416246.3082645272,
+                "bpb": 3.2848756926080935
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2074055.8066706695,
+                "bpb": 3.2043082521396284
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2490302.1149351965,
+                "bpb": 3.2174986336142553
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 995432.8384871436,
+                "bpb": 3.18595600647522
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1525107.2899175435,
+                "bpb": 3.1782073460762708
+              }
+            }
+          }
+        },
+        {
+          "task": "bytes",
+          "mode": "base",
+          "seed": 1,
+          "stage": "phase",
+          "weights_sha256": "7312e0b92c1f93f9c3ce9b34ad3ff7721e7895fb7096a7ed701ef66acc6b5b35",
+          "parameters": 320304,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 428977.88574766566,
+                "bpb": 3.3853490147074217
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2130838.688796115,
+                "bpb": 3.2920348490757583
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2559816.574543781,
+                "bpb": 3.3073121054278447
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1024043.262332305,
+                "bpb": 3.277525772081733
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1579545.56242718,
+                "bpb": 3.291652556614332
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 428977.88574766566,
+                "bpb": 3.3853490147074217
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2142958.0008093324,
+                "bpb": 3.3107585552409
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2571935.886556998,
+                "bpb": 3.3229703942792295
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1027978.536684598,
+                "bpb": 3.290120907057258
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1577471.3310224344,
+                "bpb": 3.2873300164680708
+              }
+            }
+          }
+        }
+      ],
+      "erase": [
+        {
+          "task": "bytes",
+          "mode": "erase",
+          "seed": 0,
+          "stage": "phase",
+          "weights_sha256": "54b7f23da9ded1f282a212379bfe260379625a5ef48538e58d416f48e7a56e70",
+          "parameters": 321856,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 426922.07013473357,
+                "bpb": 3.369125210192348
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2114666.3676543697,
+                "bpb": 3.267049454794622
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2541588.437789103,
+                "bpb": 3.2837611455865576
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1017649.7522438047,
+                "bpb": 3.2570628728469893
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1567994.1938044538,
+                "bpb": 3.267580384868325
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 426922.07013473357,
+                "bpb": 3.369125210192348
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2129567.9333155765,
+                "bpb": 3.290071598010071
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2556490.00345031,
+                "bpb": 3.3030141377701563
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1022493.4851573848,
+                "bpb": 3.272565596258481
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1566406.2701657321,
+                "bpb": 3.264271273039303
+              }
+            }
+          }
+        },
+        {
+          "task": "bytes",
+          "mode": "erase",
+          "seed": 1,
+          "stage": "phase",
+          "weights_sha256": "3248e652ea1be45c17d72c9d96302756aca171e6605d39fe4e171a2e7b26653a",
+          "parameters": 321856,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 436555.3754509794,
+                "bpb": 3.445148011703174
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2165015.480237407,
+                "bpb": 3.344836212710607
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2601570.8556883866,
+                "bpb": 3.3612591111845376
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1039659.5338306093,
+                "bpb": 3.3275067974760573
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1604643.0396695863,
+                "bpb": 3.343953786217733
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 436555.3754509794,
+                "bpb": 3.445148011703174
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2180252.9265379636,
+                "bpb": 3.368377274028905
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2616808.3019889435,
+                "bpb": 3.3809460649713023
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1045753.0615905784,
+                "bpb": 3.347009581206803
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1604732.700513567,
+                "bpb": 3.3441406325824965
+              }
+            }
+          }
+        }
+      ],
+      "sparse": [
+        {
+          "task": "bytes",
+          "mode": "sparse",
+          "seed": 0,
+          "stage": "phase",
+          "weights_sha256": "b4116673348bec9d5bff3c80aa662f1033db681ba66640ff33fc39125515aea7",
+          "parameters": 321856,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 465643.36303688487,
+                "bpb": 3.6747006142624836
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2312043.0474972487,
+                "bpb": 3.5719861503099146
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2777686.410534133,
+                "bpb": 3.588802409516094
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1111032.3130702057,
+                "bpb": 3.5559406263849067
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1713844.329956372,
+                "bpb": 3.5715209516787505
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 465643.36303688487,
+                "bpb": 3.6747006142624836
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2334742.5618824377,
+                "bpb": 3.607055718365936
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2800385.9249193226,
+                "bpb": 3.618130440071116
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1121005.6678082882,
+                "bpb": 3.5878610816923615
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1718936.2174485165,
+                "bpb": 3.582132057100588
+              }
+            }
+          }
+        },
+        {
+          "task": "bytes",
+          "mode": "sparse",
+          "seed": 1,
+          "stage": "phase",
+          "weights_sha256": "004334715099a8920b407edc7a8d334215e64bb2e2ec1b43e92e7ff70b8146f3",
+          "parameters": 321856,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 406567.95059843373,
+                "bpb": 3.2084973531237866
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2007365.986912896,
+                "bpb": 3.101275952287212
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2413933.9375113295,
+                "bpb": 3.1188300804940257
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 964573.7711638107,
+                "bpb": 3.0871892920453288
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1488502.1936190263,
+                "bpb": 3.101925115489027
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 406567.95059843373,
+                "bpb": 3.2084973531237866
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2024497.3562547802,
+                "bpb": 3.1277430261123707
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2431065.306853214,
+                "bpb": 3.1409640043737346
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 970658.0160576808,
+                "bpb": 3.106662365280437
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1487525.9296755171,
+                "bpb": 3.0998906558431494
+              }
+            }
+          }
+        }
+      ],
+      "motion": [
+        {
+          "task": "bytes",
+          "mode": "motion",
+          "seed": 0,
+          "stage": "phase",
+          "weights_sha256": "f5bac6071cfd6ac90d05e8aa42ab2a09071bb1636e0a49e1cffe0209a2d2ca75",
+          "parameters": 320304,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 456081.35905452806,
+                "bpb": 3.599240498867768
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2264939.7841401743,
+                "bpb": 3.4992140604788013
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2721021.1431947025,
+                "bpb": 3.515590240139308
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1087281.2781333635,
+                "bpb": 3.4799236923524326
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1679273.2487355694,
+                "bpb": 3.499477453477588
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 456081.35905452806,
+                "bpb": 3.599240498867768
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2281520.0782325063,
+                "bpb": 3.5248297517307376
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2737601.4372870345,
+                "bpb": 3.537012168533883
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1095494.4065977586,
+                "bpb": 3.50621041401902
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1682393.572924106,
+                "bpb": 3.505979971250408
+              }
+            }
+          }
+        },
+        {
+          "task": "bytes",
+          "mode": "motion",
+          "seed": 1,
+          "stage": "phase",
+          "weights_sha256": "b9a4d308e9adda976019cc6ab231b466f40484482abe98dd935d3642f9c91d31",
+          "parameters": 320304,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 426239.6182233806,
+                "bpb": 3.3637395295257155
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2158744.156727233,
+                "bpb": 3.335147344353807
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2584983.7749506137,
+                "bpb": 3.339828414366926
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1038375.2802767375,
+                "bpb": 3.323396449529316
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1601557.5253295721,
+                "bpb": 3.3375238095159716
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 426239.6182233806,
+                "bpb": 3.3637395295257155
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2125627.262587917,
+                "bpb": 3.2839834668754153
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2551866.8808112973,
+                "bpb": 3.297041010780927
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1019948.3074718312,
+                "bpb": 3.264419567896427
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1565570.3269054238,
+                "bpb": 3.26252923100175
+              }
+            }
+          }
+        }
+      ],
+      "replace": [
+        {
+          "task": "bytes",
+          "mode": "replace",
+          "seed": 0,
+          "stage": "phase",
+          "weights_sha256": "e080b314e9a94ec07bb2c400d539e6a8f0a3cced981b6282b07f9621f4a5deae",
+          "parameters": 321872,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 420110.21700650215,
+                "bpb": 3.3153683592166905
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2080126.3013206664,
+                "bpb": 3.2136868503620066
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2500236.518327169,
+                "bpb": 3.2303339956965287
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 999196.8646129982,
+                "bpb": 3.1980030489079585
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1542576.3473520284,
+                "bpb": 3.2146115302502967
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 420110.21700650215,
+                "bpb": 3.3153683592166905
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2093912.6052554236,
+                "bpb": 3.234985972267294
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2514022.822261926,
+                "bpb": 3.248146057055126
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1005180.8880198504,
+                "bpb": 3.217155355903299
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1540651.0343099183,
+                "bpb": 3.2105993246209725
+              }
+            }
+          }
+        },
+        {
+          "task": "bytes",
+          "mode": "replace",
+          "seed": 1,
+          "stage": "phase",
+          "weights_sha256": "d4f01c0f8c7aeb177531162199811db40994efc0865016379b6be63c293c193d",
+          "parameters": 321872,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 423624.21489851683,
+                "bpb": 3.343099647230948
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2105026.667407096,
+                "bpb": 3.2521566197266614
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2528650.882305613,
+                "bpb": 3.2670456768726255
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1011885.2940115905,
+                "bpb": 3.2386133003405106
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1560859.5230205962,
+                "bpb": 3.2527122747707606
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 423624.21489851683,
+                "bpb": 3.343099647230948
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2113775.5987923155,
+                "bpb": 3.2656732632735213
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2537399.813690832,
+                "bpb": 3.278349395649839
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1013971.7482342523,
+                "bpb": 3.2452911505237814
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1555631.6702424723,
+                "bpb": 3.2418178280564334
+              }
+            }
+          }
+        }
+      ],
+      "hybrid": [
+        {
+          "task": "bytes",
+          "mode": "hybrid",
+          "seed": 0,
+          "stage": "phase",
+          "weights_sha256": "2d3dfcbd40fa27e41828cbc492068f086128f190a46b9cf850218d5d683ac129",
+          "parameters": 321872,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 404404.5608731148,
+                "bpb": 3.191424609939667
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2003960.0114260663,
+                "bpb": 3.096013897464997
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2408364.5722991806,
+                "bpb": 3.1116343973467004
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 964233.0200792428,
+                "bpb": 3.0860986931393874
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1486069.4971848256,
+                "bpb": 3.0968555615441575
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 404404.5608731148,
+                "bpb": 3.191424609939667
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2013919.2714401481,
+                "bpb": 3.111400435737347
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2418323.832313263,
+                "bpb": 3.1245018744672235
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 966225.2930958185,
+                "bpb": 3.092475109446232
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1480404.5387056004,
+                "bpb": 3.0850502198656296
+              }
+            }
+          }
+        },
+        {
+          "task": "bytes",
+          "mode": "hybrid",
+          "seed": 1,
+          "stage": "phase",
+          "weights_sha256": "cdf38253a4d3c4cda12b5d89b9eab39b22cd47339caca41a0fd731da14f38a5c",
+          "parameters": 321872,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 418032.76657104393,
+                "bpb": 3.298973819967833
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2076954.6618560574,
+                "bpb": 3.2087868324952877
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2494987.428427101,
+                "bpb": 3.223552111892191
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 998621.2766620314,
+                "bpb": 3.196160837340552
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1539605.553475103,
+                "bpb": 3.2084206222494354
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 418032.76657104393,
+                "bpb": 3.298973819967833
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2084992.6187042994,
+                "bpb": 3.2212050573937336
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2503025.3852753434,
+                "bpb": 3.2339372434877376
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 999728.0464969268,
+                "bpb": 3.1997031355920638
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1533787.7956288436,
+                "bpb": 3.1962968583366194
+              }
+            }
+          }
+        }
+      ],
+      "control": [
+        {
+          "task": "bytes",
+          "mode": "control",
+          "seed": 0,
+          "stage": "phase",
+          "weights_sha256": "19ce6c8ef536a28048556c65dd23fda08353e221eec38718ae97339921d727e3",
+          "parameters": 320304,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 435238.4166714219,
+                "bpb": 3.4347550165047975
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2164902.6072521447,
+                "bpb": 3.3446618298242075
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2600141.0239235666,
+                "bpb": 3.359411752295021
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1043417.211465938,
+                "bpb": 3.3395335210979824
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1605566.2460564254,
+                "bpb": 3.3458776779596415
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 435238.4166714219,
+                "bpb": 3.4347550165047975
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2173606.5579778804,
+                "bpb": 3.358108980593724
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2608844.9746493017,
+                "bpb": 3.3706573555489974
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1043253.3714718792,
+                "bpb": 3.3390091391477488
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1600146.6491814044,
+                "bpb": 3.3345836511624216
+              }
+            }
+          }
+        },
+        {
+          "task": "bytes",
+          "mode": "control",
+          "seed": 1,
+          "stage": "phase",
+          "weights_sha256": "adb936e08c9eaf818d298e1ef9535c46597b9d1ec9cbc4eba5e427268ed8eac2",
+          "parameters": 320304,
+          "bytes": {
+            "carry": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 418075.7249543945,
+                "bpb": 3.299312833062869
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2079501.5678736668,
+                "bpb": 3.2127216697081544
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2497577.2928280616,
+                "bpb": 3.2268982461308284
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1001015.7834815022,
+                "bpb": 3.2038246325149538
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1541973.9140177222,
+                "bpb": 3.213356105100033
+              }
+            },
+            "reset": {
+              "0-256": {
+                "targets": 126716,
+                "bits": 418075.7249543945,
+                "bpb": 3.299312833062869
+              },
+              "256-2048": {
+                "targets": 647271,
+                "bits": 2085707.3362152367,
+                "bpb": 3.2223092587420674
+              },
+              "0-2048": {
+                "targets": 773987,
+                "bits": 2503783.0611696313,
+                "bpb": 3.2349161693537893
+              },
+              "1024-2048": {
+                "targets": 312444,
+                "bits": 1000478.5330801528,
+                "bpb": 3.2021051230945474
+              },
+              "interior": {
+                "targets": 479864,
+                "bits": 1534794.01426021,
+                "bpb": 3.1983937412687973
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "paired": {
+    "erase": {
+      "seed_deltas": [
+        -0.07565060670846349,
+        0.13436086505370903
+      ],
+      "delta": 0.02935512917262276,
+      "interval_95": [
+        0.02618156453697823,
+        0.03235160116307485
+      ]
+    },
+    "sparse": {
+      "seed_deltas": [
+        0.22939065722107296,
+        -0.10806816563680216
+      ],
+      "delta": 0.060661245792135395,
+      "interval_95": [
+        0.057557457708064676,
+        0.06366274275443304
+      ]
+    },
+    "motion": {
+      "seed_deltas": [
+        0.15617848784428592,
+        0.11293016823609714
+      ],
+      "delta": 0.13455432804019155,
+      "interval_95": [
+        0.13024422172922528,
+        0.138813842845751
+      ]
+    },
+    "replace": {
+      "seed_deltas": [
+        -0.12907775659849322,
+        0.040147430741797545
+      ],
+      "delta": -0.04446516292834783,
+      "interval_95": [
+        -0.04746657170833365,
+        -0.041364969907650456
+      ]
+    },
+    "hybrid": {
+      "seed_deltas": [
+        -0.24777735494832084,
+        -0.003346134238636997
+      ],
+      "delta": -0.1255617445934789,
+      "interval_95": [
+        -0.12936714015651635,
+        -0.12177812032822036
+      ]
+    }
+  }
+}
