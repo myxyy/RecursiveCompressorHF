@@ -1,6 +1,6 @@
 # 連想記憶は単体で何を学べるか　2026-12-17
 
-[モデル定義](../../../models/standalone_assoc/README.md) ・ [実験コード](../../../exp/standalone_assoc/) ・ [学習と重みの照合](audit.json)
+[実験一覧](../../logkv-associative-memory.md) ・ [モデル定義](../../../models/standalone_assoc/README.md) ・ [実験コード](../../../exp/standalone_assoc/) ・ [学習と重みの照合](audit.json)
 
 **連想記憶単体はPCFGの括弧の種類や、自然言語の次バイト予測に有効だった。通常のSET/GETでは、訓練長の範囲からすでにつまずいた。** GETキーの位置で値を答えさせると精度が上がる。読み出した値の保持と、後の位置でその値を使う仕組みを分けて評価する必要がある。
 
