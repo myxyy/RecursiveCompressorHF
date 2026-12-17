@@ -1,0 +1,190 @@
+{
+  "selective-h2-0": {
+    "weights_sha256": "a54607c3719375735ec6709770e3d6268fda560a92e8f37a4e14fd9a14f128e7",
+    "answers_sha256": "10e9237977d5b9b5834e73621971d5e13be83a3b3a44f0cd8597c44b1d1e1fc7",
+    "scores": {
+      "intact": {
+        "all_exact": 121,
+        "request_exact": 16377,
+        "digit_accuracy": 0.999957275390625,
+        "correct": 163833,
+        "digits": 163840,
+        "prediction_sha256": "82dc50d5760fae2f8eb5ceff2ff871ce460c8f483058b537d38727d33b038ea5"
+      },
+      "off_0": {
+        "all_exact": 0,
+        "request_exact": 4111,
+        "digit_accuracy": 0.871868896484375,
+        "correct": 142847,
+        "digits": 163840,
+        "prediction_sha256": "8e896ef3ebac71d701f284ed9b3d92b0db06d3b4b06c867397833c40df8124af"
+      },
+      "off_1": {
+        "all_exact": 0,
+        "request_exact": 13975,
+        "digit_accuracy": 0.98443603515625,
+        "correct": 161290,
+        "digits": 163840,
+        "prediction_sha256": "206580a34c5382777c5f608cd6715c90f3a533ea2161faf0a5f8deb6bceb6ba4"
+      },
+      "all_off": {
+        "all_exact": 0,
+        "request_exact": 0,
+        "digit_accuracy": 0.12421875,
+        "correct": 20352,
+        "digits": 163840,
+        "prediction_sha256": "ac77990bbcb9fa14def79bbce8b6c98412399ede04427e9e5c12bb87a6a9b82e"
+      }
+    },
+    "matches_primary": true
+  },
+  "selective-h2-1": {
+    "weights_sha256": "a46cd1bf497727cb167019704ce8db7a40fce82f8decc964bbd33685cdfd4289",
+    "answers_sha256": "f140482819a434b92230203bcc37a95428f244b79bed0fdeef4d48bf806cde0e",
+    "scores": {
+      "intact": {
+        "all_exact": 68,
+        "request_exact": 16312,
+        "digit_accuracy": 0.999560546875,
+        "correct": 163768,
+        "digits": 163840,
+        "prediction_sha256": "6f7fe7ff073e3b3d09940e7de5aeefa6df7d0a96013bae312e41b070dcb166bf"
+      },
+      "off_0": {
+        "all_exact": 0,
+        "request_exact": 1,
+        "digit_accuracy": 0.333050537109375,
+        "correct": 54567,
+        "digits": 163840,
+        "prediction_sha256": "33856d3e2a637318ac54cc9b650ab318a2db55a7581ab41eb2115393252132fd"
+      },
+      "off_1": {
+        "all_exact": 99,
+        "request_exact": 16349,
+        "digit_accuracy": 0.999786376953125,
+        "correct": 163805,
+        "digits": 163840,
+        "prediction_sha256": "0d0d7885ad542121c931e9f7c9fde283de1274f37ad84b5505e6e678dd7fdfb9"
+      },
+      "all_off": {
+        "all_exact": 0,
+        "request_exact": 0,
+        "digit_accuracy": 0.12471923828125,
+        "correct": 20434,
+        "digits": 163840,
+        "prediction_sha256": "f9c853adde8bccccabca3a5735d694b272d2f106241b4bdea0859f5b8d774835"
+      }
+    },
+    "matches_primary": true
+  },
+  "selective-h4-0": {
+    "weights_sha256": "06280f54981e14396c2ff8f971d0beb6971f75bb48714f9363f3f3874f94934b",
+    "answers_sha256": "833eedcf3f779e57c695bcce49eeeb80cac3a523b713c9391dd500c43d7a9987",
+    "scores": {
+      "intact": {
+        "all_exact": 106,
+        "request_exact": 16361,
+        "digit_accuracy": 0.999859619140625,
+        "correct": 163817,
+        "digits": 163840,
+        "prediction_sha256": "1cc6ca335adac11753506817c9278ff914543de58d8cd7321f1297cdf78c897d"
+      },
+      "off_0": {
+        "all_exact": 0,
+        "request_exact": 4951,
+        "digit_accuracy": 0.8961181640625,
+        "correct": 146820,
+        "digits": 163840,
+        "prediction_sha256": "3cf799daa37b358e3f31586cec62a6071c9334ff606accbf2521240f6c4cf6fb"
+      },
+      "off_1": {
+        "all_exact": 122,
+        "request_exact": 16378,
+        "digit_accuracy": 0.99996337890625,
+        "correct": 163834,
+        "digits": 163840,
+        "prediction_sha256": "4bbd4cacd490131b9746f652e99c61a771bcae0afc94c05ccaa669b3a4150c9c"
+      },
+      "off_2": {
+        "all_exact": 0,
+        "request_exact": 12056,
+        "digit_accuracy": 0.9703369140625,
+        "correct": 158980,
+        "digits": 163840,
+        "prediction_sha256": "6930d1133a1e68d1749a009b4ae79910c7d8f74e2fdbe5f1d09ad19c8b8c2f0a"
+      },
+      "off_3": {
+        "all_exact": 0,
+        "request_exact": 14502,
+        "digit_accuracy": 0.987921142578125,
+        "correct": 161861,
+        "digits": 163840,
+        "prediction_sha256": "3b7e3ebd5fd3d4015123241a0662d14846b85c0de95be311223cb504ef71c545"
+      },
+      "all_off": {
+        "all_exact": 0,
+        "request_exact": 0,
+        "digit_accuracy": 0.11434326171875,
+        "correct": 18734,
+        "digits": 163840,
+        "prediction_sha256": "e3b9228057331c1b1b515d97da4e49a06c67a753607fbbd64a4274c8d9e5fa81"
+      }
+    },
+    "matches_primary": true
+  },
+  "selective-h4-1": {
+    "weights_sha256": "724142ec8a3bd69f4e58ea357a179d7e64951106640fbeb00c3c6f8b0ec70513",
+    "answers_sha256": "4470b06adf91ec8119cdc8dcf47569b4ff48dec483468458a2d96b9e9a9f4bf1",
+    "scores": {
+      "intact": {
+        "all_exact": 85,
+        "request_exact": 16332,
+        "digit_accuracy": 0.9996826171875,
+        "correct": 163788,
+        "digits": 163840,
+        "prediction_sha256": "facdfa675ea94237c804261db7f5ee9da13c39dbe0be4f1a0b2763d2698637f3"
+      },
+      "off_0": {
+        "all_exact": 0,
+        "request_exact": 3702,
+        "digit_accuracy": 0.86678466796875,
+        "correct": 142014,
+        "digits": 163840,
+        "prediction_sha256": "d751079b07d5a91851691d32338b071ef3a6a8a291b386c59623654ef1ac178a"
+      },
+      "off_1": {
+        "all_exact": 81,
+        "request_exact": 16323,
+        "digit_accuracy": 0.999627685546875,
+        "correct": 163779,
+        "digits": 163840,
+        "prediction_sha256": "5bcf322ad9fffea48ce92fb47b181e00aedb33d91f7589c9ff0a368a51c2507c"
+      },
+      "off_2": {
+        "all_exact": 104,
+        "request_exact": 16360,
+        "digit_accuracy": 0.999853515625,
+        "correct": 163816,
+        "digits": 163840,
+        "prediction_sha256": "ceccb39ed558fe5d04964525e576c6fb5e918b1281b89b4cd9a336c955e9eefe"
+      },
+      "off_3": {
+        "all_exact": 0,
+        "request_exact": 6686,
+        "digit_accuracy": 0.918341064453125,
+        "correct": 150461,
+        "digits": 163840,
+        "prediction_sha256": "34f740a66c14af8f6fec23996146765aefb220985a535233f7edd4f0cf98e163"
+      },
+      "all_off": {
+        "all_exact": 0,
+        "request_exact": 0,
+        "digit_accuracy": 0.1168701171875,
+        "correct": 19148,
+        "digits": 163840,
+        "prediction_sha256": "45f5cd2ce98bd5edd9a7975c6301912363215472e21d67b16980635abde74691"
+      }
+    },
+    "matches_primary": true
+  }
+}

@@ -1,0 +1,1712 @@
+{
+  "data": {
+    "dialogue": {
+      "shape": [
+        8,
+        8192
+      ],
+      "count": 65536,
+      "input_sha256": "b65ccbb01a62727dbb5a73dcd7b747e3f94c3db0ac48787ee08135b6a29fc5c2",
+      "mask_sha256": "916b144867c340614f515c7b0e5415c74832d899c05264ded2a277a6e81d81ff"
+    },
+    "selective": {
+      "shape": [
+        8,
+        8064
+      ],
+      "count": 64512,
+      "input_sha256": "14560b8617654e3646f9bbf8e9ec4f96a36259e77c3ba5f1cefa897f9c7f4848",
+      "mask_sha256": "a0cdc2569b93e1cb4dc2546960e805caa5eb64ca52a58e9563990825bb03c93b"
+    },
+    "pcfg": {
+      "shape": [
+        4,
+        8192
+      ],
+      "count": 32768,
+      "input_sha256": "4bb2e067e45560e6e147f5403e65e73c4fc11b34e07fd3966ed764fef7099e0e",
+      "mask_sha256": "bfa5a24faa8ddf576edcc46f4f05e2459ee4a383b8dc14ff7dba0056b9c59ed0"
+    },
+    "bytes": {
+      "shape": [
+        32,
+        2048
+      ],
+      "count": 52111,
+      "input_sha256": "f9c6faf18ea91c0a199ed9757aaa171607fccda04f037a171cecbbffff1d1076",
+      "mask_sha256": "e6f43a0d4591cf52ca354b666e829d56cc5d3aced005cd9d1fd0d82e1ebc6c31"
+    }
+  },
+  "runs": {
+    "dialogue-h2-0": {
+      "chunk": 512,
+      "read_count": 4292,
+      "write_count": 4436,
+      "across_heads": {
+        "read_tv": 0.9993330985446567,
+        "write_l1": 1.9360741334954719,
+        "read_argmax_change": 1.0,
+        "write_argmax_change": 1.0
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.0006407357688096656,
+            "write_l1": 0.00031767014995698,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0003203678844048328,
+            "write_l1": 0.00015883507497849,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.003970107441835953,
+            "write_l1": 0.00046998029558509963,
+            "read_argmax_change": 0.00046598322460391424,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0019850537209179764,
+            "write_l1": 0.00023499014779254982,
+            "read_argmax_change": 0.00023299161230195712,
+            "write_argmax_change": 0.0
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.0023054216053228094,
+        "write_l1": 0.0003938252227710398,
+        "read_argmax_change": 0.00023299161230195712,
+        "write_argmax_change": 0.0
+      },
+      "all_heads": {
+        "read_tv": 0.0011527108026614047,
+        "write_l1": 0.0001969126113855199,
+        "read_argmax_change": 0.00011649580615097856,
+        "write_argmax_change": 0.0
+      },
+      "task": "dialogue",
+      "mode": "h2",
+      "seed": 0,
+      "stage": "phase",
+      "weights_sha256": "6c54d0c88aea860a4556f17fba518362f0a813cbd6fc1c0d565f9b4f08671de3"
+    },
+    "dialogue-h2-1": {
+      "chunk": 512,
+      "read_count": 4292,
+      "write_count": 4436,
+      "across_heads": {
+        "read_tv": 0.9359320106445179,
+        "write_l1": 1.825234443396691,
+        "read_argmax_change": 0.9384902143522833,
+        "write_argmax_change": 0.9362037871956718
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.001143183386584476,
+            "write_l1": 0.0010051913046080756,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.000571591693292238,
+            "write_l1": 0.0005025956523040378,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.0024230643716406292,
+            "write_l1": 0.0019682234879887803,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0012115321858203146,
+            "write_l1": 0.0009841117439943902,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.0017831238791125525,
+        "write_l1": 0.001486707396298428,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "all_heads": {
+        "read_tv": 0.0008915619395562762,
+        "write_l1": 0.000743353698149214,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "task": "dialogue",
+      "mode": "h2",
+      "seed": 1,
+      "stage": "phase",
+      "weights_sha256": "eef0bdc1c2cd5f7e6de6cd0d8849cb5ef6c7be74e639c52bbc0ad3cd66a5fa0b"
+    },
+    "dialogue-h2-2": {
+      "chunk": 512,
+      "read_count": 4292,
+      "write_count": 4436,
+      "across_heads": {
+        "read_tv": 0.9431719324017835,
+        "write_l1": 1.752552707592232,
+        "read_argmax_change": 0.9443150046598322,
+        "write_argmax_change": 0.9285392245266005
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.003186976353260624,
+            "write_l1": 0.0012776290224992995,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.001593488176630312,
+            "write_l1": 0.0006388145112496497,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.002554006663140514,
+            "write_l1": 0.0002896346383125201,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.001277003331570257,
+            "write_l1": 0.00014481731915626006,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.002870491508200569,
+        "write_l1": 0.0007836318304059097,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "all_heads": {
+        "read_tv": 0.0014352457541002845,
+        "write_l1": 0.00039181591520295487,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "task": "dialogue",
+      "mode": "h2",
+      "seed": 2,
+      "stage": "phase",
+      "weights_sha256": "05724b121c2a26f40fd6a2be818eb4688bd4a1119593ee70b187ec11be66b7d0"
+    },
+    "dialogue-h2-3": {
+      "chunk": 512,
+      "read_count": 4292,
+      "write_count": 4436,
+      "across_heads": {
+        "read_tv": 0.9983329987787023,
+        "write_l1": 1.8581923553812494,
+        "read_argmax_change": 1.0,
+        "write_argmax_change": 1.0
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.0008030240965223363,
+            "write_l1": 0.00031277668807030577,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.00040151204826116815,
+            "write_l1": 0.00015638834403515289,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.0009359467377008491,
+            "write_l1": 0.00048153088009534657,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.00046797336885042454,
+            "write_l1": 0.00024076544004767328,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.0008694854171115927,
+        "write_l1": 0.00039715378408282614,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "all_heads": {
+        "read_tv": 0.00043474270855579634,
+        "write_l1": 0.00019857689204141307,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "task": "dialogue",
+      "mode": "h2",
+      "seed": 3,
+      "stage": "phase",
+      "weights_sha256": "4987eb23a3e3432f9753c3320d0d40291310a7e1ee9a11d65ee7ebc58d7c7654"
+    },
+    "dialogue-h4-0": {
+      "chunk": 512,
+      "read_count": 4292,
+      "write_count": 4436,
+      "across_heads": {
+        "read_tv": 0.945824633296059,
+        "write_l1": 1.8378196996028893,
+        "read_argmax_change": 0.9472273998136067,
+        "write_argmax_change": 0.9484520589119326
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.0008316588587694831,
+            "write_l1": 0.00016902115462407997,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0006237441440771123,
+            "write_l1": 0.00012676586596806,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.0008525861322081304,
+            "write_l1": 0.00017369276702350415,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0006394395991560979,
+            "write_l1": 0.0001302695752676281,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.0008411901283143706,
+            "write_l1": 0.00025417974331115253,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.000630892596235778,
+            "write_l1": 0.00019063480748336437,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.0012061158716226927,
+            "write_l1": 0.0001959356624496875,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0009045869037170194,
+            "write_l1": 0.00014695174683726562,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.0009328877477286692,
+        "write_l1": 0.00019820733185210604,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "all_heads": {
+        "read_tv": 0.0006996658107965019,
+        "write_l1": 0.00014865549888907952,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "task": "dialogue",
+      "mode": "h4",
+      "seed": 0,
+      "stage": "phase",
+      "weights_sha256": "97242558fc0dbbb18c0daaa9ecdf49bd808ac4f3a3c7401a49bdb3bfedc288ac"
+    },
+    "dialogue-h4-1": {
+      "chunk": 512,
+      "read_count": 4292,
+      "write_count": 4436,
+      "across_heads": {
+        "read_tv": 0.9532947003712906,
+        "write_l1": 1.8922985270131967,
+        "read_argmax_change": 0.9553044423734078,
+        "write_argmax_change": 0.9527727682596934
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.003671523698947049,
+            "write_l1": 0.0007320010750631083,
+            "read_argmax_change": 0.0012426219322771047,
+            "write_argmax_change": 7.514277126540426e-05
+          },
+          "all_heads": {
+            "read_tv": 0.0027536427742102867,
+            "write_l1": 0.0005490008062973312,
+            "read_argmax_change": 0.0009319664492078285,
+            "write_argmax_change": 5.63570784490532e-05
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.004785345404010697,
+            "write_l1": 0.0011099773983805376,
+            "read_argmax_change": 0.0006989748369058714,
+            "write_argmax_change": 0.00015028554253080853
+          },
+          "all_heads": {
+            "read_tv": 0.0035890090530080227,
+            "write_l1": 0.0008324830487854033,
+            "read_argmax_change": 0.0005242311276794035,
+            "write_argmax_change": 0.0001127141568981064
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.001383210002627679,
+            "write_l1": 0.0007158492007109454,
+            "read_argmax_change": 0.0003883193538365952,
+            "write_argmax_change": 7.514277126540426e-05
+          },
+          "all_heads": {
+            "read_tv": 0.0010374075019707592,
+            "write_l1": 0.0005368869005332091,
+            "read_argmax_change": 0.0002912395153774464,
+            "write_argmax_change": 5.63570784490532e-05
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.004818822193860002,
+            "write_l1": 0.000982270348505891,
+            "read_argmax_change": 0.0005436470953712333,
+            "write_argmax_change": 7.514277126540426e-05
+          },
+          "all_heads": {
+            "read_tv": 0.0036141166453950014,
+            "write_l1": 0.0007367027613794182,
+            "read_argmax_change": 0.000407735321528425,
+            "write_argmax_change": 5.63570784490532e-05
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.0036647253248613568,
+        "write_l1": 0.0008850245056651206,
+        "read_argmax_change": 0.0007183908045977011,
+        "write_argmax_change": 9.392846408175532e-05
+      },
+      "all_heads": {
+        "read_tv": 0.0027485439936460175,
+        "write_l1": 0.0006637683792488405,
+        "read_argmax_change": 0.0005387931034482759,
+        "write_argmax_change": 7.04463480613165e-05
+      },
+      "task": "dialogue",
+      "mode": "h4",
+      "seed": 1,
+      "stage": "phase",
+      "weights_sha256": "31ad57db577083e1ceea0349eb2e1329b7998d9d3f3b4a7612861098e6ca1736"
+    },
+    "dialogue-h4-2": {
+      "chunk": 512,
+      "read_count": 4292,
+      "write_count": 4436,
+      "across_heads": {
+        "read_tv": 0.9672305671552499,
+        "write_l1": 0.7587582035085315,
+        "read_argmax_change": 0.9700605778191985,
+        "write_argmax_change": 0.9685151788397957
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.0028234995550691674,
+            "write_l1": 0.00032239658931131277,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0021176246663018755,
+            "write_l1": 0.0002417974419834846,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.002123937662736887,
+            "write_l1": 0.00028711955030724006,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0015929532470526653,
+            "write_l1": 0.00021533966273043004,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.0011584888970190823,
+            "write_l1": 0.00012541070918662878,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0008688666727643115,
+            "write_l1": 9.405803188997159e-05,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.0014721713569693636,
+            "write_l1": 0.0003547772707484823,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0011041285177270225,
+            "write_l1": 0.0002660829530613617,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.001894524367948625,
+        "write_l1": 0.000272426029888416,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "all_heads": {
+        "read_tv": 0.0014208932759614686,
+        "write_l1": 0.00020431952241631199,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "task": "dialogue",
+      "mode": "h4",
+      "seed": 2,
+      "stage": "phase",
+      "weights_sha256": "628297227179d201fbc553e937659d2faf97b1de4230a81422c9e333450ff37a"
+    },
+    "dialogue-h4-3": {
+      "chunk": 512,
+      "read_count": 4292,
+      "write_count": 4436,
+      "across_heads": {
+        "read_tv": 0.9677188845479128,
+        "write_l1": 1.8166010232900982,
+        "read_argmax_change": 0.9699440820130475,
+        "write_argmax_change": 0.9704688908926962
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.0009307923427322001,
+            "write_l1": 0.0008597594565756992,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0006980942570491501,
+            "write_l1": 0.0006448195924317744,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.0026306123039774583,
+            "write_l1": 0.0016395645528937872,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0019729592279830936,
+            "write_l1": 0.0012296734146703403,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.0021433728839746185,
+            "write_l1": 0.0009522301826961147,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0016075296629809639,
+            "write_l1": 0.000714172637022086,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.0021103001692517375,
+            "write_l1": 0.0014373216708456,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0015827251269388029,
+            "write_l1": 0.0010779912531342002,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.0019537694249840034,
+        "write_l1": 0.0012222189657528004,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "all_heads": {
+        "read_tv": 0.0014653270687380027,
+        "write_l1": 0.0009166642243146002,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "task": "dialogue",
+      "mode": "h4",
+      "seed": 3,
+      "stage": "phase",
+      "weights_sha256": "2638d6d0ffa004c6df7122aa459dbaea91707bdcbb80987d5976538d42e4d0f3"
+    },
+    "selective-h2-0": {
+      "chunk": 512,
+      "read_count": 64512,
+      "write_count": 64512,
+      "across_heads": {
+        "read_tv": 0.07715326967862647,
+        "write_l1": 0.013350367481565165,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.0,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.0,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.0,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.0,
+            "write_argmax_change": 0.0
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.0,
+        "write_l1": 0.0,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "all_heads": {
+        "read_tv": 0.0,
+        "write_l1": 0.0,
+        "read_argmax_change": 0.0,
+        "write_argmax_change": 0.0
+      },
+      "task": "selective",
+      "mode": "h2",
+      "seed": 0,
+      "stage": "sync",
+      "weights_sha256": "a54607c3719375735ec6709770e3d6268fda560a92e8f37a4e14fd9a14f128e7"
+    },
+    "selective-h2-1": {
+      "chunk": 512,
+      "read_count": 64512,
+      "write_count": 64512,
+      "across_heads": {
+        "read_tv": 0.8995685803982861,
+        "write_l1": 0.39104905840615956,
+        "read_argmax_change": 0.9592168898809523,
+        "write_argmax_change": 0.4506138392857143
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.7505322386382176,
+            "write_l1": 0.25786346974909397,
+            "read_argmax_change": 0.8391307043650794,
+            "write_argmax_change": 0.15128968253968253
+          },
+          "all_heads": {
+            "read_tv": 0.3752661193191088,
+            "write_l1": 0.12893173487454698,
+            "read_argmax_change": 0.4195653521825397,
+            "write_argmax_change": 0.07564484126984126
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.8710849062475087,
+            "write_l1": 0.28305296588063183,
+            "read_argmax_change": 0.9594339037698413,
+            "write_argmax_change": 0.3267144097222222
+          },
+          "all_heads": {
+            "read_tv": 0.43554245312375434,
+            "write_l1": 0.14152648294031592,
+            "read_argmax_change": 0.47971695188492064,
+            "write_argmax_change": 0.1633572048611111
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.8108085724428631,
+        "write_l1": 0.2704582178148629,
+        "read_argmax_change": 0.8992823040674603,
+        "write_argmax_change": 0.23900204613095238
+      },
+      "all_heads": {
+        "read_tv": 0.40540428622143154,
+        "write_l1": 0.13522910890743145,
+        "read_argmax_change": 0.4496411520337302,
+        "write_argmax_change": 0.11950102306547619
+      },
+      "task": "selective",
+      "mode": "h2",
+      "seed": 1,
+      "stage": "sync",
+      "weights_sha256": "a46cd1bf497727cb167019704ce8db7a40fce82f8decc964bbd33685cdfd4289"
+    },
+    "selective-h4-0": {
+      "chunk": 512,
+      "read_count": 64512,
+      "write_count": 64512,
+      "across_heads": {
+        "read_tv": 0.48326252309042234,
+        "write_l1": 0.013959865509928468,
+        "read_argmax_change": 0.49890718005952384,
+        "write_argmax_change": 0.0
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.28865125804321706,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.3326047867063492,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.2164884435324128,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.24945359002976192,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.8821857415408424,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.9978298611111112,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.6616393061556318,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.7483723958333334,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.28865125804321706,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.3326047867063492,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.2164884435324128,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.24945359002976192,
+            "write_argmax_change": 0.0
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.28865125804321706,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.3326047867063492,
+            "write_argmax_change": 0.0
+          },
+          "all_heads": {
+            "read_tv": 0.2164884435324128,
+            "write_l1": 0.0,
+            "read_argmax_change": 0.24945359002976192,
+            "write_argmax_change": 0.0
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.4370348789176234,
+        "write_l1": 0.0,
+        "read_argmax_change": 0.49891105530753965,
+        "write_argmax_change": 0.0
+      },
+      "all_heads": {
+        "read_tv": 0.32777615918821756,
+        "write_l1": 0.0,
+        "read_argmax_change": 0.37418329148065477,
+        "write_argmax_change": 0.0
+      },
+      "task": "selective",
+      "mode": "h4",
+      "seed": 0,
+      "stage": "sync",
+      "weights_sha256": "06280f54981e14396c2ff8f971d0beb6971f75bb48714f9363f3f3874f94934b"
+    },
+    "selective-h4-1": {
+      "chunk": 512,
+      "read_count": 64512,
+      "write_count": 64512,
+      "across_heads": {
+        "read_tv": 0.7193576144558225,
+        "write_l1": 0.3109749539839573,
+        "read_argmax_change": 0.7689577132936508,
+        "write_argmax_change": 0.38623046875
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.4480600897625596,
+            "write_l1": 0.12027418071181141,
+            "read_argmax_change": 0.5105355076058201,
+            "write_argmax_change": 0.09051545965608465
+          },
+          "all_heads": {
+            "read_tv": 0.3360450673219197,
+            "write_l1": 0.09020563553385856,
+            "read_argmax_change": 0.38290163070436506,
+            "write_argmax_change": 0.06788659474206349
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.8232213503926924,
+            "write_l1": 0.25396399820917026,
+            "read_argmax_change": 0.9119181960978836,
+            "write_argmax_change": 0.26927806712962965
+          },
+          "all_heads": {
+            "read_tv": 0.6174160127945193,
+            "write_l1": 0.1904729986568777,
+            "read_argmax_change": 0.6839386470734127,
+            "write_argmax_change": 0.2019585503472222
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.7267945626345017,
+            "write_l1": 0.2155469519982953,
+            "read_argmax_change": 0.8353381283068783,
+            "write_argmax_change": 0.1431568287037037
+          },
+          "all_heads": {
+            "read_tv": 0.5450959219758763,
+            "write_l1": 0.1616602139987215,
+            "read_argmax_change": 0.6265035962301587,
+            "write_argmax_change": 0.10736762152777778
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.4480600897625596,
+            "write_l1": 0.12027418071181141,
+            "read_argmax_change": 0.5105355076058201,
+            "write_argmax_change": 0.09051545965608465
+          },
+          "all_heads": {
+            "read_tv": 0.3360450673219197,
+            "write_l1": 0.09020563553385856,
+            "read_argmax_change": 0.38290163070436506,
+            "write_argmax_change": 0.06788659474206349
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.6115340231380784,
+        "write_l1": 0.1775148279077721,
+        "read_argmax_change": 0.6920818349041005,
+        "write_argmax_change": 0.14836645378637567
+      },
+      "all_heads": {
+        "read_tv": 0.4586505173535588,
+        "write_l1": 0.13313612093082908,
+        "read_argmax_change": 0.5190613761780754,
+        "write_argmax_change": 0.11127484033978174
+      },
+      "task": "selective",
+      "mode": "h4",
+      "seed": 1,
+      "stage": "sync",
+      "weights_sha256": "724142ec8a3bd69f4e58ea357a179d7e64951106640fbeb00c3c6f8b0ec70513"
+    },
+    "pcfg-h2-0": {
+      "chunk": 512,
+      "read_count": 32768,
+      "write_count": 32768,
+      "across_heads": {
+        "read_tv": 0.9524855153849145,
+        "write_l1": 0.4583297112611433,
+        "read_argmax_change": 0.970794677734375,
+        "write_argmax_change": 0.971282958984375
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.04139675116901741,
+            "write_l1": 0.009122086454400036,
+            "read_argmax_change": 0.009490966796875,
+            "write_argmax_change": 0.00299072265625
+          },
+          "all_heads": {
+            "read_tv": 0.020698375584508703,
+            "write_l1": 0.004561043227200018,
+            "read_argmax_change": 0.0047454833984375,
+            "write_argmax_change": 0.001495361328125
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.025270404329903066,
+            "write_l1": 0.013464830111280971,
+            "read_argmax_change": 0.00250244140625,
+            "write_argmax_change": 0.0020751953125
+          },
+          "all_heads": {
+            "read_tv": 0.012635202164951533,
+            "write_l1": 0.0067324150556404855,
+            "read_argmax_change": 0.001251220703125,
+            "write_argmax_change": 0.00103759765625
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.03333357774946023,
+        "write_l1": 0.011293458282840504,
+        "read_argmax_change": 0.0059967041015625,
+        "write_argmax_change": 0.002532958984375
+      },
+      "all_heads": {
+        "read_tv": 0.016666788874730117,
+        "write_l1": 0.005646729141420252,
+        "read_argmax_change": 0.00299835205078125,
+        "write_argmax_change": 0.0012664794921875
+      },
+      "task": "pcfg",
+      "mode": "h2",
+      "seed": 0,
+      "stage": "phase",
+      "weights_sha256": "91f1c54b2448e93d92e6182446901340194ebce8c139450106fc5dd1056aa6e9"
+    },
+    "pcfg-h2-1": {
+      "chunk": 512,
+      "read_count": 32768,
+      "write_count": 32768,
+      "across_heads": {
+        "read_tv": 0.9441030827970707,
+        "write_l1": 0.4172505444726369,
+        "read_argmax_change": 0.950958251953125,
+        "write_argmax_change": 0.95068359375
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.0887486670926577,
+            "write_l1": 0.020067560183168326,
+            "read_argmax_change": 0.069305419921875,
+            "write_argmax_change": 0.0076904296875
+          },
+          "all_heads": {
+            "read_tv": 0.04437433354632885,
+            "write_l1": 0.010033780091584163,
+            "read_argmax_change": 0.0346527099609375,
+            "write_argmax_change": 0.00384521484375
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.007995107506623403,
+            "write_l1": 0.0019293506873166496,
+            "read_argmax_change": 0.002471923828125,
+            "write_argmax_change": 0.000396728515625
+          },
+          "all_heads": {
+            "read_tv": 0.003997553753311701,
+            "write_l1": 0.0009646753436583248,
+            "read_argmax_change": 0.0012359619140625,
+            "write_argmax_change": 0.0001983642578125
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.04837188729964055,
+        "write_l1": 0.010998455435242489,
+        "read_argmax_change": 0.035888671875,
+        "write_argmax_change": 0.0040435791015625
+      },
+      "all_heads": {
+        "read_tv": 0.024185943649820275,
+        "write_l1": 0.005499227717621244,
+        "read_argmax_change": 0.0179443359375,
+        "write_argmax_change": 0.00202178955078125
+      },
+      "task": "pcfg",
+      "mode": "h2",
+      "seed": 1,
+      "stage": "phase",
+      "weights_sha256": "37d61a1d2055e0440f026696bf7011dae61ccbfedb5d2ba2c2e9df2e29d0e97d"
+    },
+    "pcfg-h4-0": {
+      "chunk": 512,
+      "read_count": 32768,
+      "write_count": 32768,
+      "across_heads": {
+        "read_tv": 0.8651567339873054,
+        "write_l1": 0.4797667802458343,
+        "read_argmax_change": 0.9507395426432291,
+        "write_argmax_change": 0.9265645345052084
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.06996880498156881,
+            "write_l1": 0.017505256053919144,
+            "read_argmax_change": 0.138946533203125,
+            "write_argmax_change": 0.019419352213541668
+          },
+          "all_heads": {
+            "read_tv": 0.0524766037361766,
+            "write_l1": 0.013128942040439358,
+            "read_argmax_change": 0.10420989990234375,
+            "write_argmax_change": 0.01456451416015625
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.0782800100585469,
+            "write_l1": 0.03366368982818113,
+            "read_argmax_change": 0.1685791015625,
+            "write_argmax_change": 0.036997477213541664
+          },
+          "all_heads": {
+            "read_tv": 0.058710007543910175,
+            "write_l1": 0.02524776737113585,
+            "read_argmax_change": 0.126434326171875,
+            "write_argmax_change": 0.02774810791015625
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.1887794446369754,
+            "write_l1": 0.055040065839341644,
+            "read_argmax_change": 0.2698262532552083,
+            "write_argmax_change": 0.050028483072916664
+          },
+          "all_heads": {
+            "read_tv": 0.14158458347773156,
+            "write_l1": 0.04128004937950623,
+            "read_argmax_change": 0.20236968994140625,
+            "write_argmax_change": 0.0375213623046875
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.06548794564007522,
+            "write_l1": 0.02114562684881634,
+            "read_argmax_change": 0.150726318359375,
+            "write_argmax_change": 0.023162841796875
+          },
+          "all_heads": {
+            "read_tv": 0.04911595923005642,
+            "write_l1": 0.015859220136612256,
+            "read_argmax_change": 0.11304473876953125,
+            "write_argmax_change": 0.01737213134765625
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.10062905132929159,
+        "write_l1": 0.03183865964256456,
+        "read_argmax_change": 0.18201955159505206,
+        "write_argmax_change": 0.03240203857421875
+      },
+      "all_heads": {
+        "read_tv": 0.07547178849696869,
+        "write_l1": 0.023878994731923425,
+        "read_argmax_change": 0.13651466369628906,
+        "write_argmax_change": 0.024301528930664062
+      },
+      "task": "pcfg",
+      "mode": "h4",
+      "seed": 0,
+      "stage": "phase",
+      "weights_sha256": "569d4272fbc52da9632c9b1631b90c11a2ed4887f3335ac7002ba13bdf234f56"
+    },
+    "pcfg-h4-1": {
+      "chunk": 512,
+      "read_count": 32768,
+      "write_count": 32768,
+      "across_heads": {
+        "read_tv": 0.9096743925509827,
+        "write_l1": 0.32443263373567177,
+        "read_argmax_change": 0.9573160807291666,
+        "write_argmax_change": 0.9588572184244791
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.05311631635137093,
+            "write_l1": 0.009214454001352564,
+            "read_argmax_change": 0.07635498046875,
+            "write_argmax_change": 0.010762532552083334
+          },
+          "all_heads": {
+            "read_tv": 0.0398372372635282,
+            "write_l1": 0.006910840501014423,
+            "read_argmax_change": 0.0572662353515625,
+            "write_argmax_change": 0.0080718994140625
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.004566541536304765,
+            "write_l1": 0.004326172156721656,
+            "read_argmax_change": 0.0010172526041666667,
+            "write_argmax_change": 0.006642659505208333
+          },
+          "all_heads": {
+            "read_tv": 0.0034249061522285736,
+            "write_l1": 0.003244629117541242,
+            "read_argmax_change": 0.000762939453125,
+            "write_argmax_change": 0.00498199462890625
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.004313813253521852,
+            "write_l1": 0.002064222267815115,
+            "read_argmax_change": 0.0009663899739583334,
+            "write_argmax_change": 0.0008443196614583334
+          },
+          "all_heads": {
+            "read_tv": 0.003235359940141388,
+            "write_l1": 0.001548166700861336,
+            "read_argmax_change": 0.00072479248046875,
+            "write_argmax_change": 0.00063323974609375
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.004417436644585739,
+            "write_l1": 0.0024476330744180306,
+            "read_argmax_change": 0.0009867350260416667,
+            "write_argmax_change": 0.003916422526041667
+          },
+          "all_heads": {
+            "read_tv": 0.0033130774834393044,
+            "write_l1": 0.001835724805813523,
+            "read_argmax_change": 0.00074005126953125,
+            "write_argmax_change": 0.00293731689453125
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.01660352694644582,
+        "write_l1": 0.004513120375076842,
+        "read_argmax_change": 0.019831339518229168,
+        "write_argmax_change": 0.005541483561197917
+      },
+      "all_heads": {
+        "read_tv": 0.012452645209834365,
+        "write_l1": 0.003384840281307631,
+        "read_argmax_change": 0.014873504638671875,
+        "write_argmax_change": 0.0041561126708984375
+      },
+      "task": "pcfg",
+      "mode": "h4",
+      "seed": 1,
+      "stage": "phase",
+      "weights_sha256": "ad136b6175c25ec1a63362e3a12a1e41186f99b2b637da918df705e5b46f138b"
+    },
+    "bytes-h2-0": {
+      "chunk": 512,
+      "read_count": 52111,
+      "write_count": 52111,
+      "across_heads": {
+        "read_tv": 0.9412203975217286,
+        "write_l1": 0.2967006726636301,
+        "read_argmax_change": 0.973518067202702,
+        "write_argmax_change": 0.9737483448792001
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.04241833665674705,
+            "write_l1": 0.007728291252631913,
+            "read_argmax_change": 0.02907255665790332,
+            "write_argmax_change": 0.011437124599412792
+          },
+          "all_heads": {
+            "read_tv": 0.021209168328373527,
+            "write_l1": 0.0038641456263159564,
+            "read_argmax_change": 0.01453627832895166,
+            "write_argmax_change": 0.005718562299706396
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.075709180968095,
+            "write_l1": 0.011965345918561453,
+            "read_argmax_change": 0.06491911496613,
+            "write_argmax_change": 0.022298555007579973
+          },
+          "all_heads": {
+            "read_tv": 0.0378545904840475,
+            "write_l1": 0.0059826729592807265,
+            "read_argmax_change": 0.032459557483065,
+            "write_argmax_change": 0.011149277503789986
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.05906375881242102,
+        "write_l1": 0.009846818585596682,
+        "read_argmax_change": 0.04699583581201666,
+        "write_argmax_change": 0.016867839803496383
+      },
+      "all_heads": {
+        "read_tv": 0.029531879406210514,
+        "write_l1": 0.004923409292798341,
+        "read_argmax_change": 0.02349791790600833,
+        "write_argmax_change": 0.008433919901748192
+      },
+      "task": "bytes",
+      "mode": "h2",
+      "seed": 0,
+      "stage": "phase",
+      "weights_sha256": "c96f4b369e1086c3775a30091b8e0564a9587a9110c49853b46cc8ba5bddd31e"
+    },
+    "bytes-h2-1": {
+      "chunk": 512,
+      "read_count": 52111,
+      "write_count": 52111,
+      "across_heads": {
+        "read_tv": 0.9313652359538028,
+        "write_l1": 0.25735306730901114,
+        "read_argmax_change": 0.9591640920343114,
+        "write_argmax_change": 0.9583964997793172
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.06874798037455668,
+            "write_l1": 0.010545275319304872,
+            "read_argmax_change": 0.058739997313427106,
+            "write_argmax_change": 0.01757786263936597
+          },
+          "all_heads": {
+            "read_tv": 0.03437399018727834,
+            "write_l1": 0.005272637659652436,
+            "read_argmax_change": 0.029369998656713553,
+            "write_argmax_change": 0.008788931319682985
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.02131966148165866,
+            "write_l1": 0.002684403860858393,
+            "read_argmax_change": 0.01836464470073497,
+            "write_argmax_change": 0.006255876878202299
+          },
+          "all_heads": {
+            "read_tv": 0.01065983074082933,
+            "write_l1": 0.0013422019304291965,
+            "read_argmax_change": 0.009182322350367485,
+            "write_argmax_change": 0.0031279384391011494
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.04503382092810767,
+        "write_l1": 0.006614839590081633,
+        "read_argmax_change": 0.03855232100708104,
+        "write_argmax_change": 0.011916869758784135
+      },
+      "all_heads": {
+        "read_tv": 0.022516910464053835,
+        "write_l1": 0.0033074197950408164,
+        "read_argmax_change": 0.01927616050354052,
+        "write_argmax_change": 0.005958434879392067
+      },
+      "task": "bytes",
+      "mode": "h2",
+      "seed": 1,
+      "stage": "phase",
+      "weights_sha256": "393a4a9fbd9eaa22846ed41c367b0225fbaf254aa3eb875a5ed720f93a92e1a3"
+    },
+    "bytes-h4-0": {
+      "chunk": 512,
+      "read_count": 52111,
+      "write_count": 52111,
+      "across_heads": {
+        "read_tv": 0.9268778503035329,
+        "write_l1": 0.24708382682243443,
+        "read_argmax_change": 0.9749445094765661,
+        "write_argmax_change": 0.957903961415696
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.0688516492158552,
+            "write_l1": 0.009462956191875772,
+            "read_argmax_change": 0.08821553990520235,
+            "write_argmax_change": 0.028771916358030614
+          },
+          "all_heads": {
+            "read_tv": 0.05163873691189139,
+            "write_l1": 0.0070972171439068294,
+            "read_argmax_change": 0.06616165492890176,
+            "write_argmax_change": 0.02157893726852296
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.11335486731625578,
+            "write_l1": 0.012248574913392892,
+            "read_argmax_change": 0.16124554636577051,
+            "write_argmax_change": 0.04016426474256875
+          },
+          "all_heads": {
+            "read_tv": 0.08501615048719183,
+            "write_l1": 0.009186431185044669,
+            "read_argmax_change": 0.12093415977432788,
+            "write_argmax_change": 0.03012319855692656
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.09333478416422752,
+            "write_l1": 0.008293967995179915,
+            "read_argmax_change": 0.12143949134219903,
+            "write_argmax_change": 0.03733696660334031
+          },
+          "all_heads": {
+            "read_tv": 0.07000108812317066,
+            "write_l1": 0.006220475996384937,
+            "read_argmax_change": 0.09107961850664927,
+            "write_argmax_change": 0.02800272495250523
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.11809225157629956,
+            "write_l1": 0.012519059635682056,
+            "read_argmax_change": 0.16820504947771744,
+            "write_argmax_change": 0.04460990321940985
+          },
+          "all_heads": {
+            "read_tv": 0.08856918868222469,
+            "write_l1": 0.009389294726761543,
+            "read_argmax_change": 0.1261537871082881,
+            "write_argmax_change": 0.033457427414557386
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.09840838806815952,
+        "write_l1": 0.010631139684032658,
+        "read_argmax_change": 0.13477640677272235,
+        "write_argmax_change": 0.03772076273083738
+      },
+      "all_heads": {
+        "read_tv": 0.07380629105111965,
+        "write_l1": 0.007973354763024494,
+        "read_argmax_change": 0.10108230507954175,
+        "write_argmax_change": 0.028290572048128036
+      },
+      "task": "bytes",
+      "mode": "h4",
+      "seed": 0,
+      "stage": "phase",
+      "weights_sha256": "b6bee54ecb1e46b14de5aaf19c3b3591143e33ecddb5543a1777d861c3925dda"
+    },
+    "bytes-h4-1": {
+      "chunk": 512,
+      "read_count": 52111,
+      "write_count": 52111,
+      "across_heads": {
+        "read_tv": 0.908236669525008,
+        "write_l1": 0.258809945374311,
+        "read_argmax_change": 0.9585468199292536,
+        "write_argmax_change": 0.9544561928703472
+      },
+      "donors": [
+        {
+          "donor": 0,
+          "recipients": {
+            "read_tv": 0.09920398998528478,
+            "write_l1": 0.010357716875099371,
+            "read_argmax_change": 0.13210262708449272,
+            "write_argmax_change": 0.028887055196279737
+          },
+          "all_heads": {
+            "read_tv": 0.07440299248896358,
+            "write_l1": 0.007768287656324528,
+            "read_argmax_change": 0.09907697031336954,
+            "write_argmax_change": 0.021665291397209803
+          }
+        },
+        {
+          "donor": 1,
+          "recipients": {
+            "read_tv": 0.10170439395738713,
+            "write_l1": 0.011682236670882166,
+            "read_argmax_change": 0.13567832767234045,
+            "write_argmax_change": 0.029814562504397665
+          },
+          "all_heads": {
+            "read_tv": 0.07627829546804035,
+            "write_l1": 0.008761677503161624,
+            "read_argmax_change": 0.10175874575425534,
+            "write_argmax_change": 0.02236092187829825
+          }
+        },
+        {
+          "donor": 2,
+          "recipients": {
+            "read_tv": 0.04622868014425908,
+            "write_l1": 0.006414026129033868,
+            "read_argmax_change": 0.041360429339934626,
+            "write_argmax_change": 0.01336250183902311
+          },
+          "all_heads": {
+            "read_tv": 0.03467151010819431,
+            "write_l1": 0.004810519596775401,
+            "read_argmax_change": 0.03102032200495097,
+            "write_argmax_change": 0.010021876379267334
+          }
+        },
+        {
+          "donor": 3,
+          "recipients": {
+            "read_tv": 0.09797351762228956,
+            "write_l1": 0.009521280234331768,
+            "read_argmax_change": 0.13335636110098315,
+            "write_argmax_change": 0.027921168275412103
+          },
+          "all_heads": {
+            "read_tv": 0.07348013821671717,
+            "write_l1": 0.007140960175748825,
+            "read_argmax_change": 0.10001727082573737,
+            "write_argmax_change": 0.020940876206559076
+          }
+        }
+      ],
+      "recipients": {
+        "read_tv": 0.08627764542730514,
+        "write_l1": 0.009493814977336793,
+        "read_argmax_change": 0.11062443629943773,
+        "write_argmax_change": 0.024996321953778156
+      },
+      "all_heads": {
+        "read_tv": 0.06470823407047885,
+        "write_l1": 0.007120361233002595,
+        "read_argmax_change": 0.08296832722457831,
+        "write_argmax_change": 0.018747241465333617
+      },
+      "task": "bytes",
+      "mode": "h4",
+      "seed": 1,
+      "stage": "phase",
+      "weights_sha256": "e99868523ef65361d66522fe221b0e38512f9802a4a237b5db011ed33fb5f273"
+    }
+  },
+  "summary": {
+    "dialogue": {
+      "h2": {
+        "across_heads": {
+          "read_tv": 0.9691925100924151,
+          "write_l1": 1.843013409966411,
+          "read_argmax_change": 0.9707013047530288,
+          "write_argmax_change": 0.9661857529305681
+        },
+        "recipients": {
+          "read_tv": 0.001957130602436881,
+          "write_l1": 0.0007653295583895509,
+          "read_argmax_change": 5.824790307548928e-05,
+          "write_argmax_change": 0.0
+        },
+        "all_heads": {
+          "read_tv": 0.0009785653012184404,
+          "write_l1": 0.00038266477919477544,
+          "read_argmax_change": 2.912395153774464e-05,
+          "write_argmax_change": 0.0
+        }
+      },
+      "h4": {
+        "across_heads": {
+          "read_tv": 0.9585171963426281,
+          "write_l1": 1.5763693633536788,
+          "read_argmax_change": 0.9606341255048152,
+          "write_argmax_change": 0.9600522242260294
+        },
+        "recipients": {
+          "read_tv": 0.0021114767163806637,
+          "write_l1": 0.0006444692082896108,
+          "read_argmax_change": 0.00017959770114942528,
+          "write_argmax_change": 2.348211602043883e-05
+        },
+        "all_heads": {
+          "read_tv": 0.0015836075372854977,
+          "write_l1": 0.000483351906217208,
+          "read_argmax_change": 0.00013469827586206896,
+          "write_argmax_change": 1.7611587015329125e-05
+        }
+      }
+    },
+    "selective": {
+      "h2": {
+        "across_heads": {
+          "read_tv": 0.4883609250384563,
+          "write_l1": 0.20219971294386235,
+          "read_argmax_change": 0.47960844494047616,
+          "write_argmax_change": 0.22530691964285715
+        },
+        "recipients": {
+          "read_tv": 0.40540428622143154,
+          "write_l1": 0.13522910890743145,
+          "read_argmax_change": 0.4496411520337302,
+          "write_argmax_change": 0.11950102306547619
+        },
+        "all_heads": {
+          "read_tv": 0.20270214311071577,
+          "write_l1": 0.06761455445371573,
+          "read_argmax_change": 0.2248205760168651,
+          "write_argmax_change": 0.059750511532738096
+        }
+      },
+      "h4": {
+        "across_heads": {
+          "read_tv": 0.6013100687731224,
+          "write_l1": 0.16246740974694288,
+          "read_argmax_change": 0.6339324466765873,
+          "write_argmax_change": 0.193115234375
+        },
+        "recipients": {
+          "read_tv": 0.5242844510278508,
+          "write_l1": 0.08875741395388605,
+          "read_argmax_change": 0.59549644510582,
+          "write_argmax_change": 0.07418322689318783
+        },
+        "all_heads": {
+          "read_tv": 0.39321333827088817,
+          "write_l1": 0.06656806046541454,
+          "read_argmax_change": 0.44662233382936506,
+          "write_argmax_change": 0.05563742016989087
+        }
+      }
+    },
+    "pcfg": {
+      "h2": {
+        "across_heads": {
+          "read_tv": 0.9482942990909926,
+          "write_l1": 0.4377901278668901,
+          "read_argmax_change": 0.96087646484375,
+          "write_argmax_change": 0.9609832763671875
+        },
+        "recipients": {
+          "read_tv": 0.04085273252455039,
+          "write_l1": 0.011145956859041496,
+          "read_argmax_change": 0.02094268798828125,
+          "write_argmax_change": 0.00328826904296875
+        },
+        "all_heads": {
+          "read_tv": 0.020426366262275196,
+          "write_l1": 0.005572978429520748,
+          "read_argmax_change": 0.010471343994140625,
+          "write_argmax_change": 0.001644134521484375
+        }
+      },
+      "h4": {
+        "across_heads": {
+          "read_tv": 0.8874155632691441,
+          "write_l1": 0.40209970699075304,
+          "read_argmax_change": 0.9540278116861979,
+          "write_argmax_change": 0.9427108764648438
+        },
+        "recipients": {
+          "read_tv": 0.058616289137868705,
+          "write_l1": 0.0181758900088207,
+          "read_argmax_change": 0.10092544555664061,
+          "write_argmax_change": 0.018971761067708332
+        },
+        "all_heads": {
+          "read_tv": 0.04396221685340153,
+          "write_l1": 0.013631917506615528,
+          "read_argmax_change": 0.07569408416748047,
+          "write_argmax_change": 0.01422882080078125
+        }
+      }
+    },
+    "bytes": {
+      "h2": {
+        "across_heads": {
+          "read_tv": 0.9362928167377658,
+          "write_l1": 0.27702686998632065,
+          "read_argmax_change": 0.9663410796185067,
+          "write_argmax_change": 0.9660724223292587
+        },
+        "recipients": {
+          "read_tv": 0.052048789870264345,
+          "write_l1": 0.008230829087839158,
+          "read_argmax_change": 0.042774078409548846,
+          "write_argmax_change": 0.01439235478114026
+        },
+        "all_heads": {
+          "read_tv": 0.026024394935132172,
+          "write_l1": 0.004115414543919579,
+          "read_argmax_change": 0.021387039204774423,
+          "write_argmax_change": 0.00719617739057013
+        }
+      },
+      "h4": {
+        "across_heads": {
+          "read_tv": 0.9175572599142705,
+          "write_l1": 0.25294688609837274,
+          "read_argmax_change": 0.9667456647029098,
+          "write_argmax_change": 0.9561800771430216
+        },
+        "recipients": {
+          "read_tv": 0.09234301674773232,
+          "write_l1": 0.010062477330684726,
+          "read_argmax_change": 0.12270042153608005,
+          "write_argmax_change": 0.03135854234230777
+        },
+        "all_heads": {
+          "read_tv": 0.06925726256079925,
+          "write_l1": 0.007546857998013545,
+          "read_argmax_change": 0.09202531615206003,
+          "write_argmax_change": 0.023518906756730826
+        }
+      }
+    }
+  }
+}
