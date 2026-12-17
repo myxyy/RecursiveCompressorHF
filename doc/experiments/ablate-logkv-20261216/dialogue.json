@@ -1,0 +1,968 @@
+{
+  "summary": {
+    "cut-ffn-n2": {
+      "0-2048": {
+        "correct": 234,
+        "count": 8262,
+        "accuracy": 0.02832244008714597
+      },
+      "32768-65536": {
+        "correct": 3884,
+        "count": 140368,
+        "accuracy": 0.02767012424484213
+      }
+    },
+    "cut-ffn-n4": {
+      "0-2048": {
+        "correct": 234,
+        "count": 16524,
+        "accuracy": 0.014161220043572984
+      },
+      "32768-65536": {
+        "correct": 3884,
+        "count": 280736,
+        "accuracy": 0.013835062122421065
+      }
+    },
+    "cut-full-n2": {
+      "0-2048": {
+        "correct": 7941,
+        "count": 8262,
+        "accuracy": 0.9611474219317356
+      },
+      "32768-65536": {
+        "correct": 134634,
+        "count": 140368,
+        "accuracy": 0.9591502336714921
+      }
+    },
+    "cut-full-n4": {
+      "0-2048": {
+        "correct": 15631,
+        "count": 16524,
+        "accuracy": 0.9459573953038005
+      },
+      "32768-65536": {
+        "correct": 264604,
+        "count": 280736,
+        "accuracy": 0.9425367605152172
+      }
+    },
+    "cut-local-n2": {
+      "0-2048": {
+        "correct": 4396,
+        "count": 8262,
+        "accuracy": 0.532074558218349
+      },
+      "32768-65536": {
+        "correct": 74428,
+        "count": 140368,
+        "accuracy": 0.530234811353015
+      }
+    },
+    "cut-local-n4": {
+      "0-2048": {
+        "correct": 9332,
+        "count": 16524,
+        "accuracy": 0.5647542967804405
+      },
+      "32768-65536": {
+        "correct": 157354,
+        "count": 280736,
+        "accuracy": 0.56050524336031
+      }
+    },
+    "cut-point-n2": {
+      "0-2048": {
+        "correct": 435,
+        "count": 8262,
+        "accuracy": 0.052650689905591866
+      },
+      "32768-65536": {
+        "correct": 7475,
+        "count": 140368,
+        "accuracy": 0.05325287814886584
+      }
+    },
+    "cut-point-n4": {
+      "0-2048": {
+        "correct": 482,
+        "count": 16524,
+        "accuracy": 0.029169692568385377
+      },
+      "32768-65536": {
+        "correct": 8324,
+        "count": 280736,
+        "accuracy": 0.029650632622820017
+      }
+    },
+    "cut-self-n2": {
+      "0-2048": {
+        "correct": 1255,
+        "count": 8262,
+        "accuracy": 0.15190026627935124
+      },
+      "32768-65536": {
+        "correct": 21477,
+        "count": 140368,
+        "accuracy": 0.1530049583950758
+      }
+    },
+    "cut-self-n4": {
+      "0-2048": {
+        "correct": 3392,
+        "count": 16524,
+        "accuracy": 0.20527717259743403
+      },
+      "32768-65536": {
+        "correct": 57491,
+        "count": 280736,
+        "accuracy": 0.2047867035221703
+      }
+    },
+    "train-local-n2": {
+      "0-2048": {
+        "correct": 7227,
+        "count": 8262,
+        "accuracy": 0.8747276688453159
+      },
+      "32768-65536": {
+        "correct": 111473,
+        "count": 140368,
+        "accuracy": 0.7941482389148524
+      }
+    }
+  },
+  "raw": [
+    {
+      "task": "dialogue",
+      "retrained": false,
+      "teacher_forced": true,
+      "device": "cuda",
+      "precision": "bf16 autocast",
+      "chunk": 4096,
+      "batch": 4,
+      "examples": {
+        "batch_seeds": [
+          30000,
+          30001,
+          30002,
+          30003
+        ],
+        "streams_per_seed": 8,
+        "streams": 32,
+        "length": 65536,
+        "inputs_sha256": "1bc4f2982d4e9206eacbd9d318558c0e63a7ef114c8a23fea2ef64357424e92c",
+        "targets_sha256": "203da5bd1837532e1358b74d487d3e88fbbd54a427d1b16dd041d7adc9ee5ad1"
+      },
+      "rows": [
+        {
+          "seed": 0,
+          "mode": "full",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-0/final.pt",
+          "checkpoint_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parent_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 4131,
+              "get_accuracy": 1.0,
+              "complete_get_count": 4129,
+              "complete_get_correct": 4129,
+              "complete_get_accuracy": 1.0,
+              "get_predictions_sha256": "cd1ce86335a44b7cf5f6b0c81c20b142f3535dbfa595b10de3c46fcd87bc4f9f"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 70165,
+              "get_accuracy": 0.9997292830274707,
+              "complete_get_count": 70182,
+              "complete_get_correct": 70163,
+              "complete_get_accuracy": 0.9997292753127582,
+              "get_predictions_sha256": "d6a3175409a5eea14bcf255bcbfbbfe2eff6dae0a8d486cd5d1c6a41b02780e1"
+            }
+          },
+          "historical_check": {
+            "historical": {
+              "get_count": 4131,
+              "get_correct": 4131,
+              "complete_get_count": 4129,
+              "complete_get_correct": 4129
+            },
+            "stream_minus_historical": {
+              "get_count": 0,
+              "get_correct": 0,
+              "complete_get_count": 0,
+              "complete_get_correct": 0
+            },
+            "forward_minus_historical": {
+              "get_count": 0,
+              "get_correct": 0,
+              "complete_get_count": 0,
+              "complete_get_correct": 0
+            }
+          },
+          "seconds": 3.317169095011195
+        },
+        {
+          "seed": 0,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-0/final.pt",
+          "checkpoint_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parent_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 2269,
+              "get_accuracy": 0.5492616799806342,
+              "complete_get_count": 4129,
+              "complete_get_correct": 2267,
+              "complete_get_accuracy": 0.5490433519011867,
+              "get_predictions_sha256": "0bf8489d7ace14aa4282d9b1926cc833c9a6dfe6f94dcd219efabc7bcbddb547"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 38574,
+              "get_accuracy": 0.5496124472814317,
+              "complete_get_count": 70182,
+              "complete_get_correct": 38572,
+              "complete_get_accuracy": 0.5495996124362372,
+              "get_predictions_sha256": "f14829d279ce0f9de99727f3d73b05804cbfa58a4eab21ed46936078f0e47b18"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.8733004630194046
+        },
+        {
+          "seed": 0,
+          "mode": "self",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-0/final.pt",
+          "checkpoint_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parent_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parameters": 191685,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 552,
+              "get_accuracy": 0.1336238198983297,
+              "complete_get_count": 4129,
+              "complete_get_correct": 551,
+              "complete_get_accuracy": 0.13344635504964883,
+              "get_predictions_sha256": "17d0fdf159e9ac42a82ac321bf8b50e4cd93c100be5755c281bb49d0cf0efa93"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 9530,
+              "get_accuracy": 0.13578593411603784,
+              "complete_get_count": 70182,
+              "complete_get_correct": 9529,
+              "complete_get_accuracy": 0.13577555498560884,
+              "get_predictions_sha256": "99a5230527d635edc2a6c72a5b644742eb03f1849db7b8aaf13661d47f6fe488"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.6803702189936303
+        },
+        {
+          "seed": 0,
+          "mode": "point",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-0/final.pt",
+          "checkpoint_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parent_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parameters": 190533,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 406,
+              "get_accuracy": 0.09828128782377149,
+              "complete_get_count": 4129,
+              "complete_get_correct": 400,
+              "complete_get_accuracy": 0.09687575684185033,
+              "get_predictions_sha256": "eda2a17b65c09f6d9789fd8d23063dffd5fbcb630a255277d16c4fdd0b69e957"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 7195,
+              "get_accuracy": 0.10251624301835176,
+              "complete_get_count": 70182,
+              "complete_get_correct": 7025,
+              "complete_get_accuracy": 0.10009689094069704,
+              "get_predictions_sha256": "ce38e711972ed7e02875689a1cc17caef1b044a324b03f71dff7fa57f2cb9731"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.6297221760032699
+        },
+        {
+          "seed": 0,
+          "mode": "ffn",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-0/final.pt",
+          "checkpoint_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parent_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parameters": 134853,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 234,
+              "get_accuracy": 0.05664488017429194,
+              "complete_get_count": 4129,
+              "complete_get_correct": 231,
+              "complete_get_accuracy": 0.05594574957616857,
+              "get_predictions_sha256": "56e1c1233e87baded2b24139b499ac114e0d9d0bdab90bbe2211a357690332d8"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 3884,
+              "get_accuracy": 0.05534024848968426,
+              "complete_get_count": 70182,
+              "complete_get_correct": 3867,
+              "complete_get_accuracy": 0.05509959818756946,
+              "get_predictions_sha256": "a3264cab9b4c4f717473cb428aa8f25b7f9d8e114d1db9aeb71369eedc047015"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.5761465539981145
+        },
+        {
+          "seed": 1,
+          "mode": "full",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-1/final.pt",
+          "checkpoint_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parent_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 3810,
+              "get_accuracy": 0.9222948438634713,
+              "complete_get_count": 4129,
+              "complete_get_correct": 3808,
+              "complete_get_accuracy": 0.9222572051344151,
+              "get_predictions_sha256": "efff7eb0bd7d42b21738cbeb1ff97ac374c69272da62ee065a73655899de9887"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 64469,
+              "get_accuracy": 0.9185711843155135,
+              "complete_get_count": 70182,
+              "complete_get_correct": 64467,
+              "complete_get_accuracy": 0.9185688638112337,
+              "get_predictions_sha256": "61e1d4eb027bef98ad4a26e0f30d35506b44adccca244226a5d1234944894e72"
+            }
+          },
+          "historical_check": {
+            "historical": {
+              "get_count": 4131,
+              "get_correct": 3810,
+              "complete_get_count": 4129,
+              "complete_get_correct": 3808
+            },
+            "stream_minus_historical": {
+              "get_count": 0,
+              "get_correct": 0,
+              "complete_get_count": 0,
+              "complete_get_correct": 0
+            },
+            "forward_minus_historical": {
+              "get_count": 0,
+              "get_correct": 0,
+              "complete_get_count": 0,
+              "complete_get_correct": 0
+            }
+          },
+          "seconds": 2.5692437210236676
+        },
+        {
+          "seed": 1,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-1/final.pt",
+          "checkpoint_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parent_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 2127,
+              "get_accuracy": 0.5148874364560639,
+              "complete_get_count": 4129,
+              "complete_get_correct": 2118,
+              "complete_get_accuracy": 0.5129571324775974,
+              "get_predictions_sha256": "aab6d31ef8a6813b0a4bda71f54b18dc6b6e2987a1f6b4148f1e7db47238d3bb"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 35854,
+              "get_accuracy": 0.5108571754245982,
+              "complete_get_count": 70182,
+              "complete_get_correct": 35606,
+              "complete_get_accuracy": 0.5073380638910262,
+              "get_predictions_sha256": "5d6f5aff120cf533a351ac8711eadc22165e9662b6f53b13bb57c1d4733768c9"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.8611514499934856
+        },
+        {
+          "seed": 1,
+          "mode": "self",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-1/final.pt",
+          "checkpoint_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parent_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parameters": 191685,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 703,
+              "get_accuracy": 0.1701767126603728,
+              "complete_get_count": 4129,
+              "complete_get_correct": 700,
+              "complete_get_accuracy": 0.16953257447323808,
+              "get_predictions_sha256": "11597b9d33e92539cd4b2792d5db819b5c6b42558523238eb48be99637f5b44d"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 11947,
+              "get_accuracy": 0.17022398267411376,
+              "complete_get_count": 70182,
+              "complete_get_correct": 11925,
+              "complete_get_accuracy": 0.16991536291356757,
+              "get_predictions_sha256": "a00773ac1c24974e2b08917277eac4d125021a1c06e5fc6db6645b0780f1b413"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.6833450690028258
+        },
+        {
+          "seed": 1,
+          "mode": "point",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-1/final.pt",
+          "checkpoint_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parent_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parameters": 190533,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 29,
+              "get_accuracy": 0.007020091987412249,
+              "complete_get_count": 4129,
+              "complete_get_correct": 27,
+              "complete_get_accuracy": 0.006539113586824897,
+              "get_predictions_sha256": "c8cfedf75ff04208d8c61c72655b205c2b2a9dadaf562a738dde3dd85dd06da9"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 280,
+              "get_accuracy": 0.003989513279379916,
+              "complete_get_count": 70182,
+              "complete_get_correct": 223,
+              "complete_get_accuracy": 0.0031774529081530878,
+              "get_predictions_sha256": "1d77149a378307cb1864e9f2d29942ac583caa80f503f49efddb7526cbce638c"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.6303899350168649
+        },
+        {
+          "seed": 1,
+          "mode": "ffn",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-1/final.pt",
+          "checkpoint_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parent_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parameters": 134853,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 0,
+              "get_accuracy": 0.0,
+              "complete_get_count": 4129,
+              "complete_get_correct": 0,
+              "complete_get_accuracy": 0.0,
+              "get_predictions_sha256": "88926f65166375aedab42b13397dbf981f5f0a89ba6ba1c9aae14b59f95691c9"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 0,
+              "get_accuracy": 0.0,
+              "complete_get_count": 70182,
+              "complete_get_correct": 0,
+              "complete_get_accuracy": 0.0,
+              "get_predictions_sha256": "8b621ee43a18ebb6d00ca7d1e7c85b6461a2b45557d995d999ff8d7fd4900441"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.5785723589942791
+        },
+        {
+          "seed": 2,
+          "mode": "full",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-2/final.pt",
+          "checkpoint_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parent_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 3559,
+              "get_accuracy": 0.8615347373517308,
+              "complete_get_count": 4129,
+              "complete_get_correct": 3557,
+              "complete_get_accuracy": 0.861467667716154,
+              "get_predictions_sha256": "96cf8715b5b48b0205f222305c01a11a04b58d288f17eb683ec67f61791a38e4"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 59804,
+              "get_accuracy": 0.8521030434287017,
+              "complete_get_count": 70182,
+              "complete_get_correct": 59803,
+              "complete_get_accuracy": 0.8521130774272605,
+              "get_predictions_sha256": "bf9aaedb7b7d5316c9cedc62331ba97149457e68d68b39c276723e2117b1992b"
+            }
+          },
+          "historical_check": {
+            "historical": {
+              "get_count": 4131,
+              "get_correct": 3559,
+              "complete_get_count": 4129,
+              "complete_get_correct": 3557
+            },
+            "stream_minus_historical": {
+              "get_count": 0,
+              "get_correct": 0,
+              "complete_get_count": 0,
+              "complete_get_correct": 0
+            },
+            "forward_minus_historical": {
+              "get_count": 0,
+              "get_correct": 0,
+              "complete_get_count": 0,
+              "complete_get_correct": 0
+            }
+          },
+          "seconds": 2.4705344020039774
+        },
+        {
+          "seed": 2,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-2/final.pt",
+          "checkpoint_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parent_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 2239,
+              "get_accuracy": 0.541999515855725,
+              "complete_get_count": 4129,
+              "complete_get_correct": 2237,
+              "complete_get_accuracy": 0.541777670138048,
+              "get_predictions_sha256": "f396e383fefc9e08114bf3771f6b0fbc5cd62a253c3ecbecbd38809c7c9668ab"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 37936,
+              "get_accuracy": 0.5405220563091303,
+              "complete_get_count": 70182,
+              "complete_get_correct": 37935,
+              "complete_get_accuracy": 0.5405232110797641,
+              "get_predictions_sha256": "2e9da773a39a8de898ac07ebf0dff4e55e6278010d23c25a165a3951607d9134"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.8705185440194327
+        },
+        {
+          "seed": 2,
+          "mode": "self",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-2/final.pt",
+          "checkpoint_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parent_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parameters": 191685,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 1163,
+              "get_accuracy": 0.28152989590898087,
+              "complete_get_count": 4129,
+              "complete_get_correct": 1162,
+              "complete_get_accuracy": 0.2814240736255752,
+              "get_predictions_sha256": "d6299f2d992c8bcc56ef159c7d166c9db86f2735cd5a2f8d6defec2e8ac3ee38"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 20002,
+              "get_accuracy": 0.2849937307648467,
+              "complete_get_count": 70182,
+              "complete_get_correct": 20002,
+              "complete_get_accuracy": 0.28500185232680747,
+              "get_predictions_sha256": "1cbb8cd2eeaa0e1d64bf687e7495f1f0a04041a7ed60884e6195b657255edcf5"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.6731629880086984
+        },
+        {
+          "seed": 2,
+          "mode": "point",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-2/final.pt",
+          "checkpoint_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parent_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parameters": 190533,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 0,
+              "get_accuracy": 0.0,
+              "complete_get_count": 4129,
+              "complete_get_correct": 0,
+              "complete_get_accuracy": 0.0,
+              "get_predictions_sha256": "88926f65166375aedab42b13397dbf981f5f0a89ba6ba1c9aae14b59f95691c9"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 3,
+              "get_accuracy": 4.2744785136213384e-05,
+              "complete_get_count": 70182,
+              "complete_get_correct": 3,
+              "complete_get_accuracy": 4.274600324869625e-05,
+              "get_predictions_sha256": "6fdb700750d9d9c1c132128909d7a3897022fd5ecd4570d69e76742855da1b38"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.6383113499905448
+        },
+        {
+          "seed": 2,
+          "mode": "ffn",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-2/final.pt",
+          "checkpoint_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parent_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+          "parameters": 134853,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 0,
+              "get_accuracy": 0.0,
+              "complete_get_count": 4129,
+              "complete_get_correct": 0,
+              "complete_get_accuracy": 0.0,
+              "get_predictions_sha256": "88926f65166375aedab42b13397dbf981f5f0a89ba6ba1c9aae14b59f95691c9"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 0,
+              "get_accuracy": 0.0,
+              "complete_get_count": 70182,
+              "complete_get_correct": 0,
+              "complete_get_accuracy": 0.0,
+              "get_predictions_sha256": "8b621ee43a18ebb6d00ca7d1e7c85b6461a2b45557d995d999ff8d7fd4900441"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.5619858049903996
+        },
+        {
+          "seed": 3,
+          "mode": "full",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-3/final.pt",
+          "checkpoint_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parent_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 4131,
+              "get_accuracy": 1.0,
+              "complete_get_count": 4129,
+              "complete_get_correct": 4129,
+              "complete_get_accuracy": 1.0,
+              "get_predictions_sha256": "cd1ce86335a44b7cf5f6b0c81c20b142f3535dbfa595b10de3c46fcd87bc4f9f"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 70166,
+              "get_accuracy": 0.9997435312891827,
+              "complete_get_count": 70182,
+              "complete_get_correct": 70164,
+              "complete_get_accuracy": 0.9997435239805078,
+              "get_predictions_sha256": "7594b33712130a53e9bd6460ee52703711339a71ae6641eb3716b9d131a471e3"
+            }
+          },
+          "historical_check": {
+            "historical": {
+              "get_count": 4131,
+              "get_correct": 4131,
+              "complete_get_count": 4129,
+              "complete_get_correct": 4129
+            },
+            "stream_minus_historical": {
+              "get_count": 0,
+              "get_correct": 0,
+              "complete_get_count": 0,
+              "complete_get_correct": 0
+            },
+            "forward_minus_historical": {
+              "get_count": 0,
+              "get_correct": 0,
+              "complete_get_count": 0,
+              "complete_get_correct": 0
+            }
+          },
+          "seconds": 2.4391699099796824
+        },
+        {
+          "seed": 3,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-3/final.pt",
+          "checkpoint_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parent_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 2697,
+              "get_accuracy": 0.6528685548293391,
+              "complete_get_count": 4129,
+              "complete_get_correct": 2695,
+              "complete_get_accuracy": 0.6527004117219666,
+              "get_predictions_sha256": "770446b245453b1b2861bca8a8bb940620274b09f989a3368e06ca4513e5743b"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 44990,
+              "get_accuracy": 0.64102929442608,
+              "complete_get_count": 70182,
+              "complete_get_correct": 44988,
+              "complete_get_accuracy": 0.641019064717449,
+              "get_predictions_sha256": "78ccf40a00e655347b1ef12a95b2ba8b3d81aa3acf72760deb75e07011ca0a02"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.8338244830083568
+        },
+        {
+          "seed": 3,
+          "mode": "self",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-3/final.pt",
+          "checkpoint_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parent_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parameters": 191685,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 974,
+              "get_accuracy": 0.23577826192205278,
+              "complete_get_count": 4129,
+              "complete_get_correct": 973,
+              "complete_get_accuracy": 0.23565027851780093,
+              "get_predictions_sha256": "09b585ee0c54841640f4c82a395bd0435284c76b92e15220e67be03889608e62"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 16012,
+              "get_accuracy": 0.22814316653368288,
+              "complete_get_count": 70182,
+              "complete_get_correct": 16011,
+              "complete_get_accuracy": 0.22813541933829187,
+              "get_predictions_sha256": "e1d667be2c33e4a8f2f3c9ec5a477a9fc8fa3d62b47793bf7ad19ee50edbe2d7"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.6684371050214395
+        },
+        {
+          "seed": 3,
+          "mode": "point",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-3/final.pt",
+          "checkpoint_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parent_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parameters": 190533,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 47,
+              "get_accuracy": 0.011377390462357783,
+              "complete_get_count": 4129,
+              "complete_get_correct": 46,
+              "complete_get_accuracy": 0.011140712036812788,
+              "get_predictions_sha256": "87e96b025d0da4d1a885e46fc29504907db7f0a20db08106939d610c557d5955"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 846,
+              "get_accuracy": 0.012054029408412173,
+              "complete_get_count": 70182,
+              "complete_get_correct": 843,
+              "complete_get_accuracy": 0.012011626912883645,
+              "get_predictions_sha256": "3fe616abbb468f6702383afeb0a57f130b228ea3db0fa5a3c92bce4d42247ee3"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.6132091300096363
+        },
+        {
+          "seed": 3,
+          "mode": "ffn",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/dialogue-contextual-3/final.pt",
+          "checkpoint_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parent_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+          "parameters": 134853,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 0,
+              "get_accuracy": 0.0,
+              "complete_get_count": 4129,
+              "complete_get_correct": 0,
+              "complete_get_accuracy": 0.0,
+              "get_predictions_sha256": "88926f65166375aedab42b13397dbf981f5f0a89ba6ba1c9aae14b59f95691c9"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 0,
+              "get_accuracy": 0.0,
+              "complete_get_count": 70182,
+              "complete_get_correct": 0,
+              "complete_get_accuracy": 0.0,
+              "get_predictions_sha256": "8b621ee43a18ebb6d00ca7d1e7c85b6461a2b45557d995d999ff8d7fd4900441"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.5653892609989271
+        }
+      ],
+      "missing": []
+    },
+    {
+      "task": "dialogue",
+      "retrained": true,
+      "teacher_forced": true,
+      "device": "cuda",
+      "precision": "bf16 autocast",
+      "chunk": 4096,
+      "batch": 4,
+      "examples": {
+        "batch_seeds": [
+          30000,
+          30001,
+          30002,
+          30003
+        ],
+        "streams_per_seed": 8,
+        "streams": 32,
+        "length": 65536,
+        "inputs_sha256": "1bc4f2982d4e9206eacbd9d318558c0e63a7ef114c8a23fea2ef64357424e92c",
+        "targets_sha256": "203da5bd1837532e1358b74d487d3e88fbbd54a427d1b16dd041d7adc9ee5ad1"
+      },
+      "rows": [
+        {
+          "seed": 0,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/ablate-logkv-20261216/dialogue-local-0/phase/final.pt",
+          "checkpoint_sha256": "0319e545a55cbf97745cd3c814b5b8b658840cdd47ee1901a2f5ccc68277aed9",
+          "parent_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 3450,
+              "get_accuracy": 0.8351488743645606,
+              "complete_get_count": 4129,
+              "complete_get_correct": 3448,
+              "complete_get_accuracy": 0.8350690239767499,
+              "get_predictions_sha256": "a39a0ecb155326988f29606726127a7326e9e535eb1507debfab657cce35d999"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 57869,
+              "get_accuracy": 0.8245326570158441,
+              "complete_get_count": 70182,
+              "complete_get_correct": 57867,
+              "complete_get_accuracy": 0.8245276566641019,
+              "get_predictions_sha256": "39dffa1aabaaca31d555686e5891aa1c7f86bc484b976081bbfe594bfee2a011"
+            }
+          },
+          "historical_check": null,
+          "seconds": 1.5139892479928676
+        },
+        {
+          "seed": 1,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/ablate-logkv-20261216/dialogue-local-1/phase/final.pt",
+          "checkpoint_sha256": "f497c25c42bca3a7127bc0359cbb5306b1062c5169e9ae192d15dfdba9aadc33",
+          "parent_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_count": 4131,
+              "get_correct": 3777,
+              "get_accuracy": 0.9143064633260711,
+              "complete_get_count": 4129,
+              "complete_get_correct": 3776,
+              "complete_get_accuracy": 0.9145071445870671,
+              "get_predictions_sha256": "23b508b4eaf804f7d6506a130377c4c95b12be3da46a3bdc2707919281406588"
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_count": 70184,
+              "get_correct": 53604,
+              "get_accuracy": 0.7637638208138607,
+              "complete_get_count": 70182,
+              "complete_get_correct": 53602,
+              "complete_get_accuracy": 0.7637570887122054,
+              "get_predictions_sha256": "326b99b2ca6f1cb51f8a9932bbb5b6efab749513a985d49440f6f4339c53ee1b"
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.8458901509875432
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

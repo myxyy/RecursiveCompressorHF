@@ -1,0 +1,152 @@
+{
+  "cut-full": {
+    "many": {
+      "by_seed": [
+        128,
+        125,
+        128,
+        123
+      ],
+      "all_exact": 504,
+      "n": 512,
+      "request_exact": 65528,
+      "requests": 65536,
+      "digits": 655360,
+      "correct": 655352
+    },
+    "mixed": {
+      "by_seed": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "all_exact": 512,
+      "n": 512,
+      "request_exact": 16384,
+      "requests": 16384,
+      "digits": 120832,
+      "correct": 120832
+    }
+  },
+  "cut-point": {
+    "many": {
+      "by_seed": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "all_exact": 512,
+      "n": 512,
+      "request_exact": 65536,
+      "requests": 65536,
+      "digits": 655360,
+      "correct": 655360
+    },
+    "mixed": {
+      "by_seed": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "all_exact": 512,
+      "n": 512,
+      "request_exact": 16384,
+      "requests": 16384,
+      "digits": 120832,
+      "correct": 120832
+    }
+  },
+  "train-local": {
+    "many": {
+      "by_seed": [
+        128,
+        127,
+        108,
+        102
+      ],
+      "all_exact": 465,
+      "n": 512,
+      "request_exact": 65484,
+      "requests": 65536,
+      "digits": 655360,
+      "correct": 655308
+    },
+    "mixed": {
+      "by_seed": [
+        128,
+        128,
+        127,
+        124
+      ],
+      "all_exact": 507,
+      "n": 512,
+      "request_exact": 16379,
+      "requests": 16384,
+      "digits": 120832,
+      "correct": 120827
+    }
+  },
+  "train-point": {
+    "many": {
+      "by_seed": [
+        128,
+        119,
+        125,
+        98
+      ],
+      "all_exact": 470,
+      "n": 512,
+      "request_exact": 65487,
+      "requests": 65536,
+      "digits": 655360,
+      "correct": 655311
+    },
+    "mixed": {
+      "by_seed": [
+        128,
+        126,
+        127,
+        123
+      ],
+      "all_exact": 504,
+      "n": 512,
+      "request_exact": 16376,
+      "requests": 16384,
+      "digits": 120832,
+      "correct": 120824
+    }
+  },
+  "train-ffn": {
+    "many": {
+      "by_seed": [
+        122,
+        124,
+        108,
+        24
+      ],
+      "all_exact": 378,
+      "n": 512,
+      "request_exact": 65271,
+      "requests": 65536,
+      "digits": 655360,
+      "correct": 655095
+    },
+    "mixed": {
+      "by_seed": [
+        128,
+        128,
+        126,
+        97
+      ],
+      "all_exact": 479,
+      "n": 512,
+      "request_exact": 16350,
+      "requests": 16384,
+      "digits": 120832,
+      "correct": 120798
+    }
+  }
+}

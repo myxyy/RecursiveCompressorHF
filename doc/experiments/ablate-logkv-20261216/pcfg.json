@@ -1,0 +1,408 @@
+{
+  "summary": {
+    "cut-ffn-n2": {
+      "0-2048": {
+        "tokens": 16384,
+        "nll": 3.9961924076553146,
+        "illegal": 0.3354126055441906
+      },
+      "32768-65536": {
+        "tokens": 262144,
+        "nll": 3.9989302885663207,
+        "illegal": 0.33239386700124485
+      }
+    },
+    "cut-full-n2": {
+      "0-2048": {
+        "tokens": 16384,
+        "nll": 3.1767399126617137,
+        "illegal": 0.03879714354112096
+      },
+      "32768-65536": {
+        "tokens": 262144,
+        "nll": 3.1804343395375496,
+        "illegal": 0.03998342672842914
+      }
+    },
+    "cut-local-n2": {
+      "0-2048": {
+        "tokens": 16384,
+        "nll": 3.323264601678475,
+        "illegal": 0.08478210876222203
+      },
+      "32768-65536": {
+        "tokens": 262144,
+        "nll": 3.337270888136757,
+        "illegal": 0.08676006778322742
+      }
+    },
+    "cut-point-n2": {
+      "0-2048": {
+        "tokens": 16384,
+        "nll": 3.895096602384001,
+        "illegal": 0.21090873712962122
+      },
+      "32768-65536": {
+        "tokens": 262144,
+        "nll": 3.9152621430121144,
+        "illegal": 0.21004845395789695
+      }
+    },
+    "cut-self-n2": {
+      "0-2048": {
+        "tokens": 16384,
+        "nll": 3.4185506236754453,
+        "illegal": 0.10511430275209577
+      },
+      "32768-65536": {
+        "tokens": 262144,
+        "nll": 3.4364482845476143,
+        "illegal": 0.10599783155084136
+      }
+    },
+    "train-local-n2": {
+      "0-2048": {
+        "tokens": 16384,
+        "nll": 3.176178746605723,
+        "illegal": 0.03929298768241729
+      },
+      "32768-65536": {
+        "tokens": 262144,
+        "nll": 3.1852372400606352,
+        "illegal": 0.04312884704588926
+      }
+    }
+  },
+  "raw": [
+    {
+      "task": "pcfg",
+      "retrained": false,
+      "teacher_forced": true,
+      "device": "cuda",
+      "precision": "bf16 autocast",
+      "chunk": 4096,
+      "batch": 4,
+      "examples": {
+        "oracle_seeds": [
+          50000,
+          50001,
+          50002,
+          50003
+        ],
+        "streams": 4,
+        "length": 65536,
+        "inputs_sha256": "6f0225494280b10208e53a184d501085dfd3eb96b4d53fe92b926be82da04c59",
+        "targets_sha256": "80a0c83b1e83a3100fd257649a48bfad0834ffb58568ea11169020d5c16d4d2f"
+      },
+      "rows": [
+        {
+          "seed": 0,
+          "mode": "full",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-0/final.pt",
+          "checkpoint_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parent_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.1693093785064583,
+              "illegal_probability": 0.03686189866881229
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.1765855694342764,
+              "illegal_probability": 0.03841658321068431
+            }
+          },
+          "historical_check": {
+            "0-2048": {
+              "illegal_probability": 0.0,
+              "nll": 0.0
+            },
+            "32768-65536": {
+              "illegal_probability": 0.0,
+              "nll": 0.0
+            }
+          },
+          "seconds": 0.9663789340120275
+        },
+        {
+          "seed": 0,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-0/final.pt",
+          "checkpoint_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parent_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.3360020232259693,
+              "illegal_probability": 0.08864728875324701
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.3556268374300187,
+              "illegal_probability": 0.09219160838282603
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.10073771100724116
+        },
+        {
+          "seed": 0,
+          "mode": "self",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-0/final.pt",
+          "checkpoint_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parent_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parameters": 191685,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.42727190516894,
+              "illegal_probability": 0.11129922949550775
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.4537030497358585,
+              "illegal_probability": 0.11330623113406124
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.07824556500418112
+        },
+        {
+          "seed": 0,
+          "mode": "point",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-0/final.pt",
+          "checkpoint_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parent_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parameters": 190533,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 4.097060267376946,
+              "illegal_probability": 0.17232043025487087
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 4.119058233497526,
+              "illegal_probability": 0.1714795413142085
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.07140157098183408
+        },
+        {
+          "seed": 0,
+          "mode": "ffn",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-0/final.pt",
+          "checkpoint_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parent_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parameters": 134853,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.9421263505143997,
+              "illegal_probability": 0.3586975149021967
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.9485530294503732,
+              "illegal_probability": 0.3558190390864182
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.06641534500522539
+        },
+        {
+          "seed": 1,
+          "mode": "full",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-1/final.pt",
+          "checkpoint_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parent_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.184170446816969,
+              "illegal_probability": 0.04073238841342963
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.184283109640823,
+              "illegal_probability": 0.04155027024617397
+            }
+          },
+          "historical_check": {
+            "0-2048": {
+              "illegal_probability": 0.0,
+              "nll": 0.0
+            },
+            "32768-65536": {
+              "illegal_probability": 0.0,
+              "nll": 0.0
+            }
+          },
+          "seconds": 0.29538052799762227
+        },
+        {
+          "seed": 1,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-1/final.pt",
+          "checkpoint_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parent_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.310527180130981,
+              "illegal_probability": 0.08091692877119705
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.3189149388434958,
+              "illegal_probability": 0.08132852718362882
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.09862497699214146
+        },
+        {
+          "seed": 1,
+          "mode": "self",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-1/final.pt",
+          "checkpoint_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parent_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parameters": 191685,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.4098293421819506,
+              "illegal_probability": 0.09892937600868379
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.4191935193593697,
+              "illegal_probability": 0.09868943196762148
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.07724679299280979
+        },
+        {
+          "seed": 1,
+          "mode": "point",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-1/final.pt",
+          "checkpoint_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parent_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parameters": 190533,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.6931329373910557,
+              "illegal_probability": 0.24949704400437156
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.7114660525267027,
+              "illegal_probability": 0.2486173666015854
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.07316824499866925
+        },
+        {
+          "seed": 1,
+          "mode": "ffn",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/phase-logkv-20261216/pcfg-contextual-1/final.pt",
+          "checkpoint_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parent_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parameters": 134853,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 4.050258464796229,
+              "illegal_probability": 0.3121276961861845
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 4.049307547682268,
+              "illegal_probability": 0.3089686949160715
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.06713250000029802
+        }
+      ],
+      "missing": []
+    },
+    {
+      "task": "pcfg",
+      "retrained": true,
+      "teacher_forced": true,
+      "device": "cuda",
+      "precision": "bf16 autocast",
+      "chunk": 4096,
+      "batch": 4,
+      "examples": {
+        "oracle_seeds": [
+          50000,
+          50001,
+          50002,
+          50003
+        ],
+        "streams": 4,
+        "length": 65536,
+        "inputs_sha256": "6f0225494280b10208e53a184d501085dfd3eb96b4d53fe92b926be82da04c59",
+        "targets_sha256": "80a0c83b1e83a3100fd257649a48bfad0834ffb58568ea11169020d5c16d4d2f"
+      },
+      "rows": [
+        {
+          "seed": 0,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/ablate-logkv-20261216/pcfg-local-0/phase/final.pt",
+          "checkpoint_sha256": "122fa84eee4a0cc91b82411871a7d2076a3ef7cb09971ee97ed7cc9d26023061",
+          "parent_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.2172851160359457,
+              "illegal_probability": 0.05868308559723445
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.219302976077435,
+              "illegal_probability": 0.05827401466290405
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.7655892279872205
+        },
+        {
+          "seed": 1,
+          "mode": "local",
+          "checkpoint": "/mnt/raid0/RecursiveCompressor/experiments/ablate-logkv-20261216/pcfg-local-1/phase/final.pt",
+          "checkpoint_sha256": "22b5fdd034b1f71ba876fb7a6933d7e245ac075700ed5124d2f44d2e4c02a254",
+          "parent_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+          "parameters": 228549,
+          "windows": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.1350723771755007,
+              "illegal_probability": 0.01990288976760013
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.1511715040438353,
+              "illegal_probability": 0.027983679428874475
+            }
+          },
+          "historical_check": null,
+          "seconds": 0.10440588399069384
+        }
+      ],
+      "missing": []
+    }
+  ]
+}

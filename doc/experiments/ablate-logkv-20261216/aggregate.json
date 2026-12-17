@@ -1,0 +1,1667 @@
+{
+  "conditions": {
+    "cut-full": {
+      "params": 218569,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1024,
+          "requests": 2048,
+          "request_exact": 2048,
+          "digits": 20480,
+          "correct": 20480,
+          "by_seed": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 6144,
+          "request_exact": 6144,
+          "digits": 46080,
+          "correct": 46080,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 128,
+          "requests": 512,
+          "request_exact": 512,
+          "digits": 5120,
+          "correct": 5120,
+          "by_seed": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 252,
+          "requests": 32768,
+          "request_exact": 32764,
+          "digits": 327680,
+          "correct": 327676,
+          "by_seed": [
+            64,
+            61,
+            64,
+            63
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33696,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 4096,
+          "request_exact": 4096,
+          "digits": 40960,
+          "correct": 40960,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "single": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 64,
+          "request_exact": 64,
+          "digits": 640,
+          "correct": 640,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "stream": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 256,
+          "request_exact": 256,
+          "digits": 2560,
+          "correct": 2560,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "copying": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 64,
+          "request_exact": 64,
+          "digits": 640,
+          "correct": 640,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    "cut-local": {
+      "params": 218569,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1024,
+          "requests": 2048,
+          "request_exact": 2048,
+          "digits": 20480,
+          "correct": 20480,
+          "by_seed": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 511,
+          "requests": 6144,
+          "request_exact": 6143,
+          "digits": 46080,
+          "correct": 46079,
+          "by_seed": [
+            128,
+            128,
+            128,
+            127
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 128,
+          "requests": 512,
+          "request_exact": 512,
+          "digits": 5120,
+          "correct": 5120,
+          "by_seed": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 253,
+          "requests": 32768,
+          "request_exact": 32765,
+          "digits": 327680,
+          "correct": 327677,
+          "by_seed": [
+            64,
+            62,
+            64,
+            63
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33696,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 4096,
+          "request_exact": 4096,
+          "digits": 40960,
+          "correct": 40960,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    "cut-self": {
+      "params": 181705,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1024,
+          "requests": 2048,
+          "request_exact": 2048,
+          "digits": 20480,
+          "correct": 20480,
+          "by_seed": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 6144,
+          "request_exact": 6144,
+          "digits": 46080,
+          "correct": 46080,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 128,
+          "requests": 512,
+          "request_exact": 512,
+          "digits": 5120,
+          "correct": 5120,
+          "by_seed": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 256,
+          "requests": 32768,
+          "request_exact": 32768,
+          "digits": 327680,
+          "correct": 327680,
+          "by_seed": [
+            64,
+            64,
+            64,
+            64
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33696,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 4096,
+          "request_exact": 4096,
+          "digits": 40960,
+          "correct": 40960,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    "cut-point": {
+      "params": 180553,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1024,
+          "requests": 2048,
+          "request_exact": 2048,
+          "digits": 20480,
+          "correct": 20480,
+          "by_seed": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 6144,
+          "request_exact": 6144,
+          "digits": 46080,
+          "correct": 46080,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 128,
+          "requests": 512,
+          "request_exact": 512,
+          "digits": 5120,
+          "correct": 5120,
+          "by_seed": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 256,
+          "requests": 32768,
+          "request_exact": 32768,
+          "digits": 327680,
+          "correct": 327680,
+          "by_seed": [
+            64,
+            64,
+            64,
+            64
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33696,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 4096,
+          "request_exact": 4096,
+          "digits": 40960,
+          "correct": 40960,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    "cut-ffn": {
+      "params": 124873,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1011,
+          "requests": 2048,
+          "request_exact": 2035,
+          "digits": 20480,
+          "correct": 20465,
+          "by_seed": [
+            256,
+            243,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 419,
+          "requests": 6144,
+          "request_exact": 6020,
+          "digits": 46080,
+          "correct": 45945,
+          "by_seed": [
+            128,
+            55,
+            127,
+            109
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 126,
+          "requests": 512,
+          "request_exact": 510,
+          "digits": 5120,
+          "correct": 5117,
+          "by_seed": [
+            32,
+            30,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 120,
+          "requests": 32768,
+          "request_exact": 31340,
+          "digits": 327680,
+          "correct": 326070,
+          "by_seed": [
+            63,
+            0,
+            48,
+            9
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33611,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 462,
+          "requests": 4096,
+          "request_exact": 4037,
+          "digits": 40960,
+          "correct": 40897,
+          "by_seed": [
+            128,
+            90,
+            128,
+            116
+          ]
+        }
+      }
+    },
+    "cut-first": {
+      "params": 171721,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1024,
+          "requests": 2048,
+          "request_exact": 2048,
+          "digits": 20480,
+          "correct": 20480,
+          "by_seed": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 6144,
+          "request_exact": 6144,
+          "digits": 46080,
+          "correct": 46080,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 128,
+          "requests": 512,
+          "request_exact": 512,
+          "digits": 5120,
+          "correct": 5120,
+          "by_seed": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 253,
+          "requests": 32768,
+          "request_exact": 32765,
+          "digits": 327680,
+          "correct": 327677,
+          "by_seed": [
+            64,
+            62,
+            64,
+            63
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33696,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 4096,
+          "request_exact": 4096,
+          "digits": 40960,
+          "correct": 40960,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    "cut-second": {
+      "params": 171721,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1012,
+          "requests": 2048,
+          "request_exact": 2036,
+          "digits": 20480,
+          "correct": 20465,
+          "by_seed": [
+            256,
+            244,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 411,
+          "requests": 6144,
+          "request_exact": 6014,
+          "digits": 46080,
+          "correct": 45938,
+          "by_seed": [
+            128,
+            53,
+            127,
+            103
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 125,
+          "requests": 512,
+          "request_exact": 509,
+          "digits": 5120,
+          "correct": 5116,
+          "by_seed": [
+            32,
+            29,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 112,
+          "requests": 32768,
+          "request_exact": 31272,
+          "digits": 327680,
+          "correct": 325993,
+          "by_seed": [
+            64,
+            0,
+            42,
+            6
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33605,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 456,
+          "requests": 4096,
+          "request_exact": 4031,
+          "digits": 40960,
+          "correct": 40890,
+          "by_seed": [
+            128,
+            90,
+            128,
+            110
+          ]
+        }
+      }
+    },
+    "cut-norecall": {
+      "params": 218569,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 0,
+          "requests": 2048,
+          "request_exact": 0,
+          "digits": 20480,
+          "correct": 2555,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 6144,
+          "request_exact": 68,
+          "digits": 46080,
+          "correct": 5429,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 0,
+          "requests": 512,
+          "request_exact": 0,
+          "digits": 5120,
+          "correct": 616,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 0,
+          "requests": 32768,
+          "request_exact": 0,
+          "digits": 327680,
+          "correct": 40718,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 5085,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 4096,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 5117,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "train-ffn": {
+      "params": 124873,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1024,
+          "requests": 2048,
+          "request_exact": 2048,
+          "digits": 20480,
+          "correct": 20480,
+          "by_seed": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 503,
+          "requests": 6144,
+          "request_exact": 6135,
+          "digits": 46080,
+          "correct": 46071,
+          "by_seed": [
+            128,
+            128,
+            128,
+            119
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 128,
+          "requests": 512,
+          "request_exact": 512,
+          "digits": 5120,
+          "correct": 5120,
+          "by_seed": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 195,
+          "requests": 32768,
+          "request_exact": 32644,
+          "digits": 327680,
+          "correct": 327556,
+          "by_seed": [
+            63,
+            63,
+            54,
+            15
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33693,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 507,
+          "requests": 4096,
+          "request_exact": 4091,
+          "digits": 40960,
+          "correct": 40955,
+          "by_seed": [
+            128,
+            128,
+            128,
+            123
+          ]
+        },
+        "single": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 64,
+          "request_exact": 64,
+          "digits": 640,
+          "correct": 640,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "stream": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 256,
+          "request_exact": 256,
+          "digits": 2560,
+          "correct": 2560,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "copying": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 64,
+          "request_exact": 64,
+          "digits": 640,
+          "correct": 640,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    "train-local": {
+      "params": 218569,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1024,
+          "requests": 2048,
+          "request_exact": 2048,
+          "digits": 20480,
+          "correct": 20480,
+          "by_seed": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 6144,
+          "request_exact": 6144,
+          "digits": 46080,
+          "correct": 46080,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 128,
+          "requests": 512,
+          "request_exact": 512,
+          "digits": 5120,
+          "correct": 5120,
+          "by_seed": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 244,
+          "requests": 32768,
+          "request_exact": 32755,
+          "digits": 327680,
+          "correct": 327667,
+          "by_seed": [
+            64,
+            64,
+            59,
+            57
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33694,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 512,
+          "requests": 4096,
+          "request_exact": 4096,
+          "digits": 40960,
+          "correct": 40960,
+          "by_seed": [
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "single": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 64,
+          "request_exact": 64,
+          "digits": 640,
+          "correct": 640,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "stream": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 256,
+          "request_exact": 256,
+          "digits": 2560,
+          "correct": 2560,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "copying": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 64,
+          "request_exact": 64,
+          "digits": 640,
+          "correct": 640,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        }
+      }
+    },
+    "train-bare": {
+      "params": 13129,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 256,
+          "requests": 2048,
+          "request_exact": 512,
+          "digits": 20480,
+          "correct": 8144,
+          "by_seed": [
+            0,
+            0,
+            256,
+            0
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 123,
+          "requests": 6144,
+          "request_exact": 1600,
+          "digits": 46080,
+          "correct": 17105,
+          "by_seed": [
+            0,
+            0,
+            123,
+            0
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 32,
+          "requests": 512,
+          "request_exact": 128,
+          "digits": 5120,
+          "correct": 1930,
+          "by_seed": [
+            0,
+            0,
+            32,
+            0
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 0,
+          "requests": 32768,
+          "request_exact": 7995,
+          "digits": 327680,
+          "correct": 121501,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 12791,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 125,
+          "requests": 4096,
+          "request_exact": 1021,
+          "digits": 40960,
+          "correct": 15529,
+          "by_seed": [
+            0,
+            0,
+            125,
+            0
+          ]
+        },
+        "single": {
+          "streams": 64,
+          "all_exact": 16,
+          "requests": 64,
+          "request_exact": 16,
+          "digits": 640,
+          "correct": 273,
+          "by_seed": [
+            0,
+            0,
+            16,
+            0
+          ]
+        },
+        "stream": {
+          "streams": 64,
+          "all_exact": 16,
+          "requests": 256,
+          "request_exact": 64,
+          "digits": 2560,
+          "correct": 993,
+          "by_seed": [
+            0,
+            0,
+            16,
+            0
+          ]
+        },
+        "copying": {
+          "streams": 64,
+          "all_exact": 16,
+          "requests": 64,
+          "request_exact": 16,
+          "digits": 640,
+          "correct": 273,
+          "by_seed": [
+            0,
+            0,
+            16,
+            0
+          ]
+        }
+      }
+    },
+    "train-point": {
+      "params": 180553,
+      "cases": {
+        "pair": {
+          "streams": 1024,
+          "all_exact": 1024,
+          "requests": 2048,
+          "request_exact": 2048,
+          "digits": 20480,
+          "correct": 20480,
+          "by_seed": [
+            256,
+            256,
+            256,
+            256
+          ]
+        },
+        "interrupt": {
+          "streams": 512,
+          "all_exact": 510,
+          "requests": 6144,
+          "request_exact": 6142,
+          "digits": 46080,
+          "correct": 46078,
+          "by_seed": [
+            128,
+            128,
+            128,
+            126
+          ]
+        },
+        "wait": {
+          "streams": 128,
+          "all_exact": 128,
+          "requests": 512,
+          "request_exact": 512,
+          "digits": 5120,
+          "correct": 5120,
+          "by_seed": [
+            32,
+            32,
+            32,
+            32
+          ]
+        },
+        "turns": {
+          "streams": 256,
+          "all_exact": 219,
+          "requests": 32768,
+          "request_exact": 32726,
+          "digits": 327680,
+          "correct": 327638,
+          "by_seed": [
+            64,
+            50,
+            60,
+            45
+          ]
+        },
+        "capacity": {
+          "streams": 512,
+          "all_exact": 0,
+          "requests": 1024,
+          "request_exact": 0,
+          "digits": 40960,
+          "correct": 33693,
+          "by_seed": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "fresh": {
+          "streams": 512,
+          "all_exact": 511,
+          "requests": 4096,
+          "request_exact": 4095,
+          "digits": 40960,
+          "correct": 40959,
+          "by_seed": [
+            128,
+            128,
+            128,
+            127
+          ]
+        },
+        "single": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 64,
+          "request_exact": 64,
+          "digits": 640,
+          "correct": 640,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "stream": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 256,
+          "request_exact": 256,
+          "digits": 2560,
+          "correct": 2560,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "copying": {
+          "streams": 64,
+          "all_exact": 64,
+          "requests": 64,
+          "request_exact": 64,
+          "digits": 640,
+          "correct": 640,
+          "by_seed": [
+            16,
+            16,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  },
+  "cells": 348,
+  "checkpoints": {
+    "ffn-0": {
+      "phase": {
+        "params": 124485,
+        "logs": 17,
+        "tokens": 26823936,
+        "data_sha256": "f416f2b1cdd6d908a122ec6bef03ea7afb57015a442385910b89bb17fd41ef6f",
+        "weights_sha256": "3cda75a862214dafdbc3115e9b768a5fc3c877bf3bbff15d2d7dddaf8b80d31e"
+      },
+      "sync": {
+        "params": 124873,
+        "logs": 11,
+        "tokens": 1225888,
+        "data_sha256": "9187153f06346af6c8bbf25b53244622cf4bfee572901f68ec5bb764e7bda40a",
+        "weights_sha256": "a0e0790062e783cbf00906b4dcc4355b278e2291b94d3dd11b76f639ed045e83"
+      }
+    },
+    "local-0": {
+      "phase": {
+        "params": 218181,
+        "logs": 17,
+        "tokens": 26823936,
+        "data_sha256": "f416f2b1cdd6d908a122ec6bef03ea7afb57015a442385910b89bb17fd41ef6f",
+        "weights_sha256": "63ff945a360c1f3cfbaaaea460f458c53e510b9f859c6f2f8650227d260f93c6"
+      },
+      "sync": {
+        "params": 218569,
+        "logs": 11,
+        "tokens": 1225888,
+        "data_sha256": "9187153f06346af6c8bbf25b53244622cf4bfee572901f68ec5bb764e7bda40a",
+        "weights_sha256": "e71e6761a16f8957a0c18e8b9b497740110a818348395905ac596ff1cd18bbf0"
+      }
+    },
+    "bare-0": {
+      "phase": {
+        "params": 12741,
+        "logs": 17,
+        "tokens": 26823936,
+        "data_sha256": "f416f2b1cdd6d908a122ec6bef03ea7afb57015a442385910b89bb17fd41ef6f",
+        "weights_sha256": "45d248ec8741ffbff3a956371047654f0a0b2af7955a14140adf2c798d9a2d3f"
+      },
+      "sync": {
+        "params": 13129,
+        "logs": 11,
+        "tokens": 1225888,
+        "data_sha256": "9187153f06346af6c8bbf25b53244622cf4bfee572901f68ec5bb764e7bda40a",
+        "weights_sha256": "aea2e9d7a2927b746f791e68d277db95861f84bd446a923faa567f9d669a1503"
+      }
+    },
+    "point-0": {
+      "phase": {
+        "params": 180165,
+        "logs": 17,
+        "tokens": 26823936,
+        "data_sha256": "f416f2b1cdd6d908a122ec6bef03ea7afb57015a442385910b89bb17fd41ef6f",
+        "weights_sha256": "b007f631b711a7b345e7ee8276ac8f9ace6d6ac37c845e0db385fb331c596db4"
+      },
+      "sync": {
+        "params": 180553,
+        "logs": 11,
+        "tokens": 1225888,
+        "data_sha256": "9187153f06346af6c8bbf25b53244622cf4bfee572901f68ec5bb764e7bda40a",
+        "weights_sha256": "9d225fd362bac8b0a73e87e46629712f7a8963747186562f742c89a05c249d77"
+      }
+    },
+    "ffn-1": {
+      "phase": {
+        "params": 124485,
+        "logs": 17,
+        "tokens": 26604800,
+        "data_sha256": "e27e1b0ce8756e327ea77f55893069b66dd67533076839ff72de9a7b53b7b2dc",
+        "weights_sha256": "7c8db4a2710b2c756319740287e7f5a3710b3519c19ae4da45529c51cf9476af"
+      },
+      "sync": {
+        "params": 124873,
+        "logs": 11,
+        "tokens": 1254176,
+        "data_sha256": "04fcb23762f394757a8e2385afbb11c754c07e721f2edda1bbdb1779d1bb1c49",
+        "weights_sha256": "175b867ff1e35a382ea2ada3708d271315acfc10461f0b6365df853b9c1c6236"
+      }
+    },
+    "local-1": {
+      "phase": {
+        "params": 218181,
+        "logs": 17,
+        "tokens": 26604800,
+        "data_sha256": "e27e1b0ce8756e327ea77f55893069b66dd67533076839ff72de9a7b53b7b2dc",
+        "weights_sha256": "55e3a09ff7c3591871684e08011c8f535f4d74216d030b5b98cb0129ddf70fca"
+      },
+      "sync": {
+        "params": 218569,
+        "logs": 11,
+        "tokens": 1254176,
+        "data_sha256": "04fcb23762f394757a8e2385afbb11c754c07e721f2edda1bbdb1779d1bb1c49",
+        "weights_sha256": "0031b9610351d4c8d1385d6e6e850ba97c4866aa45bbe86ab241b06608f4bc0d"
+      }
+    },
+    "bare-1": {
+      "phase": {
+        "params": 12741,
+        "logs": 17,
+        "tokens": 26604800,
+        "data_sha256": "e27e1b0ce8756e327ea77f55893069b66dd67533076839ff72de9a7b53b7b2dc",
+        "weights_sha256": "607327c850a5b014d4a803d1c6e768dbcbcb2da5da7a50940811d2fb100b7d99"
+      },
+      "sync": {
+        "params": 13129,
+        "logs": 11,
+        "tokens": 1254176,
+        "data_sha256": "04fcb23762f394757a8e2385afbb11c754c07e721f2edda1bbdb1779d1bb1c49",
+        "weights_sha256": "e75372e36a5fbdfde4b7969272614cc9232aa9b5583da711f9c9f555e9811fc2"
+      }
+    },
+    "point-1": {
+      "phase": {
+        "params": 180165,
+        "logs": 17,
+        "tokens": 26604800,
+        "data_sha256": "e27e1b0ce8756e327ea77f55893069b66dd67533076839ff72de9a7b53b7b2dc",
+        "weights_sha256": "16c2f21a9638df7fa3e9a9e5f4af33e1e3d93a740b4be2c240c55d168198312b"
+      },
+      "sync": {
+        "params": 180553,
+        "logs": 11,
+        "tokens": 1254176,
+        "data_sha256": "04fcb23762f394757a8e2385afbb11c754c07e721f2edda1bbdb1779d1bb1c49",
+        "weights_sha256": "ed0e9f6066e3a22ae9062dc3fc5d19d17048d8f2e42bb76adcc1c9ccc1af772f"
+      }
+    },
+    "ffn-2": {
+      "phase": {
+        "params": 124485,
+        "logs": 17,
+        "tokens": 30732928,
+        "data_sha256": "d895c5a9040dba092bf095f56dba8a4bacb728339295835e925798c94c2bac76",
+        "weights_sha256": "58f49ec20c1f60a3656cca12b234985b5ba25557d6c4dfd8616aae2abfbe7310"
+      },
+      "sync": {
+        "params": 124873,
+        "logs": 11,
+        "tokens": 1292096,
+        "data_sha256": "100824394e49846b544fd74dd1d8af929c4cb56da8b85805efc7dc2c116723e7",
+        "weights_sha256": "90f25ee943619fcfba92e223ac22e9f3766548fa3a9fb5bb0ddb06fe4b32c597"
+      }
+    },
+    "local-2": {
+      "phase": {
+        "params": 218181,
+        "logs": 17,
+        "tokens": 30732928,
+        "data_sha256": "d895c5a9040dba092bf095f56dba8a4bacb728339295835e925798c94c2bac76",
+        "weights_sha256": "c928eb472ab2ac0bf5112629e2ad48681c4c0c3a2f33a270f415335a20df8b47"
+      },
+      "sync": {
+        "params": 218569,
+        "logs": 11,
+        "tokens": 1292096,
+        "data_sha256": "100824394e49846b544fd74dd1d8af929c4cb56da8b85805efc7dc2c116723e7",
+        "weights_sha256": "6d34e11b2405c1a488dc82a78d8986d8377f5705021cc1ea8d988b82e948f0f5"
+      }
+    },
+    "bare-2": {
+      "phase": {
+        "params": 12741,
+        "logs": 17,
+        "tokens": 30732928,
+        "data_sha256": "d895c5a9040dba092bf095f56dba8a4bacb728339295835e925798c94c2bac76",
+        "weights_sha256": "7bd309c710ff19cae1e6f033bd22e2dd5cbe3002868b009c36d70a65a5bad86c"
+      },
+      "sync": {
+        "params": 13129,
+        "logs": 11,
+        "tokens": 1292096,
+        "data_sha256": "100824394e49846b544fd74dd1d8af929c4cb56da8b85805efc7dc2c116723e7",
+        "weights_sha256": "ace05154d3f0ce12b87b267e93b81010e601a8c7768222bca10cc5bae41142a1"
+      }
+    },
+    "point-2": {
+      "phase": {
+        "params": 180165,
+        "logs": 17,
+        "tokens": 30732928,
+        "data_sha256": "d895c5a9040dba092bf095f56dba8a4bacb728339295835e925798c94c2bac76",
+        "weights_sha256": "0a86d27f1b7e94dbe85077e1b9c1cdafd75205f667756f79f7c47d02114f3eb6"
+      },
+      "sync": {
+        "params": 180553,
+        "logs": 11,
+        "tokens": 1292096,
+        "data_sha256": "100824394e49846b544fd74dd1d8af929c4cb56da8b85805efc7dc2c116723e7",
+        "weights_sha256": "8224877f68eb54d7cf6d2fe6398943245a8e1044238e64475c740767237c59ef"
+      }
+    },
+    "ffn-3": {
+      "phase": {
+        "params": 124485,
+        "logs": 17,
+        "tokens": 30699328,
+        "data_sha256": "d807f7478dde11ce505a4f1e680afb810c6b6ba990b7d349af3b0e70d08d673c",
+        "weights_sha256": "504b9a7f101a589701683dadc5b1933a686a33e59df89ed33a177ddad6a877b0"
+      },
+      "sync": {
+        "params": 124873,
+        "logs": 11,
+        "tokens": 1181728,
+        "data_sha256": "3cb6e0f78eb59ce1771f4fdbb07cd3c9e26e739438ece03755ee305ccecdb2f2",
+        "weights_sha256": "ab280b07df2da1c762cc449cf9c6a31155e16aca00fb071978534277c97f1bb0"
+      }
+    },
+    "local-3": {
+      "phase": {
+        "params": 218181,
+        "logs": 17,
+        "tokens": 30699328,
+        "data_sha256": "d807f7478dde11ce505a4f1e680afb810c6b6ba990b7d349af3b0e70d08d673c",
+        "weights_sha256": "cfc80e75c472058c389086f22bb0051fb2217f0d55281014b41cc10d25cd8251"
+      },
+      "sync": {
+        "params": 218569,
+        "logs": 11,
+        "tokens": 1181728,
+        "data_sha256": "3cb6e0f78eb59ce1771f4fdbb07cd3c9e26e739438ece03755ee305ccecdb2f2",
+        "weights_sha256": "a5e82c67df0e785beeb350a8113638064e895f218ae568a861bf954897f54b0a"
+      }
+    },
+    "bare-3": {
+      "phase": {
+        "params": 12741,
+        "logs": 17,
+        "tokens": 30699328,
+        "data_sha256": "d807f7478dde11ce505a4f1e680afb810c6b6ba990b7d349af3b0e70d08d673c",
+        "weights_sha256": "48bb5f0661d9d7911e6c1fb6a82cc4b4c60824f096038c4720c3ae67c0ae8132"
+      },
+      "sync": {
+        "params": 13129,
+        "logs": 11,
+        "tokens": 1181728,
+        "data_sha256": "3cb6e0f78eb59ce1771f4fdbb07cd3c9e26e739438ece03755ee305ccecdb2f2",
+        "weights_sha256": "0e17e036ffcbed547459ab909e3d273aaebd3e7c2a22ad64179ceab2910e5178"
+      }
+    },
+    "point-3": {
+      "phase": {
+        "params": 180165,
+        "logs": 17,
+        "tokens": 30699328,
+        "data_sha256": "d807f7478dde11ce505a4f1e680afb810c6b6ba990b7d349af3b0e70d08d673c",
+        "weights_sha256": "8b78717d9aca5a2789c08fccafa6a57e88c141e9164b115b4db3540d17d2cef3"
+      },
+      "sync": {
+        "params": 180553,
+        "logs": 11,
+        "tokens": 1181728,
+        "data_sha256": "3cb6e0f78eb59ce1771f4fdbb07cd3c9e26e739438ece03755ee305ccecdb2f2",
+        "weights_sha256": "2687a36c3481d9dcb1ac6a724de396b3ee73a0913d8a025618e0843e126d91d2"
+      }
+    }
+  },
+  "replay": {
+    "changed": 0,
+    "digits": 443520,
+    "by_seed": {
+      "0": {
+        "pair": {
+          "changed": 0,
+          "digits": 5120
+        },
+        "interrupt": {
+          "changed": 0,
+          "digits": 11520
+        },
+        "wait": {
+          "changed": 0,
+          "digits": 1280
+        },
+        "turns": {
+          "changed": 0,
+          "digits": 81920
+        },
+        "capacity": {
+          "changed": 0,
+          "digits": 10240
+        },
+        "single": {
+          "changed": 0,
+          "digits": 160
+        },
+        "stream": {
+          "changed": 0,
+          "digits": 640
+        }
+      },
+      "1": {
+        "pair": {
+          "changed": 0,
+          "digits": 5120
+        },
+        "interrupt": {
+          "changed": 0,
+          "digits": 11520
+        },
+        "wait": {
+          "changed": 0,
+          "digits": 1280
+        },
+        "turns": {
+          "changed": 0,
+          "digits": 81920
+        },
+        "capacity": {
+          "changed": 0,
+          "digits": 10240
+        },
+        "single": {
+          "changed": 0,
+          "digits": 160
+        },
+        "stream": {
+          "changed": 0,
+          "digits": 640
+        }
+      },
+      "2": {
+        "pair": {
+          "changed": 0,
+          "digits": 5120
+        },
+        "interrupt": {
+          "changed": 0,
+          "digits": 11520
+        },
+        "wait": {
+          "changed": 0,
+          "digits": 1280
+        },
+        "turns": {
+          "changed": 0,
+          "digits": 81920
+        },
+        "capacity": {
+          "changed": 0,
+          "digits": 10240
+        },
+        "single": {
+          "changed": 0,
+          "digits": 160
+        },
+        "stream": {
+          "changed": 0,
+          "digits": 640
+        }
+      },
+      "3": {
+        "pair": {
+          "changed": 0,
+          "digits": 5120
+        },
+        "interrupt": {
+          "changed": 0,
+          "digits": 11520
+        },
+        "wait": {
+          "changed": 0,
+          "digits": 1280
+        },
+        "turns": {
+          "changed": 0,
+          "digits": 81920
+        },
+        "capacity": {
+          "changed": 0,
+          "digits": 10240
+        },
+        "single": {
+          "changed": 0,
+          "digits": 160
+        },
+        "stream": {
+          "changed": 0,
+          "digits": 640
+        }
+      }
+    }
+  }
+}
