@@ -11,7 +11,7 @@ import torch
 from exp.streaming import tasks
 from exp.streaming.evaluate import dialogue
 from .evaluate import load
-from .train import COPY, TASKS, save
+from .train import COPY, save, schedule_for
 
 
 def check_feedback(model, run, sequential_length):
@@ -55,8 +55,12 @@ def check_feedback(model, run, sequential_length):
     return result
 
 
-def score(model, task):
+def score(model, task, pcfg_data=None):
     """Fixed extra sample, teacher forcing for GET to isolate retrieval."""
+    if task == "pcfg":
+        from exp.streaming.in_domain import measure
+        domain = measure(model, pcfg_data, "cuda")
+        return {k: domain[k] for k in ("tokens", "nll", "illegal_probability")}
     if task == "dialogue":
         x, y = tasks.batch("dialogue", 8192, 16, random.Random(71000))
         pred = model(x.cuda()).logits.argmax(-1).cpu()
@@ -74,10 +78,10 @@ def score(model, task):
 def diagnose(run, sequential_length):
     model, meta = load(run / "final.pt")
     model.cuda()
-    names = TASKS if meta["task"] == "joint" else [meta["task"]]
+    names = schedule_for(meta["task"])
     result = dict(checkpoint_sha256=hashlib.sha256((run / "final.pt").read_bytes()).hexdigest())
     reader, table = model.reader, model.embedding.weight
-    if "copying" in names or "selective-copying" in names:
+    if reader.lags is not None and any(k in COPY for k in names):
         weights = reader.lags(table).softmax(-1)[COPY["copying"].MARKER]
         result.update(marker_lag_weights=weights.tolist(), top_lag=int(weights.argmax()) + 1)
     if "dialogue" in names:
@@ -86,8 +90,14 @@ def diagnose(run, sequential_length):
     with torch.autocast("cuda", dtype=torch.bfloat16):
         if "dialogue" in names:
             result["feedback"] = check_feedback(model, run, sequential_length)
-        probes = {}
-        for intervention in ("intact", "all_active", "no_order", "no_successor"):
+        probes, pcfg_data = {}, None
+        if "pcfg" in names:
+            from exp.streaming.in_domain import data
+            pcfg_data = data("pcfg", 2048)
+        conditions = ["intact", "no_successor"]
+        if reader.active is not None:
+            conditions.extend(["all_active", "no_order"])
+        for intervention in conditions:
             # Freshly reloaded, no tuning or optimization.
             test, _ = load(run / "final.pt")
             if intervention == "all_active":
@@ -97,7 +107,7 @@ def diagnose(run, sequential_length):
             elif intervention == "no_successor":
                 test.reader.successor_value.weight.zero_()
             test.cuda()
-            probes[intervention] = {task: score(test, task) for task in names}
+            probes[intervention] = {task: score(test, task, pcfg_data) for task in names}
         result["probes"] = probes
     print(result, flush=True)
     save(run / "diagnostics.json", result)

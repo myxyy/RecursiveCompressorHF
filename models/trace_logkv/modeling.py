@@ -19,12 +19,13 @@ class TraceConfig:
     num_layers: int = 2
     chunk_size: int = 4
     conv_kernel_size: int = 4
-    window: int = 16
+    window: int = 16  # Zero removes the ordered trace, including its fitted clock.
     slots: int = 64
     depth: int = 32
 
     def __post_init__(self):
-        if min(vars(self).values()) < 1 or self.chunk_size < 2 or self.d_model % self.num_heads:
+        if (self.window < 0 or min(v for k, v in vars(self).items() if k != "window") < 1
+                or self.chunk_size < 2 or self.d_model % self.num_heads):
             raise ValueError("Invalid TraceLogKV dimensions")
 
 
@@ -39,10 +40,10 @@ class TraceReader(nn.Module):
     def __init__(self, cfg):
         super().__init__()
         self.cfg = cfg
-        self.register_buffer("active", torch.ones(cfg.vocab_size, dtype=torch.bool))
-        self.lags = nn.Linear(cfg.d_model, cfg.window)
+        self.register_buffer("active", torch.ones(cfg.vocab_size, dtype=torch.bool) if cfg.window else None)
+        self.lags = nn.Linear(cfg.d_model, cfg.window) if cfg.window else None
         self.write = nn.Linear(cfg.d_model, 1)
-        self.ordered_value = nn.Linear(cfg.d_model, cfg.d_model, bias=False)
+        self.ordered_value = nn.Linear(cfg.d_model, cfg.d_model, bias=False) if cfg.window else None
         self.successor_value = nn.Linear(cfg.d_model, cfg.d_model, bias=False)
 
     @staticmethod
@@ -63,12 +64,11 @@ class TraceReader(nn.Module):
     def forward(self, ids, table, state=None):
         cfg = self.cfg
         time, assoc = (None, None) if state is None else state
-        recent, time = ordered(ids, self.active, cfg.window, time)
+        if cfg.window:
+            recent, time = ordered(ids, self.active, cfg.window, time)
+            lag = self.lags(table).softmax(-1)[ids]
+            delay = self.mix(recent, lag, self.ordered_value(table))
         following, assoc = successors(ids, cfg.vocab_size, cfg.slots, cfg.depth, assoc)
-        # A query chooses among past lags. The symbol identities, shifts and
-        # gates are not supervised separately or tied to a benchmark alphabet.
-        lag = self.lags(table).softmax(-1)[ids]
-        delay = self.mix(recent, lag, self.ordered_value(table))
         # Newest first. This is a gated overwrite unrolled over a bounded
         # bucket, with an all-zero initial value and zero writes for padding.
         scores = self.write(table).squeeze(-1)
@@ -77,6 +77,8 @@ class TraceReader(nn.Module):
         gate = F.pad(scores.sigmoid(), (0, 1))[following]
         survival = F.pad((1 - gate[..., :-1]).cumprod(-1), (1, 0), value=1)
         recall = self.mix(following, gate * survival, self.successor_value(table))
+        if not cfg.window:
+            return recall, (None, assoc)
         return delay + recall, (time, assoc)
 
 
@@ -104,6 +106,8 @@ class TraceLogKV(nn.Module):
     @torch.no_grad()
     def fit_clock(self, counts):
         """Fit a frozen unigram clock on training inputs only (one-bit cutoff)."""
+        if self.reader.active is None:
+            raise ValueError("Ordered trace is disabled")
         if counts.shape != self.reader.active.shape or (counts < 0).any() or counts.sum() <= 0:
             raise ValueError("Need nonnegative vocabulary counts with positive total")
         self.reader.active.copy_(2 * counts <= counts.sum())
@@ -147,5 +151,18 @@ class TraceLogKV(nn.Module):
         return self._run(input_ids, hidden, True)
 
     def predict(self, input_ids, hidden=None):
-        logits, state = self.step(input_ids[:, None], hidden)
-        return logits[:, 0], state
+        """Use the LogKV one-token kernels with the same state as step()."""
+        traces, states = (None, [None] * len(self.layers)) if hidden is None else hidden
+        x = self.embedding(input_ids)
+        memory, traces = self.reader(input_ids[:, None], self.embedding.weight, traces)
+        block = self.layers[0]
+        conv, attn = (None, None) if states[0] is None else states[0]
+        h, conv = block.causal_conv.predict(x + memory[:, 0], conv)
+        y, attn = block.attention.predict(block.attention_norm(h), attn)
+        x = x + y
+        x = x + block.ffn(block.ffn_norm(x))
+        new = [(conv, attn)]
+        for i, layer in enumerate(self.layers[1:], 1):
+            x, state = layer.predict(x, states[i])
+            new.append(state)
+        return self.head(self.norm(x)), (traces, new)

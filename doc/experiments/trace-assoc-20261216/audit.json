@@ -1,0 +1,3348 @@
+{
+  "training_replayed": true,
+  "matched_inputs": true,
+  "paired_pcfg_initialization": true,
+  "runs": {
+    "assoc-joint-0": {
+      "checkpoint_sha256": "05958a2d985302668c1c911cb9290ec144c010c6f61588dc73974c1866760c0e",
+      "steps": 2400,
+      "tokens": 41446848,
+      "parameters": 227137,
+      "peak_bytes": 3895731712,
+      "seconds": 301.3924496959953,
+      "max_length": 2048,
+      "data_sha256": "f1aa45ccf42e9e8966d4d42c676ede991abac8f1a63c60e6afd0d19e5b27aede",
+      "inactive": null,
+      "shared_init_sha256": "b7790089413cfc3b3a810efed24abd88ad5882053fbf4d63422e0f767b178559",
+      "window": 0,
+      "task": "joint",
+      "seed": 0,
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 541,
+            "accuracy": 0.9981549815498155,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1061,
+            "accuracy": 0.9990583804143126,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2198,
+            "accuracy": 0.9990909090909091,
+            "format_errors": 1,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4362,
+            "accuracy": 0.99977079990832,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8619,
+            "accuracy": 0.9994202226345084,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17299,
+          "accuracy": 0.9994222658732451,
+          "format_errors": 1,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501,
+          "sequential_fallbacks": 0
+        },
+        "get_correct": 4127,
+        "get_count": 4131,
+        "passes": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "max_passes": 12
+      },
+      "diagnostics": {
+        "eot_write": 0.02095615305006504,
+        "min_value_write": 0.8254017233848572,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69864,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 253
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 213
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6574
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 4
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 0
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 1
+            }
+          }
+        }
+      }
+    },
+    "assoc-joint-1": {
+      "checkpoint_sha256": "eb19ec0249ad1cc8271ad047363e204e9ec40abfd0ee4e7cc6bd562660d61f59",
+      "steps": 2400,
+      "tokens": 39202880,
+      "parameters": 227137,
+      "peak_bytes": 3795183616,
+      "seconds": 285.48375254598795,
+      "max_length": 2048,
+      "data_sha256": "0d788d5a05da184794481797e772a9e026391b9cd35b7bbaa15969de82fcfc96",
+      "inactive": null,
+      "shared_init_sha256": "b3b801b3e6f017cb6855d83abd9c35ad4c5fbd385846dc23e1250c3a1f3b59cd",
+      "window": 0,
+      "task": "joint",
+      "seed": 1,
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 541,
+            "accuracy": 0.9981549815498155,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1061,
+            "accuracy": 0.9990583804143126,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2199,
+            "accuracy": 0.9995454545454545,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4360,
+            "accuracy": 0.9993123997249599,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8620,
+            "accuracy": 0.9995361781076066,
+            "format_errors": 1,
+            "interrupted": 1
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17299,
+          "accuracy": 0.9994222658732451,
+          "format_errors": 1,
+          "interrupted": 1
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501,
+          "sequential_fallbacks": 0
+        },
+        "get_correct": 4130,
+        "get_count": 4131,
+        "passes": [
+          3,
+          3,
+          3,
+          null
+        ],
+        "max_passes": 12
+      },
+      "diagnostics": {
+        "eot_write": 0.036924585700035095,
+        "min_value_write": 0.7973774075508118,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69878,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 309
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 266
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6577
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 0
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 0
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 22
+            }
+          }
+        }
+      }
+    },
+    "assoc-joint-2": {
+      "checkpoint_sha256": "dcfc8e158e292e3d19affcc7027cf39c51894ae183f11801b16b9152d19d869b",
+      "steps": 2400,
+      "tokens": 42907392,
+      "parameters": 227137,
+      "peak_bytes": 3855437312,
+      "seconds": 316.5755350870022,
+      "max_length": 2048,
+      "data_sha256": "942157ebc96fa5f785e638056b326ba5479862bb60ac555081a7c5b1c7c06020",
+      "inactive": null,
+      "shared_init_sha256": "75582eefc68b35dbee51a68c470c401ef3e784b942a55c7079d4233449f980fd",
+      "window": 0,
+      "task": "joint",
+      "seed": 2,
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 517,
+            "accuracy": 0.9980694980694981,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1061,
+            "accuracy": 0.9990583804143126,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2200,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4362,
+            "accuracy": 0.99977079990832,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8623,
+            "accuracy": 0.9998840445269017,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17305,
+          "accuracy": 0.999768906349298,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41192,
+          "max_gap": 41501,
+          "sequential_fallbacks": 1
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "max_passes": 12
+      },
+      "diagnostics": {
+        "eot_write": 0.04005054756999016,
+        "min_value_write": 0.866204559803009,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69864,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 218
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 209
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6581
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 0
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 0
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 98
+            }
+          }
+        }
+      }
+    },
+    "assoc-joint4-0": {
+      "checkpoint_sha256": "1dfe5d9470ae585ead65f47a1e21b52419d523d096cc1d51bdd14b5a2b8d86f9",
+      "steps": 3200,
+      "tokens": 53870016,
+      "parameters": 227137,
+      "peak_bytes": 3895731712,
+      "seconds": 616.521319299005,
+      "max_length": 2048,
+      "data_sha256": "c1f1f45601d71529498b2c7a1602197671a29784cbe037f6feb19e4dc10a02d0",
+      "inactive": null,
+      "shared_init_sha256": "b7790089413cfc3b3a810efed24abd88ad5882053fbf4d63422e0f767b178559",
+      "window": 0,
+      "task": "joint4",
+      "seed": 0,
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 541,
+            "accuracy": 0.9981549815498155,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1061,
+            "accuracy": 0.9990583804143126,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2198,
+            "accuracy": 0.9990909090909091,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4362,
+            "accuracy": 0.99977079990832,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8620,
+            "accuracy": 0.9995361781076066,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17300,
+          "accuracy": 0.9994800392859207,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501,
+          "sequential_fallbacks": 0
+        },
+        "get_correct": 4127,
+        "get_count": 4131,
+        "passes": [
+          4,
+          5,
+          4,
+          4
+        ],
+        "max_passes": 12
+      },
+      "pcfg": {
+        "in_domain": {
+          "nll_sum": 211147.453125,
+          "tokens": 65536,
+          "token_correct": 11780,
+          "get_count": 0,
+          "get_correct": 0,
+          "complete_get_count": 0,
+          "complete_get_correct": 0,
+          "illegal_probability_sum": 4013.8954467773438,
+          "nll": 3.2218544483184814,
+          "get_accuracy": null,
+          "complete_get_accuracy": null,
+          "illegal_probability": 0.061247183941304684
+        },
+        "free": {
+          "first_error": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "generated_model_tokens": 262144,
+          "total_history_tokens": 262148,
+          "replicas": 4,
+          "temperature": 1.0,
+          "no_grammar_mask": true,
+          "no_state_resets": true,
+          "seed": 50000,
+          "requested_length": 65536,
+          "mode": "free",
+          "windows": {
+            "0-2048": {
+              "model_legal_fraction": 0.0001220703125,
+              "illegal_probability": 0.765131163597107,
+              "conditional_illegal_sample_rate": 0.8,
+              "valid_sentence_rate": null,
+              "repeated_sentence_rate": null,
+              "sentence_count": 0,
+              "valid_sentence_count": 0,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 2048,
+              "model_legal_tokens": 1,
+              "parseable_prefixes": 5,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 3.8256558179855347,
+              "sentence_tokens_sum": 0,
+              "unfinished_sentence_lengths": [
+                2048,
+                2048,
+                2048,
+                2048
+              ]
+            },
+            "2048-4096": {
+              "model_legal_fraction": 0.0,
+              "illegal_probability": null,
+              "conditional_illegal_sample_rate": null,
+              "valid_sentence_rate": null,
+              "repeated_sentence_rate": null,
+              "sentence_count": 0,
+              "valid_sentence_count": 0,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 4096,
+              "model_legal_tokens": 0,
+              "parseable_prefixes": 0,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 0,
+              "sentence_tokens_sum": 0,
+              "unfinished_sentence_lengths": [
+                4096,
+                4096,
+                4096,
+                4096
+              ]
+            },
+            "4096-8192": {
+              "model_legal_fraction": 0.0,
+              "illegal_probability": null,
+              "conditional_illegal_sample_rate": null,
+              "valid_sentence_rate": null,
+              "repeated_sentence_rate": null,
+              "sentence_count": 0,
+              "valid_sentence_count": 0,
+              "model_tokens": 16384,
+              "unfinished_sentence_max": 8192,
+              "model_legal_tokens": 0,
+              "parseable_prefixes": 0,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 0,
+              "sentence_tokens_sum": 0,
+              "unfinished_sentence_lengths": [
+                8192,
+                8192,
+                8192,
+                8192
+              ]
+            },
+            "8192-16384": {
+              "model_legal_fraction": 0.043609619140625,
+              "illegal_probability": 0.04310030646828722,
+              "conditional_illegal_sample_rate": 0.03380662609871535,
+              "valid_sentence_rate": 0.375,
+              "repeated_sentence_rate": 0.0125,
+              "sentence_count": 80,
+              "valid_sentence_count": 30,
+              "model_tokens": 32768,
+              "unfinished_sentence_max": 16384,
+              "model_legal_tokens": 1429,
+              "parseable_prefixes": 1479,
+              "immediate_repeated_sentences": 1,
+              "invalid_probability_sum": 63.745353266596794,
+              "sentence_tokens_sum": 16344,
+              "unfinished_sentence_lengths": [
+                16384,
+                16384,
+                16384,
+                40
+              ]
+            },
+            "16384-32768": {
+              "model_legal_fraction": 0.057769775390625,
+              "illegal_probability": 0.0354008039425444,
+              "conditional_illegal_sample_rate": 0.03615071283095723,
+              "valid_sentence_rate": 0.4681647940074906,
+              "repeated_sentence_rate": 0.011235955056179775,
+              "sentence_count": 267,
+              "valid_sentence_count": 125,
+              "model_tokens": 65536,
+              "unfinished_sentence_max": 32768,
+              "model_legal_tokens": 3786,
+              "parseable_prefixes": 3928,
+              "immediate_repeated_sentences": 3,
+              "invalid_probability_sum": 139.0543578863144,
+              "sentence_tokens_sum": 16361,
+              "unfinished_sentence_lengths": [
+                32768,
+                32768,
+                32768,
+                63
+              ]
+            },
+            "32768-65536": {
+              "model_legal_fraction": 0.084259033203125,
+              "illegal_probability": 0.03649536637100649,
+              "conditional_illegal_sample_rate": 0.03688846254469347,
+              "valid_sentence_rate": 0.3869565217391304,
+              "repeated_sentence_rate": 0.008695652173913044,
+              "sentence_count": 690,
+              "valid_sentence_count": 267,
+              "model_tokens": 131072,
+              "unfinished_sentence_max": 65536,
+              "model_legal_tokens": 11044,
+              "parseable_prefixes": 11467,
+              "immediate_repeated_sentences": 6,
+              "invalid_probability_sum": 418.4923661763314,
+              "sentence_tokens_sum": 97754,
+              "unfinished_sentence_lengths": [
+                210,
+                65536,
+                65536,
+                403
+              ]
+            }
+          },
+          "overall": {
+            "model_legal_fraction": 0.0620269775390625,
+            "illegal_probability": 0.037035235093739446,
+            "conditional_illegal_sample_rate": 0.03667278867231471,
+            "valid_sentence_rate": 0.4069431051108968,
+            "repeated_sentence_rate": 0.009643201542912247,
+            "sentence_count": 1037,
+            "valid_sentence_count": 422,
+            "model_tokens": 262144,
+            "unfinished_sentence_max": 65536,
+            "model_legal_tokens": 16260,
+            "parseable_prefixes": 16879,
+            "immediate_repeated_sentences": 10,
+            "invalid_probability_sum": 625.1177331472281,
+            "sentence_tokens_sum": 130459,
+            "unfinished_sentence_lengths": [
+              210,
+              65536,
+              65536,
+              403
+            ]
+          },
+          "late_periodic": [
+            {
+              "span": 16577,
+              "period": 1,
+              "start": 0
+            },
+            {
+              "span": 27563,
+              "period": 1,
+              "start": 5205
+            },
+            {
+              "span": 22467,
+              "period": 1,
+              "start": 0
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            }
+          ],
+          "late_distinct_4": 0.3696020645003665,
+          "late_entropy_bits": 1.9573246769865666,
+          "history_sha256": "d7c75e4dfc3c513c777260477638059b798deda41ec6ca46685266434ff76fd7",
+          "log_sha256": "3dca35631f5b43b6865e1854a34e729f1fe96ad911e50354a6822469226a56d0",
+          "audit_passed": true
+        },
+        "completion": {
+          "cpu_fp32_zero_after_bos": 0.8492717742919922,
+          "cpu_fp32_open_after_bos": 0.1450440138578415,
+          "streams_with_end": {
+            "0-2048": 0,
+            "2048-4096": 0,
+            "4096-8192": 0,
+            "8192-16384": 1,
+            "16384-32768": 1,
+            "32768-65536": 2
+          },
+          "streams": [
+            {
+              "first_end": 49350,
+              "completed": 229,
+              "zeros": 49343,
+              "late_completed": 229,
+              "late_zeros": 16577
+            },
+            {
+              "first_end": null,
+              "completed": 0,
+              "zeros": 65533,
+              "late_completed": 0,
+              "late_zeros": 32767
+            },
+            {
+              "first_end": null,
+              "completed": 0,
+              "zeros": 65534,
+              "late_completed": 0,
+              "late_zeros": 32767
+            },
+            {
+              "first_end": 10799,
+              "completed": 808,
+              "zeros": 10685,
+              "late_completed": 461,
+              "late_zeros": 1
+            }
+          ]
+        }
+      },
+      "diagnostics": {
+        "eot_write": 0.034784428775310516,
+        "min_value_write": 0.7945504784584045,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69864,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 316
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 210
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6579
+            },
+            "pcfg": {
+              "tokens": 65536,
+              "nll": 3.2218544483184814,
+              "illegal_probability": 0.061247183941304684
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 162
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 89
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 127
+            },
+            "pcfg": {
+              "tokens": 65536,
+              "nll": 3.2569456100463867,
+              "illegal_probability": 0.08604386821389198
+            }
+          }
+        }
+      }
+    },
+    "assoc-joint4-1": {
+      "checkpoint_sha256": "cba8da1ddc20d27bf61860238475f97365191e85cb3884ab91c0b566008726f1",
+      "steps": 3200,
+      "tokens": 50929728,
+      "parameters": 227137,
+      "peak_bytes": 3795183616,
+      "seconds": 460.90882999199675,
+      "max_length": 2048,
+      "data_sha256": "2cb85fffb11e20bf1e1e6b9341eeb83779746a7d9825434227ae248da1a3faea",
+      "inactive": null,
+      "shared_init_sha256": "b3b801b3e6f017cb6855d83abd9c35ad4c5fbd385846dc23e1250c3a1f3b59cd",
+      "window": 0,
+      "task": "joint4",
+      "seed": 1,
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 541,
+            "accuracy": 0.9981549815498155,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1060,
+            "accuracy": 0.9981167608286252,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2198,
+            "accuracy": 0.9990909090909091,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4361,
+            "accuracy": 0.9995415998166399,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8623,
+            "correct": 8620,
+            "accuracy": 0.9996520932390119,
+            "format_errors": 2,
+            "interrupted": 2
+          }
+        },
+        "overall": {
+          "questions": 17308,
+          "correct": 17298,
+          "accuracy": 0.9994222324936446,
+          "format_errors": 2,
+          "interrupted": 2
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41531,
+          "sequential_fallbacks": 0
+        },
+        "get_correct": 4126,
+        "get_count": 4131,
+        "passes": [
+          5,
+          21,
+          3,
+          17
+        ],
+        "max_passes": 128
+      },
+      "pcfg": {
+        "in_domain": {
+          "nll_sum": 211210.55078125,
+          "tokens": 65536,
+          "token_correct": 11826,
+          "get_count": 0,
+          "get_correct": 0,
+          "complete_get_count": 0,
+          "complete_get_correct": 0,
+          "illegal_probability_sum": 4157.9676513671875,
+          "nll": 3.2228172421455383,
+          "get_accuracy": null,
+          "complete_get_accuracy": null,
+          "illegal_probability": 0.06344555132091045
+        },
+        "free": {
+          "first_error": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "generated_model_tokens": 262144,
+          "total_history_tokens": 262148,
+          "replicas": 4,
+          "temperature": 1.0,
+          "no_grammar_mask": true,
+          "no_state_resets": true,
+          "seed": 50000,
+          "requested_length": 65536,
+          "mode": "free",
+          "windows": {
+            "0-2048": {
+              "model_legal_fraction": 0.0001220703125,
+              "illegal_probability": 0.7953209221363068,
+              "conditional_illegal_sample_rate": 0.8,
+              "valid_sentence_rate": null,
+              "repeated_sentence_rate": null,
+              "sentence_count": 0,
+              "valid_sentence_count": 0,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 2048,
+              "model_legal_tokens": 1,
+              "parseable_prefixes": 5,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 3.976604610681534,
+              "sentence_tokens_sum": 0,
+              "unfinished_sentence_lengths": [
+                2048,
+                2048,
+                2048,
+                2048
+              ]
+            },
+            "2048-4096": {
+              "model_legal_fraction": 0.0,
+              "illegal_probability": null,
+              "conditional_illegal_sample_rate": null,
+              "valid_sentence_rate": null,
+              "repeated_sentence_rate": null,
+              "sentence_count": 0,
+              "valid_sentence_count": 0,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 4096,
+              "model_legal_tokens": 0,
+              "parseable_prefixes": 0,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 0,
+              "sentence_tokens_sum": 0,
+              "unfinished_sentence_lengths": [
+                4096,
+                4096,
+                4096,
+                4096
+              ]
+            },
+            "4096-8192": {
+              "model_legal_fraction": 0.056640625,
+              "illegal_probability": 0.033295264494591865,
+              "conditional_illegal_sample_rate": 0.039337474120082816,
+              "valid_sentence_rate": 0.4153846153846154,
+              "repeated_sentence_rate": 0.0,
+              "sentence_count": 65,
+              "valid_sentence_count": 27,
+              "model_tokens": 16384,
+              "unfinished_sentence_max": 8192,
+              "model_legal_tokens": 928,
+              "parseable_prefixes": 966,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 32.16322550177574,
+              "sentence_tokens_sum": 8088,
+              "unfinished_sentence_lengths": [
+                104,
+                8192,
+                8192,
+                8192
+              ]
+            },
+            "8192-16384": {
+              "model_legal_fraction": 0.112396240234375,
+              "illegal_probability": 0.03909979429480184,
+              "conditional_illegal_sample_rate": 0.03838120104438642,
+              "valid_sentence_rate": 0.4189723320158103,
+              "repeated_sentence_rate": 0.015810276679841896,
+              "sentence_count": 253,
+              "valid_sentence_count": 106,
+              "model_tokens": 32768,
+              "unfinished_sentence_max": 16384,
+              "model_legal_tokens": 3683,
+              "parseable_prefixes": 3830,
+              "immediate_repeated_sentences": 4,
+              "invalid_probability_sum": 149.75221214909106,
+              "sentence_tokens_sum": 24517,
+              "unfinished_sentence_lengths": [
+                142,
+                16384,
+                16384,
+                21
+              ]
+            },
+            "16384-32768": {
+              "model_legal_fraction": 0.1336212158203125,
+              "illegal_probability": 0.03884818632993201,
+              "conditional_illegal_sample_rate": 0.036315615714757346,
+              "valid_sentence_rate": 0.43686006825938567,
+              "repeated_sentence_rate": 0.008532423208191127,
+              "sentence_count": 586,
+              "valid_sentence_count": 256,
+              "model_tokens": 65536,
+              "unfinished_sentence_max": 32768,
+              "model_legal_tokens": 8757,
+              "parseable_prefixes": 9087,
+              "immediate_repeated_sentences": 5,
+              "invalid_probability_sum": 353.0134691800922,
+              "sentence_tokens_sum": 32582,
+              "unfinished_sentence_lengths": [
+                55,
+                32768,
+                32768,
+                294
+              ]
+            },
+            "32768-65536": {
+              "model_legal_fraction": 0.12403106689453125,
+              "illegal_probability": 0.036103909620438586,
+              "conditional_illegal_sample_rate": 0.03867305304239844,
+              "valid_sentence_rate": 0.40525838621940163,
+              "repeated_sentence_rate": 0.008159564823209429,
+              "sentence_count": 1103,
+              "valid_sentence_count": 447,
+              "model_tokens": 131072,
+              "unfinished_sentence_max": 65536,
+              "model_legal_tokens": 16257,
+              "parseable_prefixes": 16911,
+              "immediate_repeated_sentences": 9,
+              "invalid_probability_sum": 610.553215591237,
+              "sentence_tokens_sum": 65789,
+              "unfinished_sentence_lengths": [
+                73,
+                65536,
+                65536,
+                23
+              ]
+            }
+          },
+          "overall": {
+            "model_legal_fraction": 0.11301422119140625,
+            "illegal_probability": 0.03732130027055675,
+            "conditional_illegal_sample_rate": 0.03808565213156271,
+            "valid_sentence_rate": 0.41654210264075736,
+            "repeated_sentence_rate": 0.008968609865470852,
+            "sentence_count": 2007,
+            "valid_sentence_count": 836,
+            "model_tokens": 262144,
+            "unfinished_sentence_max": 65536,
+            "model_legal_tokens": 29626,
+            "parseable_prefixes": 30799,
+            "immediate_repeated_sentences": 18,
+            "invalid_probability_sum": 1149.4587270328775,
+            "sentence_tokens_sum": 130976,
+            "unfinished_sentence_lengths": [
+              73,
+              65536,
+              65536,
+              23
+            ]
+          },
+          "late_periodic": [
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 27563,
+              "period": 1,
+              "start": 5205
+            },
+            {
+              "span": 32768,
+              "period": 1,
+              "start": 0
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            }
+          ],
+          "late_distinct_4": 0.4934415465428781,
+          "late_entropy_bits": 2.6040991838830636,
+          "history_sha256": "a4700e6c3076103975557a58e9a6b010725f3dce90fd3ec426df0db647d70844",
+          "log_sha256": "a13bf0cc9b926dff38791bf12b050552fa6506d83150cc762720908a4a1b11db",
+          "audit_passed": true
+        },
+        "completion": {
+          "cpu_fp32_zero_after_bos": 0.8575628995895386,
+          "cpu_fp32_open_after_bos": 0.13792210817337036,
+          "streams_with_end": {
+            "0-2048": 0,
+            "2048-4096": 0,
+            "4096-8192": 1,
+            "8192-16384": 2,
+            "16384-32768": 2,
+            "32768-65536": 2
+          },
+          "streams": [
+            {
+              "first_end": 4638,
+              "completed": 1053,
+              "zeros": 4378,
+              "late_completed": 540,
+              "late_zeros": 2
+            },
+            {
+              "first_end": null,
+              "completed": 0,
+              "zeros": 65534,
+              "late_completed": 0,
+              "late_zeros": 32767
+            },
+            {
+              "first_end": null,
+              "completed": 0,
+              "zeros": 65536,
+              "late_completed": 0,
+              "late_zeros": 32768
+            },
+            {
+              "first_end": 10799,
+              "completed": 954,
+              "zeros": 10687,
+              "late_completed": 563,
+              "late_zeros": 4
+            }
+          ]
+        }
+      },
+      "diagnostics": {
+        "eot_write": 0.029185978695750237,
+        "min_value_write": 0.7772346138954163,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69888,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 281
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 190
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6579
+            },
+            "pcfg": {
+              "tokens": 65536,
+              "nll": 3.2228172421455383,
+              "illegal_probability": 0.06344555132091045
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 87
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 67
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 0
+            },
+            "pcfg": {
+              "tokens": 65536,
+              "nll": 3.247265636920929,
+              "illegal_probability": 0.07939515449106693
+            }
+          }
+        }
+      }
+    },
+    "assoc-joint4-2": {
+      "checkpoint_sha256": "66190b504123696aa3b42c84041813c929b9457840b54cfb57959d81cefca1a0",
+      "steps": 3200,
+      "tokens": 55277312,
+      "parameters": 227137,
+      "peak_bytes": 3855437312,
+      "seconds": 488.2542068359908,
+      "max_length": 2048,
+      "data_sha256": "dada20c4e74144f9afdc0b861f05d2dd129f47b2ed89d334e8ed30762c880ec6",
+      "inactive": null,
+      "shared_init_sha256": "75582eefc68b35dbee51a68c470c401ef3e784b942a55c7079d4233449f980fd",
+      "window": 0,
+      "task": "joint4",
+      "seed": 2,
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1058,
+            "accuracy": 0.9962335216572504,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2198,
+            "accuracy": 0.9990909090909091,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4361,
+            "accuracy": 0.9995415998166399,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8622,
+            "accuracy": 0.9997680890538033,
+            "format_errors": 2,
+            "interrupted": 2
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17299,
+          "accuracy": 0.9994222658732451,
+          "format_errors": 2,
+          "interrupted": 2
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501,
+          "sequential_fallbacks": 0
+        },
+        "get_correct": 4130,
+        "get_count": 4131,
+        "passes": [
+          3,
+          4,
+          18,
+          17
+        ],
+        "max_passes": 128
+      },
+      "pcfg": {
+        "in_domain": {
+          "nll_sum": 211405.21484375,
+          "tokens": 65536,
+          "token_correct": 11773,
+          "get_count": 0,
+          "get_correct": 0,
+          "complete_get_count": 0,
+          "complete_get_correct": 0,
+          "illegal_probability_sum": 4208.1644287109375,
+          "nll": 3.225787580013275,
+          "get_accuracy": null,
+          "complete_get_accuracy": null,
+          "illegal_probability": 0.06421149335801601
+        },
+        "free": {
+          "first_error": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "generated_model_tokens": 262144,
+          "total_history_tokens": 262148,
+          "replicas": 4,
+          "temperature": 1.0,
+          "no_grammar_mask": true,
+          "no_state_resets": true,
+          "seed": 50000,
+          "requested_length": 65536,
+          "mode": "free",
+          "windows": {
+            "0-2048": {
+              "model_legal_fraction": 0.0001220703125,
+              "illegal_probability": 0.7593212068080902,
+              "conditional_illegal_sample_rate": 0.8,
+              "valid_sentence_rate": null,
+              "repeated_sentence_rate": null,
+              "sentence_count": 0,
+              "valid_sentence_count": 0,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 2048,
+              "model_legal_tokens": 1,
+              "parseable_prefixes": 5,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 3.796606034040451,
+              "sentence_tokens_sum": 0,
+              "unfinished_sentence_lengths": [
+                2048,
+                2048,
+                2048,
+                2048
+              ]
+            },
+            "2048-4096": {
+              "model_legal_fraction": 0.0,
+              "illegal_probability": null,
+              "conditional_illegal_sample_rate": null,
+              "valid_sentence_rate": null,
+              "repeated_sentence_rate": null,
+              "sentence_count": 0,
+              "valid_sentence_count": 0,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 4096,
+              "model_legal_tokens": 0,
+              "parseable_prefixes": 0,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 0,
+              "sentence_tokens_sum": 0,
+              "unfinished_sentence_lengths": [
+                4096,
+                4096,
+                4096,
+                4096
+              ]
+            },
+            "4096-8192": {
+              "model_legal_fraction": 0.0,
+              "illegal_probability": null,
+              "conditional_illegal_sample_rate": null,
+              "valid_sentence_rate": null,
+              "repeated_sentence_rate": null,
+              "sentence_count": 0,
+              "valid_sentence_count": 0,
+              "model_tokens": 16384,
+              "unfinished_sentence_max": 8192,
+              "model_legal_tokens": 0,
+              "parseable_prefixes": 0,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 0,
+              "sentence_tokens_sum": 0,
+              "unfinished_sentence_lengths": [
+                8192,
+                8192,
+                8192,
+                8192
+              ]
+            },
+            "8192-16384": {
+              "model_legal_fraction": 0.04327392578125,
+              "illegal_probability": 0.037753929317844985,
+              "conditional_illegal_sample_rate": 0.03994583615436696,
+              "valid_sentence_rate": 0.3684210526315789,
+              "repeated_sentence_rate": 0.0,
+              "sentence_count": 95,
+              "valid_sentence_count": 35,
+              "model_tokens": 32768,
+              "unfinished_sentence_max": 16384,
+              "model_legal_tokens": 1418,
+              "parseable_prefixes": 1477,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 55.76255360245705,
+              "sentence_tokens_sum": 16370,
+              "unfinished_sentence_lengths": [
+                16384,
+                16384,
+                16384,
+                14
+              ]
+            },
+            "16384-32768": {
+              "model_legal_fraction": 0.071502685546875,
+              "illegal_probability": 0.0368530243688816,
+              "conditional_illegal_sample_rate": 0.03955728632916581,
+              "valid_sentence_rate": 0.4199395770392749,
+              "repeated_sentence_rate": 0.00906344410876133,
+              "sentence_count": 331,
+              "valid_sentence_count": 139,
+              "model_tokens": 65536,
+              "unfinished_sentence_max": 32768,
+              "model_legal_tokens": 4686,
+              "parseable_prefixes": 4879,
+              "immediate_repeated_sentences": 3,
+              "invalid_probability_sum": 179.80590589577332,
+              "sentence_tokens_sum": 16278,
+              "unfinished_sentence_lengths": [
+                32768,
+                32768,
+                32768,
+                120
+              ]
+            },
+            "32768-65536": {
+              "model_legal_fraction": 0.0944366455078125,
+              "illegal_probability": 0.03729798025846741,
+              "conditional_illegal_sample_rate": 0.03770504547928166,
+              "valid_sentence_rate": 0.4246737841043891,
+              "repeated_sentence_rate": 0.0071174377224199285,
+              "sentence_count": 843,
+              "valid_sentence_count": 358,
+              "model_tokens": 131072,
+              "unfinished_sentence_max": 65536,
+              "model_legal_tokens": 12378,
+              "parseable_prefixes": 12863,
+              "immediate_repeated_sentences": 6,
+              "invalid_probability_sum": 479.7639200646663,
+              "sentence_tokens_sum": 97901,
+              "unfinished_sentence_lengths": [
+                246,
+                65536,
+                65536,
+                277
+              ]
+            }
+          },
+          "overall": {
+            "model_legal_fraction": 0.07050704956054688,
+            "illegal_probability": 0.03740787482297842,
+            "conditional_illegal_sample_rate": 0.03854556803995006,
+            "valid_sentence_rate": 0.41922773837667454,
+            "repeated_sentence_rate": 0.0070921985815602835,
+            "sentence_count": 1269,
+            "valid_sentence_count": 532,
+            "model_tokens": 262144,
+            "unfinished_sentence_max": 65536,
+            "model_legal_tokens": 18483,
+            "parseable_prefixes": 19224,
+            "immediate_repeated_sentences": 9,
+            "invalid_probability_sum": 719.1289855969371,
+            "sentence_tokens_sum": 130549,
+            "unfinished_sentence_lengths": [
+              246,
+              65536,
+              65536,
+              277
+            ]
+          },
+          "late_periodic": [
+            {
+              "span": 16577,
+              "period": 1,
+              "start": 0
+            },
+            {
+              "span": 16590,
+              "period": 1,
+              "start": 0
+            },
+            {
+              "span": 31614,
+              "period": 1,
+              "start": 1154
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            }
+          ],
+          "late_distinct_4": 0.3687545809919375,
+          "late_entropy_bits": 1.9532714672739504,
+          "history_sha256": "a311489090fcd89e328365ff87a89bfb42a423fb4eeb23f5a50ae540b43f47af",
+          "log_sha256": "4b446c12d47af5b29960377defd5f20e2871e972aaecd038c9b0039c48bb57d8",
+          "audit_passed": true
+        },
+        "completion": {
+          "cpu_fp32_zero_after_bos": 0.816041886806488,
+          "cpu_fp32_open_after_bos": 0.1807984709739685,
+          "streams_with_end": {
+            "0-2048": 0,
+            "2048-4096": 0,
+            "4096-8192": 0,
+            "8192-16384": 1,
+            "16384-32768": 1,
+            "32768-65536": 2
+          },
+          "streams": [
+            {
+              "first_end": 49367,
+              "completed": 301,
+              "zeros": 49341,
+              "late_completed": 301,
+              "late_zeros": 16577
+            },
+            {
+              "first_end": null,
+              "completed": 0,
+              "zeros": 65533,
+              "late_completed": 0,
+              "late_zeros": 32767
+            },
+            {
+              "first_end": null,
+              "completed": 0,
+              "zeros": 65532,
+              "late_completed": 0,
+              "late_zeros": 32767
+            },
+            {
+              "first_end": 10694,
+              "completed": 968,
+              "zeros": 10744,
+              "late_completed": 542,
+              "late_zeros": 2
+            }
+          ]
+        }
+      },
+      "diagnostics": {
+        "eot_write": 0.027053792029619217,
+        "min_value_write": 0.7502291798591614,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69890,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 369
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 231
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6575
+            },
+            "pcfg": {
+              "tokens": 65536,
+              "nll": 3.225787580013275,
+              "illegal_probability": 0.06421149335801601
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 138
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 100
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 364
+            },
+            "pcfg": {
+              "tokens": 65536,
+              "nll": 3.2556381225585938,
+              "illegal_probability": 0.08621311374008656
+            }
+          }
+        }
+      }
+    },
+    "assoc-pcfg-0": {
+      "checkpoint_sha256": "205d65185793b7cf36c7accd13c812c20a0eb86b4281568c3989f1ab3b03a731",
+      "steps": 1600,
+      "tokens": 24760320,
+      "parameters": 227137,
+      "peak_bytes": 875529216,
+      "seconds": 282.9317967790121,
+      "max_length": 2048,
+      "data_sha256": "1ee2541fde25c9b523bf7aca048ea90956fe32a2707fb7be0b5e6d88167965b9",
+      "inactive": null,
+      "shared_init_sha256": "b7790089413cfc3b3a810efed24abd88ad5882053fbf4d63422e0f767b178559",
+      "window": 0,
+      "task": "pcfg",
+      "seed": 0,
+      "pcfg": {
+        "in_domain": {
+          "nll_sum": 208394.69140625,
+          "tokens": 65536,
+          "token_correct": 12551,
+          "get_count": 0,
+          "get_correct": 0,
+          "complete_get_count": 0,
+          "complete_get_correct": 0,
+          "illegal_probability_sum": 2659.772705078125,
+          "nll": 3.1798506379127502,
+          "get_accuracy": null,
+          "complete_get_accuracy": null,
+          "illegal_probability": 0.04058491066098213
+        },
+        "free": {
+          "first_error": [
+            25,
+            9,
+            63,
+            92
+          ],
+          "generated_model_tokens": 262144,
+          "total_history_tokens": 262148,
+          "replicas": 4,
+          "temperature": 1.0,
+          "no_grammar_mask": true,
+          "no_state_resets": true,
+          "seed": 50000,
+          "requested_length": 65536,
+          "mode": "free",
+          "windows": {
+            "0-2048": {
+              "model_legal_fraction": 0.404541015625,
+              "illegal_probability": 0.026691750763396246,
+              "conditional_illegal_sample_rate": 0.022418879056047197,
+              "valid_sentence_rate": 0.5316455696202531,
+              "repeated_sentence_rate": 0.012658227848101266,
+              "sentence_count": 158,
+              "valid_sentence_count": 84,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 327,
+              "model_legal_tokens": 3314,
+              "parseable_prefixes": 3390,
+              "immediate_repeated_sentences": 2,
+              "invalid_probability_sum": 90.48503508791327,
+              "sentence_tokens_sum": 7941,
+              "unfinished_sentence_lengths": [
+                24,
+                121,
+                20,
+                86
+              ]
+            },
+            "2048-4096": {
+              "model_legal_fraction": 0.2919921875,
+              "illegal_probability": 0.025053339903902714,
+              "conditional_illegal_sample_rate": 0.02882663418595209,
+              "valid_sentence_rate": 0.4067796610169492,
+              "repeated_sentence_rate": 0.0,
+              "sentence_count": 118,
+              "valid_sentence_count": 48,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 569,
+              "model_legal_tokens": 2392,
+              "parseable_prefixes": 2463,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 61.706376183312386,
+              "sentence_tokens_sum": 7427,
+              "unfinished_sentence_lengths": [
+                16,
+                14,
+                417,
+                569
+              ]
+            },
+            "4096-8192": {
+              "model_legal_fraction": 0.26116943359375,
+              "illegal_probability": 0.025783007618686987,
+              "conditional_illegal_sample_rate": 0.02705775352432924,
+              "valid_sentence_rate": 0.4872881355932203,
+              "repeated_sentence_rate": 0.00847457627118644,
+              "sentence_count": 236,
+              "valid_sentence_count": 115,
+              "model_tokens": 16384,
+              "unfinished_sentence_max": 633,
+              "model_legal_tokens": 4279,
+              "parseable_prefixes": 4398,
+              "immediate_repeated_sentences": 2,
+              "invalid_probability_sum": 113.39366750698537,
+              "sentence_tokens_sum": 17037,
+              "unfinished_sentence_lengths": [
+                6,
+                65,
+                286,
+                6
+              ]
+            },
+            "8192-16384": {
+              "model_legal_fraction": 0.343353271484375,
+              "illegal_probability": 0.026398868080556293,
+              "conditional_illegal_sample_rate": 0.02580309983548359,
+              "valid_sentence_rate": 0.48606271777003485,
+              "repeated_sentence_rate": 0.008710801393728223,
+              "sentence_count": 574,
+              "valid_sentence_count": 279,
+              "model_tokens": 32768,
+              "unfinished_sentence_max": 328,
+              "model_legal_tokens": 11251,
+              "parseable_prefixes": 11549,
+              "immediate_repeated_sentences": 5,
+              "invalid_probability_sum": 304.8805274623446,
+              "sentence_tokens_sum": 32743,
+              "unfinished_sentence_lengths": [
+                61,
+                78,
+                209,
+                40
+              ]
+            },
+            "16384-32768": {
+              "model_legal_fraction": 0.34588623046875,
+              "illegal_probability": 0.026705478675991857,
+              "conditional_illegal_sample_rate": 0.025702742198916873,
+              "valid_sentence_rate": 0.48180242634315423,
+              "repeated_sentence_rate": 0.01386481802426343,
+              "sentence_count": 1154,
+              "valid_sentence_count": 556,
+              "model_tokens": 65536,
+              "unfinished_sentence_max": 557,
+              "model_legal_tokens": 22668,
+              "parseable_prefixes": 23266,
+              "immediate_repeated_sentences": 16,
+              "invalid_probability_sum": 621.3296668756266,
+              "sentence_tokens_sum": 64938,
+              "unfinished_sentence_lengths": [
+                50,
+                557,
+                319,
+                60
+              ]
+            },
+            "32768-65536": {
+              "model_legal_fraction": 0.33935546875,
+              "illegal_probability": 0.026736615353908113,
+              "conditional_illegal_sample_rate": 0.02688748386532193,
+              "valid_sentence_rate": 0.48037146475306036,
+              "repeated_sentence_rate": 0.012241452089489235,
+              "sentence_count": 2369,
+              "valid_sentence_count": 1138,
+              "model_tokens": 131072,
+              "unfinished_sentence_max": 958,
+              "model_legal_tokens": 44480,
+              "parseable_prefixes": 45709,
+              "immediate_repeated_sentences": 29,
+              "invalid_probability_sum": 1222.103951211786,
+              "sentence_tokens_sum": 131749,
+              "unfinished_sentence_lengths": [
+                127,
+                0,
+                11,
+                171
+              ]
+            }
+          },
+          "overall": {
+            "model_legal_fraction": 0.337158203125,
+            "illegal_probability": 0.02659211483699221,
+            "conditional_illegal_sample_rate": 0.026339851280638944,
+            "valid_sentence_rate": 0.48166630505532654,
+            "repeated_sentence_rate": 0.011716207420264699,
+            "sentence_count": 4609,
+            "valid_sentence_count": 2220,
+            "model_tokens": 262144,
+            "unfinished_sentence_max": 958,
+            "model_legal_tokens": 88384,
+            "parseable_prefixes": 90775,
+            "immediate_repeated_sentences": 54,
+            "invalid_probability_sum": 2413.899224327968,
+            "sentence_tokens_sum": 261835,
+            "unfinished_sentence_lengths": [
+              127,
+              0,
+              11,
+              171
+            ]
+          },
+          "late_periodic": [
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            }
+          ],
+          "late_distinct_4": 0.9847529318348399,
+          "late_entropy_bits": 5.201102536195392,
+          "history_sha256": "8670bfa4e8e38c1789fe2cd03622c011be04fbf55a2b2eaa6112d1d35f893167",
+          "log_sha256": "78d12cdd0b821c93ea67113d198a40ffd154778a74d0bf7552923e87d318a2c1",
+          "audit_passed": true
+        },
+        "completion": {
+          "cpu_fp32_zero_after_bos": 2.7150779715157114e-05,
+          "cpu_fp32_open_after_bos": 0.9974954128265381,
+          "streams_with_end": {
+            "0-2048": 4,
+            "2048-4096": 4,
+            "4096-8192": 4,
+            "8192-16384": 4,
+            "16384-32768": 4,
+            "32768-65536": 4
+          },
+          "streams": [
+            {
+              "first_end": 42,
+              "completed": 1107,
+              "zeros": 0,
+              "late_completed": 530,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 162,
+              "completed": 1127,
+              "zeros": 0,
+              "late_completed": 601,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1184,
+              "zeros": 1,
+              "late_completed": 626,
+              "late_zeros": 1
+            },
+            {
+              "first_end": 4,
+              "completed": 1191,
+              "zeros": 0,
+              "late_completed": 612,
+              "late_zeros": 0
+            }
+          ]
+        }
+      }
+    },
+    "assoc-pcfg-1": {
+      "checkpoint_sha256": "164fa3d3b38d965054f23fece937b7483d332892758230054e4a4025741c1268",
+      "steps": 1600,
+      "tokens": 24190976,
+      "parameters": 227137,
+      "peak_bytes": 875529216,
+      "seconds": 280.6005098950118,
+      "max_length": 2048,
+      "data_sha256": "8e079234ebbb7f9f970a5420f98d4bccc462b19df5ee7e508fb0254fa7ac97da",
+      "inactive": null,
+      "shared_init_sha256": "b3b801b3e6f017cb6855d83abd9c35ad4c5fbd385846dc23e1250c3a1f3b59cd",
+      "window": 0,
+      "task": "pcfg",
+      "seed": 1,
+      "pcfg": {
+        "in_domain": {
+          "nll_sum": 208685.9921875,
+          "tokens": 65536,
+          "token_correct": 12415,
+          "get_count": 0,
+          "get_correct": 0,
+          "complete_get_count": 0,
+          "complete_get_correct": 0,
+          "illegal_probability_sum": 2763.7005004882812,
+          "nll": 3.1842955350875854,
+          "get_accuracy": null,
+          "complete_get_accuracy": null,
+          "illegal_probability": 0.04217072296887636
+        },
+        "free": {
+          "first_error": [
+            33,
+            9,
+            35,
+            17
+          ],
+          "generated_model_tokens": 262144,
+          "total_history_tokens": 262148,
+          "replicas": 4,
+          "temperature": 1.0,
+          "no_grammar_mask": true,
+          "no_state_resets": true,
+          "seed": 50000,
+          "requested_length": 65536,
+          "mode": "free",
+          "windows": {
+            "0-2048": {
+              "model_legal_fraction": 0.3724365234375,
+              "illegal_probability": 0.028364858746177227,
+              "conditional_illegal_sample_rate": 0.027724665391969407,
+              "valid_sentence_rate": 0.4939759036144578,
+              "repeated_sentence_rate": 0.006024096385542169,
+              "sentence_count": 166,
+              "valid_sentence_count": 82,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 204,
+              "model_legal_tokens": 3051,
+              "parseable_prefixes": 3138,
+              "immediate_repeated_sentences": 1,
+              "invalid_probability_sum": 89.00892674550414,
+              "sentence_tokens_sum": 7827,
+              "unfinished_sentence_lengths": [
+                24,
+                121,
+                127,
+                93
+              ]
+            },
+            "2048-4096": {
+              "model_legal_fraction": 0.3189697265625,
+              "illegal_probability": 0.02872203127298941,
+              "conditional_illegal_sample_rate": 0.026815642458100558,
+              "valid_sentence_rate": 0.4632352941176471,
+              "repeated_sentence_rate": 0.0,
+              "sentence_count": 136,
+              "valid_sentence_count": 63,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 279,
+              "model_legal_tokens": 2613,
+              "parseable_prefixes": 2685,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 77.11865396797657,
+              "sentence_tokens_sum": 8214,
+              "unfinished_sentence_lengths": [
+                16,
+                11,
+                37,
+                279
+              ]
+            },
+            "4096-8192": {
+              "model_legal_fraction": 0.33544921875,
+              "illegal_probability": 0.026891290507530453,
+              "conditional_illegal_sample_rate": 0.025704662293919517,
+              "valid_sentence_rate": 0.458955223880597,
+              "repeated_sentence_rate": 0.007462686567164179,
+              "sentence_count": 268,
+              "valid_sentence_count": 123,
+              "model_tokens": 16384,
+              "unfinished_sentence_max": 244,
+              "model_legal_tokens": 5496,
+              "parseable_prefixes": 5641,
+              "immediate_repeated_sentences": 2,
+              "invalid_probability_sum": 151.69376975297928,
+              "sentence_tokens_sum": 16269,
+              "unfinished_sentence_lengths": [
+                156,
+                49,
+                244,
+                9
+              ]
+            },
+            "8192-16384": {
+              "model_legal_fraction": 0.344085693359375,
+              "illegal_probability": 0.027013138310367973,
+              "conditional_illegal_sample_rate": 0.026926728229912832,
+              "valid_sentence_rate": 0.4859504132231405,
+              "repeated_sentence_rate": 0.01652892561983471,
+              "sentence_count": 605,
+              "valid_sentence_count": 294,
+              "model_tokens": 32768,
+              "unfinished_sentence_max": 393,
+              "model_legal_tokens": 11275,
+              "parseable_prefixes": 11587,
+              "immediate_repeated_sentences": 10,
+              "invalid_probability_sum": 313.0012336022337,
+              "sentence_tokens_sum": 32852,
+              "unfinished_sentence_lengths": [
+                61,
+                29,
+                209,
+                75
+              ]
+            },
+            "16384-32768": {
+              "model_legal_fraction": 0.3401947021484375,
+              "illegal_probability": 0.026846616120344332,
+              "conditional_illegal_sample_rate": 0.027098970151858963,
+              "valid_sentence_rate": 0.48336106489184694,
+              "repeated_sentence_rate": 0.008319467554076539,
+              "sentence_count": 1202,
+              "valid_sentence_count": 581,
+              "model_tokens": 65536,
+              "unfinished_sentence_max": 430,
+              "model_legal_tokens": 22295,
+              "parseable_prefixes": 22916,
+              "immediate_repeated_sentences": 10,
+              "invalid_probability_sum": 615.2170550138108,
+              "sentence_tokens_sum": 65548,
+              "unfinished_sentence_lengths": [
+                225,
+                5,
+                76,
+                56
+              ]
+            },
+            "32768-65536": {
+              "model_legal_fraction": 0.34909820556640625,
+              "illegal_probability": 0.02669921787670165,
+              "conditional_illegal_sample_rate": 0.026736716722678352,
+              "valid_sentence_rate": 0.47473903966597075,
+              "repeated_sentence_rate": 0.007515657620041753,
+              "sentence_count": 2395,
+              "valid_sentence_count": 1137,
+              "model_tokens": 131072,
+              "unfinished_sentence_max": 623,
+              "model_legal_tokens": 45757,
+              "parseable_prefixes": 47014,
+              "immediate_repeated_sentences": 18,
+              "invalid_probability_sum": 1255.2370292552514,
+              "sentence_tokens_sum": 130855,
+              "unfinished_sentence_lengths": [
+                187,
+                2,
+                11,
+                379
+              ]
+            }
+          },
+          "overall": {
+            "model_legal_fraction": 0.3451805114746094,
+            "illegal_probability": 0.0269009439384149,
+            "conditional_illegal_sample_rate": 0.026822684204299802,
+            "valid_sentence_rate": 0.47778709136630343,
+            "repeated_sentence_rate": 0.008591785414920368,
+            "sentence_count": 4772,
+            "valid_sentence_count": 2280,
+            "model_tokens": 262144,
+            "unfinished_sentence_max": 623,
+            "model_legal_tokens": 90487,
+            "parseable_prefixes": 92981,
+            "immediate_repeated_sentences": 41,
+            "invalid_probability_sum": 2501.276668337756,
+            "sentence_tokens_sum": 261565,
+            "unfinished_sentence_lengths": [
+              187,
+              2,
+              11,
+              379
+            ]
+          },
+          "late_periodic": [
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            }
+          ],
+          "late_distinct_4": 0.9854400806254581,
+          "late_entropy_bits": 5.2130887083348245,
+          "history_sha256": "4efbc08806d83f9a5b3e0167f6e0b9d1519048ae49916bca19c46bcc6dad91f8",
+          "log_sha256": "fc3c7a5ef29c0ec1e9dd6bb771e202dc759e83c4a4b342abc4325ff7d349e099",
+          "audit_passed": true
+        },
+        "completion": {
+          "cpu_fp32_zero_after_bos": 6.263492650759872e-06,
+          "cpu_fp32_open_after_bos": 0.9975175857543945,
+          "streams_with_end": {
+            "0-2048": 4,
+            "2048-4096": 4,
+            "4096-8192": 4,
+            "8192-16384": 4,
+            "16384-32768": 4,
+            "32768-65536": 4
+          },
+          "streams": [
+            {
+              "first_end": 63,
+              "completed": 1204,
+              "zeros": 0,
+              "late_completed": 593,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 162,
+              "completed": 1239,
+              "zeros": 0,
+              "late_completed": 625,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1178,
+              "zeros": 0,
+              "late_completed": 629,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1151,
+              "zeros": 0,
+              "late_completed": 548,
+              "late_zeros": 0
+            }
+          ]
+        }
+      }
+    },
+    "assoc-pcfg-2": {
+      "checkpoint_sha256": "b4a8f713dcc3ca339b3b7b0ae4ff47050085aa392b8bd3a85e91162353979df0",
+      "steps": 1600,
+      "tokens": 24465408,
+      "parameters": 227137,
+      "peak_bytes": 875529216,
+      "seconds": 283.6855961980182,
+      "max_length": 2048,
+      "data_sha256": "fe59027952fd327e2f833fcd2794ae779e35472db98411c9ca992418f46b108a",
+      "inactive": null,
+      "shared_init_sha256": "75582eefc68b35dbee51a68c470c401ef3e784b942a55c7079d4233449f980fd",
+      "window": 0,
+      "task": "pcfg",
+      "seed": 2,
+      "pcfg": {
+        "in_domain": {
+          "nll_sum": 208582.2421875,
+          "tokens": 65536,
+          "token_correct": 12438,
+          "get_count": 0,
+          "get_correct": 0,
+          "complete_get_count": 0,
+          "complete_get_correct": 0,
+          "illegal_probability_sum": 2815.6475219726562,
+          "nll": 3.182712435722351,
+          "get_accuracy": null,
+          "complete_get_accuracy": null,
+          "illegal_probability": 0.042963371612131596
+        },
+        "free": {
+          "first_error": [
+            33,
+            9,
+            43,
+            51
+          ],
+          "generated_model_tokens": 262144,
+          "total_history_tokens": 262148,
+          "replicas": 4,
+          "temperature": 1.0,
+          "no_grammar_mask": true,
+          "no_state_resets": true,
+          "seed": 50000,
+          "requested_length": 65536,
+          "mode": "free",
+          "windows": {
+            "0-2048": {
+              "model_legal_fraction": 0.318359375,
+              "illegal_probability": 0.028830364425588586,
+              "conditional_illegal_sample_rate": 0.02867783985102421,
+              "valid_sentence_rate": 0.4966442953020134,
+              "repeated_sentence_rate": 0.006711409395973154,
+              "sentence_count": 149,
+              "valid_sentence_count": 74,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 353,
+              "model_legal_tokens": 2608,
+              "parseable_prefixes": 2685,
+              "immediate_repeated_sentences": 1,
+              "invalid_probability_sum": 77.40952848270535,
+              "sentence_tokens_sum": 7757,
+              "unfinished_sentence_lengths": [
+                24,
+                121,
+                204,
+                86
+              ]
+            },
+            "2048-4096": {
+              "model_legal_fraction": 0.35107421875,
+              "illegal_probability": 0.030729789684955277,
+              "conditional_illegal_sample_rate": 0.027392627663172135,
+              "valid_sentence_rate": 0.4589041095890411,
+              "repeated_sentence_rate": 0.0,
+              "sentence_count": 146,
+              "valid_sentence_count": 67,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 219,
+              "model_legal_tokens": 2876,
+              "parseable_prefixes": 2957,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 90.86798809841275,
+              "sentence_tokens_sum": 8306,
+              "unfinished_sentence_lengths": [
+                219,
+                14,
+                37,
+                51
+              ]
+            },
+            "4096-8192": {
+              "model_legal_fraction": 0.3173828125,
+              "illegal_probability": 0.027042036454923268,
+              "conditional_illegal_sample_rate": 0.02749205161772957,
+              "valid_sentence_rate": 0.42248062015503873,
+              "repeated_sentence_rate": 0.011627906976744186,
+              "sentence_count": 258,
+              "valid_sentence_count": 109,
+              "model_tokens": 16384,
+              "unfinished_sentence_max": 397,
+              "model_legal_tokens": 5200,
+              "parseable_prefixes": 5347,
+              "immediate_repeated_sentences": 3,
+              "invalid_probability_sum": 144.59376892447472,
+              "sentence_tokens_sum": 16324,
+              "unfinished_sentence_lengths": [
+                104,
+                23,
+                245,
+                9
+              ]
+            },
+            "8192-16384": {
+              "model_legal_fraction": 0.337921142578125,
+              "illegal_probability": 0.028973007779689437,
+              "conditional_illegal_sample_rate": 0.027916776402422964,
+              "valid_sentence_rate": 0.45611015490533563,
+              "repeated_sentence_rate": 0.013769363166953529,
+              "sentence_count": 581,
+              "valid_sentence_count": 265,
+              "model_tokens": 32768,
+              "unfinished_sentence_max": 297,
+              "model_legal_tokens": 11073,
+              "parseable_prefixes": 11391,
+              "immediate_repeated_sentences": 8,
+              "invalid_probability_sum": 330.0315316184424,
+              "sentence_tokens_sum": 32750,
+              "unfinished_sentence_lengths": [
+                65,
+                83,
+                211,
+                40
+              ]
+            },
+            "16384-32768": {
+              "model_legal_fraction": 0.32843017578125,
+              "illegal_probability": 0.02752007839617638,
+              "conditional_illegal_sample_rate": 0.027339689999548104,
+              "valid_sentence_rate": 0.4907563025210084,
+              "repeated_sentence_rate": 0.012605042016806723,
+              "sentence_count": 1190,
+              "valid_sentence_count": 584,
+              "model_tokens": 65536,
+              "unfinished_sentence_max": 548,
+              "model_legal_tokens": 21524,
+              "parseable_prefixes": 22129,
+              "immediate_repeated_sentences": 15,
+              "invalid_probability_sum": 608.9918148289871,
+              "sentence_tokens_sum": 65428,
+              "unfinished_sentence_lengths": [
+                50,
+                6,
+                319,
+                132
+              ]
+            },
+            "32768-65536": {
+              "model_legal_fraction": 0.35677337646484375,
+              "illegal_probability": 0.027457762124827877,
+              "conditional_illegal_sample_rate": 0.02692635828287242,
+              "valid_sentence_rate": 0.480561122244489,
+              "repeated_sentence_rate": 0.008016032064128256,
+              "sentence_count": 2495,
+              "valid_sentence_count": 1199,
+              "model_tokens": 131072,
+              "unfinished_sentence_max": 363,
+              "model_legal_tokens": 46763,
+              "parseable_prefixes": 48057,
+              "immediate_repeated_sentences": 20,
+              "invalid_probability_sum": 1319.5376744328532,
+              "sentence_tokens_sum": 131443,
+              "unfinished_sentence_lengths": [
+                90,
+                34,
+                11,
+                1
+              ]
+            }
+          },
+          "overall": {
+            "model_legal_fraction": 0.3434906005859375,
+            "illegal_probability": 0.027779447166193585,
+            "conditional_illegal_sample_rate": 0.027245424886027266,
+            "valid_sentence_rate": 0.4768624195891264,
+            "repeated_sentence_rate": 0.009753060800996057,
+            "sentence_count": 4819,
+            "valid_sentence_count": 2298,
+            "model_tokens": 262144,
+            "unfinished_sentence_max": 548,
+            "model_legal_tokens": 90044,
+            "parseable_prefixes": 92566,
+            "immediate_repeated_sentences": 47,
+            "invalid_probability_sum": 2571.4323063858756,
+            "sentence_tokens_sum": 262008,
+            "unfinished_sentence_lengths": [
+              90,
+              34,
+              11,
+              1
+            ]
+          },
+          "late_periodic": [
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            }
+          ],
+          "late_distinct_4": 0.9843559125335939,
+          "late_entropy_bits": 5.210619376290915,
+          "history_sha256": "82f11e0a771eae001b652a070721e7970533d6dcee4747039a89f0d5f6ebd55f",
+          "log_sha256": "dcd5a27fb67b16b91187bfeea8a17a42dceecd257a788023ebc0f1fb76c62a2a",
+          "audit_passed": true
+        },
+        "completion": {
+          "cpu_fp32_zero_after_bos": 2.1788244339404628e-05,
+          "cpu_fp32_open_after_bos": 0.9977517127990723,
+          "streams_with_end": {
+            "0-2048": 4,
+            "2048-4096": 4,
+            "4096-8192": 4,
+            "8192-16384": 4,
+            "16384-32768": 4,
+            "32768-65536": 4
+          },
+          "streams": [
+            {
+              "first_end": 36,
+              "completed": 1220,
+              "zeros": 0,
+              "late_completed": 588,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 161,
+              "completed": 1224,
+              "zeros": 0,
+              "late_completed": 642,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1188,
+              "zeros": 0,
+              "late_completed": 654,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1187,
+              "zeros": 0,
+              "late_completed": 611,
+              "late_zeros": 0
+            }
+          ]
+        }
+      }
+    },
+    "full-pcfg-0": {
+      "checkpoint_sha256": "40903cb02bca495a74d14c57af536bb7561289f3f998e05baa8292edf9075b76",
+      "steps": 1600,
+      "tokens": 24760320,
+      "parameters": 237905,
+      "peak_bytes": 884154368,
+      "seconds": 295.4955258719856,
+      "max_length": 2048,
+      "data_sha256": "1ee2541fde25c9b523bf7aca048ea90956fe32a2707fb7be0b5e6d88167965b9",
+      "inactive": [],
+      "shared_init_sha256": "b7790089413cfc3b3a810efed24abd88ad5882053fbf4d63422e0f767b178559",
+      "window": 16,
+      "task": "pcfg",
+      "seed": 0,
+      "pcfg": {
+        "in_domain": {
+          "nll_sum": 206019.9453125,
+          "tokens": 65536,
+          "token_correct": 13069,
+          "get_count": 0,
+          "get_correct": 0,
+          "complete_get_count": 0,
+          "complete_get_correct": 0,
+          "illegal_probability_sum": 1465.631103515625,
+          "nll": 3.143614888191223,
+          "get_accuracy": null,
+          "complete_get_accuracy": null,
+          "illegal_probability": 0.022363755851984024
+        },
+        "free": {
+          "first_error": [
+            27,
+            69,
+            62,
+            188
+          ],
+          "generated_model_tokens": 262144,
+          "total_history_tokens": 262148,
+          "replicas": 4,
+          "temperature": 1.0,
+          "no_grammar_mask": true,
+          "no_state_resets": true,
+          "seed": 50000,
+          "requested_length": 65536,
+          "mode": "free",
+          "windows": {
+            "0-2048": {
+              "model_legal_fraction": 0.5142822265625,
+              "illegal_probability": 0.01568275702269961,
+              "conditional_illegal_sample_rate": 0.015194015895278168,
+              "valid_sentence_rate": 0.631578947368421,
+              "repeated_sentence_rate": 0.03508771929824561,
+              "sentence_count": 171,
+              "valid_sentence_count": 108,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 334,
+              "model_legal_tokens": 4213,
+              "parseable_prefixes": 4278,
+              "immediate_repeated_sentences": 6,
+              "invalid_probability_sum": 67.09083454310894,
+              "sentence_tokens_sum": 8014,
+              "unfinished_sentence_lengths": [
+                59,
+                82,
+                9,
+                28
+              ]
+            },
+            "2048-4096": {
+              "model_legal_fraction": 0.5283203125,
+              "illegal_probability": 0.01660500158146989,
+              "conditional_illegal_sample_rate": 0.016140031825414868,
+              "valid_sentence_rate": 0.5590062111801242,
+              "repeated_sentence_rate": 0.006211180124223602,
+              "sentence_count": 161,
+              "valid_sentence_count": 90,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 242,
+              "model_legal_tokens": 4328,
+              "parseable_prefixes": 4399,
+              "immediate_repeated_sentences": 1,
+              "invalid_probability_sum": 73.04540195688605,
+              "sentence_tokens_sum": 7965,
+              "unfinished_sentence_lengths": [
+                18,
+                14,
+                149,
+                224
+              ]
+            },
+            "4096-8192": {
+              "model_legal_fraction": 0.4542236328125,
+              "illegal_probability": 0.016072728791810376,
+              "conditional_illegal_sample_rate": 0.016519096075062772,
+              "valid_sentence_rate": 0.5280898876404494,
+              "repeated_sentence_rate": 0.0149812734082397,
+              "sentence_count": 267,
+              "valid_sentence_count": 141,
+              "model_tokens": 16384,
+              "unfinished_sentence_max": 158,
+              "model_legal_tokens": 7442,
+              "parseable_prefixes": 7567,
+              "immediate_repeated_sentences": 4,
+              "invalid_probability_sum": 121.62233876762912,
+              "sentence_tokens_sum": 16584,
+              "unfinished_sentence_lengths": [
+                129,
+                49,
+                20,
+                7
+              ]
+            },
+            "8192-16384": {
+              "model_legal_fraction": 0.541107177734375,
+              "illegal_probability": 0.01602823025234649,
+              "conditional_illegal_sample_rate": 0.015710003330742756,
+              "valid_sentence_rate": 0.5690184049079755,
+              "repeated_sentence_rate": 0.018404907975460124,
+              "sentence_count": 652,
+              "valid_sentence_count": 371,
+              "model_tokens": 32768,
+              "unfinished_sentence_max": 333,
+              "model_legal_tokens": 17731,
+              "parseable_prefixes": 18014,
+              "immediate_repeated_sentences": 12,
+              "invalid_probability_sum": 288.7325397657696,
+              "sentence_tokens_sum": 32559,
+              "unfinished_sentence_lengths": [
+                242,
+                83,
+                59,
+                30
+              ]
+            },
+            "16384-32768": {
+              "model_legal_fraction": 0.5040283203125,
+              "illegal_probability": 0.01563661851589246,
+              "conditional_illegal_sample_rate": 0.015967588179218305,
+              "valid_sentence_rate": 0.567043618739903,
+              "repeated_sentence_rate": 0.008885298869143781,
+              "sentence_count": 1238,
+              "valid_sentence_count": 702,
+              "model_tokens": 65536,
+              "unfinished_sentence_max": 573,
+              "model_legal_tokens": 33032,
+              "parseable_prefixes": 33568,
+              "immediate_repeated_sentences": 11,
+              "invalid_probability_sum": 524.890010341478,
+              "sentence_tokens_sum": 65500,
+              "unfinished_sentence_lengths": [
+                60,
+                31,
+                299,
+                60
+              ]
+            },
+            "32768-65536": {
+              "model_legal_fraction": 0.53521728515625,
+              "illegal_probability": 0.01545377505774501,
+              "conditional_illegal_sample_rate": 0.015824915824915825,
+              "valid_sentence_rate": 0.5708855948308628,
+              "repeated_sentence_rate": 0.010642341315089319,
+              "sentence_count": 2631,
+              "valid_sentence_count": 1502,
+              "model_tokens": 131072,
+              "unfinished_sentence_max": 304,
+              "model_legal_tokens": 70152,
+              "parseable_prefixes": 71280,
+              "immediate_repeated_sentences": 28,
+              "invalid_probability_sum": 1101.5450861160643,
+              "sentence_tokens_sum": 131244,
+              "unfinished_sentence_lengths": [
+                210,
+                34,
+                11,
+                23
+              ]
+            }
+          },
+          "overall": {
+            "model_legal_fraction": 0.5222244262695312,
+            "illegal_probability": 0.015649405571944677,
+            "conditional_illegal_sample_rate": 0.015872787658332495,
+            "valid_sentence_rate": 0.569140625,
+            "repeated_sentence_rate": 0.012109375,
+            "sentence_count": 5120,
+            "valid_sentence_count": 2914,
+            "model_tokens": 262144,
+            "unfinished_sentence_max": 573,
+            "model_legal_tokens": 136898,
+            "parseable_prefixes": 139106,
+            "immediate_repeated_sentences": 62,
+            "invalid_probability_sum": 2176.926211490936,
+            "sentence_tokens_sum": 261866,
+            "unfinished_sentence_lengths": [
+              210,
+              34,
+              11,
+              23
+            ]
+          },
+          "late_periodic": [
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            }
+          ],
+          "late_distinct_4": 0.9827143904226728,
+          "late_entropy_bits": 5.200694418214935,
+          "history_sha256": "b8abcda387206f37a6fb4492dbc8fcc30558aab90bfc7c38a5eee69a42dee019",
+          "log_sha256": "c280537d4961beda864fae8a02c0946e4bff22cc0c51bf6c4f0f9de4f97955c5",
+          "audit_passed": true
+        },
+        "completion": {
+          "cpu_fp32_zero_after_bos": 8.498929673805833e-06,
+          "cpu_fp32_open_after_bos": 0.9980509281158447,
+          "streams_with_end": {
+            "0-2048": 4,
+            "2048-4096": 4,
+            "4096-8192": 4,
+            "8192-16384": 4,
+            "16384-32768": 4,
+            "32768-65536": 4
+          },
+          "streams": [
+            {
+              "first_end": 28,
+              "completed": 1276,
+              "zeros": 0,
+              "late_completed": 622,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 9,
+              "completed": 1314,
+              "zeros": 0,
+              "late_completed": 724,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1313,
+              "zeros": 0,
+              "late_completed": 664,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1217,
+              "zeros": 0,
+              "late_completed": 621,
+              "late_zeros": 0
+            }
+          ]
+        }
+      }
+    },
+    "full-pcfg-1": {
+      "checkpoint_sha256": "01e6c0fef72e86ff72ee416e14c2a46ee2f5ee4b54e5dad48a4ef08b16293dca",
+      "steps": 1600,
+      "tokens": 24190976,
+      "parameters": 237905,
+      "peak_bytes": 884154368,
+      "seconds": 294.4807595080056,
+      "max_length": 2048,
+      "data_sha256": "8e079234ebbb7f9f970a5420f98d4bccc462b19df5ee7e508fb0254fa7ac97da",
+      "inactive": [],
+      "shared_init_sha256": "b3b801b3e6f017cb6855d83abd9c35ad4c5fbd385846dc23e1250c3a1f3b59cd",
+      "window": 16,
+      "task": "pcfg",
+      "seed": 1,
+      "pcfg": {
+        "in_domain": {
+          "nll_sum": 206156.76171875,
+          "tokens": 65536,
+          "token_correct": 13019,
+          "get_count": 0,
+          "get_correct": 0,
+          "complete_get_count": 0,
+          "complete_get_correct": 0,
+          "illegal_probability_sum": 1508.8730163574219,
+          "nll": 3.145702540874481,
+          "get_accuracy": null,
+          "complete_get_accuracy": null,
+          "illegal_probability": 0.023023575078696012
+        },
+        "free": {
+          "first_error": [
+            63,
+            158,
+            66,
+            23
+          ],
+          "generated_model_tokens": 262144,
+          "total_history_tokens": 262148,
+          "replicas": 4,
+          "temperature": 1.0,
+          "no_grammar_mask": true,
+          "no_state_resets": true,
+          "seed": 50000,
+          "requested_length": 65536,
+          "mode": "free",
+          "windows": {
+            "0-2048": {
+              "model_legal_fraction": 0.5048828125,
+              "illegal_probability": 0.014414101595621466,
+              "conditional_illegal_sample_rate": 0.015472506546060461,
+              "valid_sentence_rate": 0.632183908045977,
+              "repeated_sentence_rate": 0.0,
+              "sentence_count": 174,
+              "valid_sentence_count": 110,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 346,
+              "model_legal_tokens": 4136,
+              "parseable_prefixes": 4201,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 60.55364080320578,
+              "sentence_tokens_sum": 7977,
+              "unfinished_sentence_lengths": [
+                18,
+                90,
+                21,
+                86
+              ]
+            },
+            "2048-4096": {
+              "model_legal_fraction": 0.4949951171875,
+              "illegal_probability": 0.01688066091759279,
+              "conditional_illegal_sample_rate": 0.01792201501574231,
+              "valid_sentence_rate": 0.5471698113207547,
+              "repeated_sentence_rate": 0.0,
+              "sentence_count": 159,
+              "valid_sentence_count": 87,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 270,
+              "model_legal_tokens": 4055,
+              "parseable_prefixes": 4129,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 69.70024892874062,
+              "sentence_tokens_sum": 8035,
+              "unfinished_sentence_lengths": [
+                270,
+                14,
+                37,
+                51
+              ]
+            },
+            "4096-8192": {
+              "model_legal_fraction": 0.4222412109375,
+              "illegal_probability": 0.015056253513353025,
+              "conditional_illegal_sample_rate": 0.017469109501491265,
+              "valid_sentence_rate": 0.5155038759689923,
+              "repeated_sentence_rate": 0.01937984496124031,
+              "sentence_count": 258,
+              "valid_sentence_count": 133,
+              "model_tokens": 16384,
+              "unfinished_sentence_max": 298,
+              "model_legal_tokens": 6918,
+              "parseable_prefixes": 7041,
+              "immediate_repeated_sentences": 5,
+              "invalid_probability_sum": 106.01108098751865,
+              "sentence_tokens_sum": 16324,
+              "unfinished_sentence_lengths": [
+                298,
+                49,
+                76,
+                9
+              ]
+            },
+            "8192-16384": {
+              "model_legal_fraction": 0.463653564453125,
+              "illegal_probability": 0.01660821461591229,
+              "conditional_illegal_sample_rate": 0.01688883137051896,
+              "valid_sentence_rate": 0.5487804878048781,
+              "repeated_sentence_rate": 0.006968641114982578,
+              "sentence_count": 574,
+              "valid_sentence_count": 315,
+              "model_tokens": 32768,
+              "unfinished_sentence_max": 335,
+              "model_legal_tokens": 15193,
+              "parseable_prefixes": 15454,
+              "immediate_repeated_sentences": 4,
+              "invalid_probability_sum": 256.6633486743085,
+              "sentence_tokens_sum": 32590,
+              "unfinished_sentence_lengths": [
+                286,
+                201,
+                59,
+                64
+              ]
+            },
+            "16384-32768": {
+              "model_legal_fraction": 0.5073394775390625,
+              "illegal_probability": 0.015965535466773918,
+              "conditional_illegal_sample_rate": 0.015544501687688755,
+              "valid_sentence_rate": 0.5843230403800475,
+              "repeated_sentence_rate": 0.012668250197941409,
+              "sentence_count": 1263,
+              "valid_sentence_count": 738,
+              "model_tokens": 65536,
+              "unfinished_sentence_max": 555,
+              "model_legal_tokens": 33249,
+              "parseable_prefixes": 33774,
+              "immediate_repeated_sentences": 16,
+              "invalid_probability_sum": 539.2199948548223,
+              "sentence_tokens_sum": 65757,
+              "unfinished_sentence_lengths": [
+                75,
+                5,
+                86,
+                223
+              ]
+            },
+            "32768-65536": {
+              "model_legal_fraction": 0.48053741455078125,
+              "illegal_probability": 0.01605041426812556,
+              "conditional_illegal_sample_rate": 0.01608997891119269,
+              "valid_sentence_rate": 0.5745559686080132,
+              "repeated_sentence_rate": 0.010326311441553077,
+              "sentence_count": 2421,
+              "valid_sentence_count": 1391,
+              "model_tokens": 131072,
+              "unfinished_sentence_max": 473,
+              "model_legal_tokens": 62985,
+              "parseable_prefixes": 64015,
+              "immediate_repeated_sentences": 25,
+              "invalid_probability_sum": 1027.4672693740577,
+              "sentence_tokens_sum": 130941,
+              "unfinished_sentence_lengths": [
+                127,
+                34,
+                11,
+                348
+              ]
+            }
+          },
+          "overall": {
+            "model_legal_fraction": 0.482696533203125,
+            "illegal_probability": 0.01601392992693372,
+            "conditional_illegal_sample_rate": 0.01615687250221593,
+            "valid_sentence_rate": 0.5720767168488348,
+            "repeated_sentence_rate": 0.01031140441328109,
+            "sentence_count": 4849,
+            "valid_sentence_count": 2774,
+            "model_tokens": 262144,
+            "unfinished_sentence_max": 555,
+            "model_legal_tokens": 126536,
+            "parseable_prefixes": 128614,
+            "immediate_repeated_sentences": 50,
+            "invalid_probability_sum": 2059.6155836226535,
+            "sentence_tokens_sum": 261624,
+            "unfinished_sentence_lengths": [
+              127,
+              34,
+              11,
+              348
+            ]
+          },
+          "late_periodic": [
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            }
+          ],
+          "late_distinct_4": 0.9858141949670168,
+          "late_entropy_bits": 5.214166176543723,
+          "history_sha256": "8a282587be94a9c3a6307a288a87d0a7c997c43332ebc051af80c37c3a0def87",
+          "log_sha256": "e57287a46e8338872a72550cc06a6ede3945c2d5eb8ec21ef34d2675e1e3160e",
+          "audit_passed": true
+        },
+        "completion": {
+          "cpu_fp32_zero_after_bos": 5.835847332491539e-06,
+          "cpu_fp32_open_after_bos": 0.9983694553375244,
+          "streams_with_end": {
+            "0-2048": 4,
+            "2048-4096": 4,
+            "4096-8192": 4,
+            "8192-16384": 4,
+            "16384-32768": 4,
+            "32768-65536": 4
+          },
+          "streams": [
+            {
+              "first_end": 34,
+              "completed": 1154,
+              "zeros": 0,
+              "late_completed": 572,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 9,
+              "completed": 1278,
+              "zeros": 0,
+              "late_completed": 648,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1180,
+              "zeros": 0,
+              "late_completed": 595,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1237,
+              "zeros": 0,
+              "late_completed": 606,
+              "late_zeros": 0
+            }
+          ]
+        }
+      }
+    },
+    "full-pcfg-2": {
+      "checkpoint_sha256": "e3a177f3b065e7e8efbb22a4052446e2e305b881edb9bb08d35e1edd4b8f9d55",
+      "steps": 1600,
+      "tokens": 24465408,
+      "parameters": 237905,
+      "peak_bytes": 884154368,
+      "seconds": 291.63729045700165,
+      "max_length": 2048,
+      "data_sha256": "fe59027952fd327e2f833fcd2794ae779e35472db98411c9ca992418f46b108a",
+      "inactive": [],
+      "shared_init_sha256": "75582eefc68b35dbee51a68c470c401ef3e784b942a55c7079d4233449f980fd",
+      "window": 16,
+      "task": "pcfg",
+      "seed": 2,
+      "pcfg": {
+        "in_domain": {
+          "nll_sum": 206242.93359375,
+          "tokens": 65536,
+          "token_correct": 12988,
+          "get_count": 0,
+          "get_correct": 0,
+          "complete_get_count": 0,
+          "complete_get_correct": 0,
+          "illegal_probability_sum": 1597.0331420898438,
+          "nll": 3.1470174193382263,
+          "get_accuracy": null,
+          "complete_get_accuracy": null,
+          "illegal_probability": 0.024368791840970516
+        },
+        "free": {
+          "first_error": [
+            26,
+            69,
+            62,
+            92
+          ],
+          "generated_model_tokens": 262144,
+          "total_history_tokens": 262148,
+          "replicas": 4,
+          "temperature": 1.0,
+          "no_grammar_mask": true,
+          "no_state_resets": true,
+          "seed": 50000,
+          "requested_length": 65536,
+          "mode": "free",
+          "windows": {
+            "0-2048": {
+              "model_legal_fraction": 0.4879150390625,
+              "illegal_probability": 0.016789345884110997,
+              "conditional_illegal_sample_rate": 0.017936117936117935,
+              "valid_sentence_rate": 0.5930232558139535,
+              "repeated_sentence_rate": 0.011627906976744186,
+              "sentence_count": 172,
+              "valid_sentence_count": 102,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 195,
+              "model_legal_tokens": 3997,
+              "parseable_prefixes": 4070,
+              "immediate_repeated_sentences": 2,
+              "invalid_probability_sum": 68.33263774833176,
+              "sentence_tokens_sum": 7840,
+              "unfinished_sentence_lengths": [
+                131,
+                119,
+                9,
+                93
+              ]
+            },
+            "2048-4096": {
+              "model_legal_fraction": 0.3929443359375,
+              "illegal_probability": 0.017590152174972635,
+              "conditional_illegal_sample_rate": 0.018597560975609755,
+              "valid_sentence_rate": 0.39,
+              "repeated_sentence_rate": 0.0,
+              "sentence_count": 100,
+              "valid_sentence_count": 39,
+              "model_tokens": 8192,
+              "unfinished_sentence_max": 230,
+              "model_legal_tokens": 3219,
+              "parseable_prefixes": 3280,
+              "immediate_repeated_sentences": 0,
+              "invalid_probability_sum": 57.69569913391024,
+              "sentence_tokens_sum": 8225,
+              "unfinished_sentence_lengths": [
+                16,
+                36,
+                37,
+                230
+              ]
+            },
+            "4096-8192": {
+              "model_legal_fraction": 0.49591064453125,
+              "illegal_probability": 0.016988315949458713,
+              "conditional_illegal_sample_rate": 0.015270876257423342,
+              "valid_sentence_rate": 0.5555555555555556,
+              "repeated_sentence_rate": 0.010416666666666666,
+              "sentence_count": 288,
+              "valid_sentence_count": 160,
+              "model_tokens": 16384,
+              "unfinished_sentence_max": 300,
+              "model_legal_tokens": 8125,
+              "parseable_prefixes": 8251,
+              "immediate_repeated_sentences": 3,
+              "invalid_probability_sum": 140.17059489898384,
+              "sentence_tokens_sum": 16516,
+              "unfinished_sentence_lengths": [
+                6,
+                44,
+                130,
+                7
+              ]
+            },
+            "8192-16384": {
+              "model_legal_fraction": 0.475250244140625,
+              "illegal_probability": 0.017017747896044218,
+              "conditional_illegal_sample_rate": 0.016607729224551653,
+              "valid_sentence_rate": 0.527927927927928,
+              "repeated_sentence_rate": 0.016216216216216217,
+              "sentence_count": 555,
+              "valid_sentence_count": 293,
+              "model_tokens": 32768,
+              "unfinished_sentence_max": 533,
+              "model_legal_tokens": 15573,
+              "parseable_prefixes": 15836,
+              "immediate_repeated_sentences": 9,
+              "invalid_probability_sum": 269.49305568175623,
+              "sentence_tokens_sum": 32526,
+              "unfinished_sentence_lengths": [
+                59,
+                83,
+                211,
+                76
+              ]
+            },
+            "16384-32768": {
+              "model_legal_fraction": 0.4970550537109375,
+              "illegal_probability": 0.01702218105843957,
+              "conditional_illegal_sample_rate": 0.01648500951058241,
+              "valid_sentence_rate": 0.5594179466451091,
+              "repeated_sentence_rate": 0.00889248181083266,
+              "sentence_count": 1237,
+              "valid_sentence_count": 692,
+              "model_tokens": 65536,
+              "unfinished_sentence_max": 447,
+              "model_legal_tokens": 32575,
+              "parseable_prefixes": 33121,
+              "immediate_repeated_sentences": 11,
+              "invalid_probability_sum": 563.791658836577,
+              "sentence_tokens_sum": 65442,
+              "unfinished_sentence_lengths": [
+                116,
+                6,
+                76,
+                325
+              ]
+            },
+            "32768-65536": {
+              "model_legal_fraction": 0.48352813720703125,
+              "illegal_probability": 0.01664281269519276,
+              "conditional_illegal_sample_rate": 0.016816369587812786,
+              "valid_sentence_rate": 0.5695600475624257,
+              "repeated_sentence_rate": 0.013872374157748711,
+              "sentence_count": 2523,
+              "valid_sentence_count": 1437,
+              "model_tokens": 131072,
+              "unfinished_sentence_max": 384,
+              "model_legal_tokens": 63377,
+              "parseable_prefixes": 64461,
+              "immediate_repeated_sentences": 35,
+              "invalid_probability_sum": 1072.8123491448205,
+              "sentence_tokens_sum": 131149,
+              "unfinished_sentence_lengths": [
+                384,
+                28,
+                11,
+                23
+              ]
+            }
+          },
+          "overall": {
+            "model_legal_fraction": 0.48395538330078125,
+            "illegal_probability": 0.016837023968906746,
+            "conditional_illegal_sample_rate": 0.01668746463699145,
+            "valid_sentence_rate": 0.5585641025641026,
+            "repeated_sentence_rate": 0.012307692307692308,
+            "sentence_count": 4875,
+            "valid_sentence_count": 2723,
+            "model_tokens": 262144,
+            "unfinished_sentence_max": 533,
+            "model_legal_tokens": 126866,
+            "parseable_prefixes": 129019,
+            "immediate_repeated_sentences": 60,
+            "invalid_probability_sum": 2172.2959954443795,
+            "sentence_tokens_sum": 261698,
+            "unfinished_sentence_lengths": [
+              384,
+              28,
+              11,
+              23
+            ]
+          },
+          "late_periodic": [
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            },
+            {
+              "span": 0,
+              "period": null,
+              "start": null
+            }
+          ],
+          "late_distinct_4": 0.9841497678964085,
+          "late_entropy_bits": 5.208523531267958,
+          "history_sha256": "52d4f1720faa79d4cbbfbe60c0d18510066d37f4c85a3dfe07db8a4470ed4817",
+          "log_sha256": "cc916e3484ccf78b100ee5f598925460e02ae3ac74b89f6ba821131e31cb2aef",
+          "audit_passed": true
+        },
+        "completion": {
+          "cpu_fp32_zero_after_bos": 9.433748346054927e-06,
+          "cpu_fp32_open_after_bos": 0.9979539513587952,
+          "streams_with_end": {
+            "0-2048": 4,
+            "2048-4096": 4,
+            "4096-8192": 4,
+            "8192-16384": 4,
+            "16384-32768": 4,
+            "32768-65536": 4
+          },
+          "streams": [
+            {
+              "first_end": 35,
+              "completed": 1193,
+              "zeros": 0,
+              "late_completed": 579,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 9,
+              "completed": 1280,
+              "zeros": 0,
+              "late_completed": 682,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1251,
+              "zeros": 0,
+              "late_completed": 661,
+              "late_zeros": 0
+            },
+            {
+              "first_end": 4,
+              "completed": 1151,
+              "zeros": 0,
+              "late_completed": 601,
+              "late_zeros": 0
+            }
+          ]
+        }
+      }
+    },
+    "assoc-copying-0": {
+      "checkpoint_sha256": "6b224bd458cdc224147d9d7c8ddc317c0f0ade83265898342217f1e56264c1e8",
+      "steps": 1600,
+      "tokens": 30544768,
+      "parameters": 216769,
+      "peak_bytes": 3745619456,
+      "seconds": 242.74293578902143,
+      "max_length": 2044,
+      "data_sha256": "9e9d14ee5b75726532de183a19ed2bb05761111bad5fd3c9454dd328c54b60d9",
+      "inactive": null,
+      "shared_init_sha256": "bfeecc86675ad011478f991a226836dd376e9d7974ba89e1f0a34060662a3610",
+      "window": 0,
+      "task": "copying",
+      "seed": 0
+    },
+    "assoc-selective-copying-0": {
+      "checkpoint_sha256": "ea3e12338a4f3a7211d06efd1fb0d03c0f7bb0673c662be71b368545dcfdab0d",
+      "steps": 1600,
+      "tokens": 26823936,
+      "parameters": 216769,
+      "peak_bytes": 3853029376,
+      "seconds": 213.69506866598385,
+      "max_length": 2045,
+      "data_sha256": "f416f2b1cdd6d908a122ec6bef03ea7afb57015a442385910b89bb17fd41ef6f",
+      "inactive": null,
+      "shared_init_sha256": "bfeecc86675ad011478f991a226836dd376e9d7974ba89e1f0a34060662a3610",
+      "window": 0,
+      "task": "selective-copying",
+      "seed": 0
+    },
+    "assoc-dialogue-0": {
+      "checkpoint_sha256": "2b040ddde337d2d4f8b8308f40854e926399e0063729bfe6e4da1cd6e0119c5e",
+      "steps": 1600,
+      "tokens": 24760320,
+      "parameters": 227137,
+      "peak_bytes": 875561984,
+      "seconds": 154.68436815199675,
+      "max_length": 2048,
+      "data_sha256": "af37c74a834e0a8bc6262239a1b00cdfb7d4e3b5d702a8cf4f046d08b2cbccc6",
+      "inactive": null,
+      "shared_init_sha256": "b7790089413cfc3b3a810efed24abd88ad5882053fbf4d63422e0f767b178559",
+      "window": 0,
+      "task": "dialogue",
+      "seed": 0,
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1062,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2200,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4362,
+            "accuracy": 0.99977079990832,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8623,
+            "accuracy": 0.9998840445269017,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17307,
+          "accuracy": 0.999884453174649,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501,
+          "sequential_fallbacks": 0
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          3,
+          2,
+          3,
+          3
+        ],
+        "max_passes": 12
+      },
+      "diagnostics": {
+        "eot_write": 0.012028021737933159,
+        "min_value_write": 0.8347170948982239,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69864,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 6581
+            }
+          },
+          "no_successor": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 416
+            }
+          }
+        }
+      }
+    }
+  }
+}

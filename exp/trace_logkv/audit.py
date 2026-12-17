@@ -12,7 +12,8 @@ from exp.streaming.audit import audit_dialogue
 from exp.streaming.tasks import EOT, GET, SET, OK, KEYS
 from .copy_eval import audit_copy
 from .dialogue_eval import _prompts
-from .train import TASKS, batches, save
+from models.trace_logkv import TraceConfig
+from .train import COPY, batches, initialize, save, schedule_for
 
 
 def sha(path):
@@ -22,10 +23,10 @@ def sha(path):
 
 def replay_train(meta, last):
     """Verify input/target hash, measured length bound and fitted clock counts."""
-    schedule = TASKS if meta["task"] == "joint" else (meta["task"],)
+    schedule = schedule_for(meta["task"])
     stream = {k: batches(k, meta["seed"]) for k in schedule}
     digest = hashlib.sha256()
-    counts = torch.zeros_like(torch.tensor(meta["counts"]))
+    counts = torch.zeros(meta["config"]["vocab_size"], dtype=torch.long)
     tokens, longest = 0, 0
     for step in range(meta["steps"]):
         x, y = next(stream[schedule[step % len(schedule)]])
@@ -36,7 +37,11 @@ def replay_train(meta, last):
         if step < meta["calibration_batches"]:
             counts += torch.bincount(x.flatten(), minlength=len(counts))
     assert last["data_sha256"] == digest.hexdigest() and last["tokens"] == tokens
-    assert longest == last["max_len"] <= 2048 and counts.tolist() == meta["counts"]
+    assert longest == last["max_len"] <= 2048
+    if meta["config"]["window"]:
+        assert counts.tolist() == meta["counts"]
+    else:
+        assert meta["counts"] is None and not meta["calibration_batches"]
 
 
 def stress(path):
@@ -94,8 +99,20 @@ def audit(run, replay):
     assert meta == json.loads((run / "config.json").read_text())
     assert last == json.loads((run / "train.jsonl").read_text().splitlines()[-1])
     assert meta["steps"] == last["step"] and last["max_len"] <= 2048
-    counts = torch.tensor(meta["counts"])
-    assert torch.equal(obj["model"]["reader.active"], 2 * counts <= counts.sum())
+    if meta["config"]["window"]:
+        counts = torch.tensor(meta["counts"])
+        assert torch.equal(obj["model"]["reader.active"], 2 * counts <= counts.sum())
+    else:
+        assert meta["calibration_batches"] == 0 and meta["counts"] is meta["inactive"] is None
+        assert not any(k.startswith(("reader.active", "reader.lags.", "reader.ordered_value."))
+                       for k in obj["model"])
+    torch.manual_seed(meta["seed"])
+    model, init_hash = initialize(TraceConfig(**meta["config"]))
+    model.load_state_dict(obj["model"], strict=True)
+    assert all(torch.isfinite(p).all() for p in model.parameters())
+    assert sum(p.numel() for p in model.parameters()) == meta["parameters"]
+    if "shared_init_sha256" in meta:
+        assert init_hash == meta["shared_init_sha256"]
     if replay:
         replay_train(meta, last)
     digest = sha(ckpt)
@@ -103,16 +120,25 @@ def audit(run, replay):
                   parameters=meta["parameters"], peak_bytes=last["peak_bytes"], seconds=last["seconds"],
                   max_length=last["max_len"], data_sha256=last["data_sha256"], inactive=meta["inactive"])
     rows = []
-    keys = list(TASKS) + ["dialogue-bf16"] if meta["task"] == "joint" else [meta["task"]]
-    if meta["seed"] == 0:
-        keys += [name + "-16m" for name in keys if name in TASKS[:2]]
+    keys = list(schedule_for(meta["task"]))
+    legacy = "shared_init_sha256" not in meta
+    if not legacy:
+        report.update(shared_init_sha256=init_hash, window=meta["config"]["window"],
+                      task=meta["task"], seed=meta["seed"])
+    if (legacy and meta["task"] == "joint") or (run / "dialogue-bf16").exists():
+        keys.append("dialogue-bf16")
+    keys += [k + "-16m" for k in keys if k in COPY and (
+        (legacy and meta["seed"] == 0) or (run / (k + "-16m")).exists())]
     for name in keys:
         folder = run / name
         info = json.loads((folder / "summary.json").read_text())
         assert info["checkpoint_sha256"] == digest and info["train"] == meta
         assert info["task"] == name.removesuffix("-16m").removesuffix("-bf16")
         result = info["result"]
-        if name.startswith("dialogue"):
+        if name == "pcfg":
+            from .pcfg_eval import recount_pcfg
+            report[name] = dict(in_domain=result["in_domain"], free=recount_pcfg(folder, result))
+        elif name.startswith("dialogue"):
             report[name] = recount_dialogue(folder, result)
         else:
             answers = folder / (name + ".pt")
@@ -122,9 +148,10 @@ def audit(run, replay):
             for row, saved in zip(counted["rows"], result["rows"], strict=True):
                 assert all(row[k] == saved[k] for k in row)
                 rows.append(dict(run=run.name, task=name, **row))
-    diag = json.loads((run / "diagnostics.json").read_text())
-    assert diag.pop("checkpoint_sha256") == digest
-    report["diagnostics"] = diag
+    if legacy or (run / "diagnostics.json").exists():
+        diag = json.loads((run / "diagnostics.json").read_text())
+        assert diag.pop("checkpoint_sha256") == digest
+        report["diagnostics"] = diag
     return report, rows
 
 

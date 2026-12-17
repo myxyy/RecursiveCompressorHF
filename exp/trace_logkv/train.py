@@ -1,7 +1,7 @@
 """Independent scratch training with the repository's original online tasks."""
 
 import argparse
-from dataclasses import asdict
+from dataclasses import asdict, replace
 import hashlib
 import json
 import math
@@ -18,11 +18,37 @@ from models.trace_logkv import TraceConfig, TraceLogKV
 
 COPY = {module.TASK_NAME: module for module in (copying, selective)}
 TASKS = (*COPY, 'dialogue')
+ALL_TASKS = (*TASKS, "pcfg")
 CALIBRATION = 64
 
 
+def schedule_for(task):
+    if task == "joint":
+        return TASKS
+    if task == "joint4":
+        return ALL_TASKS
+    return (task,)
+
+
+def initialize(config):
+    """Match all shared initial tensors to the original seed, even with parameters removed."""
+    full = TraceLogKV(config if config.window else replace(config, window=16))
+    if config.window:
+        model = full
+    else:
+        model = TraceLogKV(config)
+        initial = full.state_dict()
+        model.load_state_dict({k: initial[k] for k in model.state_dict()})
+    digest = hashlib.sha256()
+    for name, p in model.named_parameters():
+        if not name.startswith(("reader.lags.", "reader.ordered_value.")):
+            digest.update(name.encode())
+            digest.update(p.detach().numpy().tobytes())
+    return model, digest.hexdigest()
+
+
 def batches(task, seed):
-    if task == "dialogue":
+    if task in ("dialogue", "pcfg"):
         rng, lengths = random.Random(10000 + seed), random.Random(20000 + seed)
         while True:
             n = lengths.choice((256, 512, 1024, 2048))
@@ -39,26 +65,31 @@ def save(path, obj):
     path.write_text(json.dumps(obj, indent=2, allow_nan=False) + "\n")
 
 
-def train(task, seed, steps, out, lr=0.002, width=96):
+def train(task, seed, steps, out, lr=0.002, width=96, no_order=False):
     out.mkdir(parents=True, exist_ok=False)
     torch.set_num_threads(1)
     torch.manual_seed(seed)
     torch.set_float32_matmul_precision("high")
-    schedule = TASKS if task == "joint" else (task,)
-    cfg = TraceConfig(COPY[task].VOCAB_SIZE if task in COPY else tasks.VOCAB, d_model=width)
-    model = TraceLogKV(cfg)
+    schedule = schedule_for(task)
+    cfg = TraceConfig(COPY[task].VOCAB_SIZE if task in COPY else tasks.VOCAB, d_model=width,
+                      window=0 if no_order else 16)
+    model, initial_hash = initialize(cfg)
     # A read-only first pass over training inputs. Replay these very batches
     # below so that the fit has no access to additional data.
-    counts = torch.zeros(cfg.vocab_size, dtype=torch.long)
-    warm = min(CALIBRATION * len(schedule), steps)
-    data = {k: batches(k, seed) for k in schedule}
-    for i in range(warm):
-        x, _ = next(data[schedule[i % len(schedule)]])
-        counts += torch.bincount(x.flatten(), minlength=cfg.vocab_size)
-    model.fit_clock(counts)
+    counts = None
+    warm = 0
+    if cfg.window:
+        counts = torch.zeros(cfg.vocab_size, dtype=torch.long)
+        warm = min(CALIBRATION * len(schedule), steps)
+        data = {k: batches(k, seed) for k in schedule}
+        for i in range(warm):
+            x, _ = next(data[schedule[i % len(schedule)]])
+            counts += torch.bincount(x.flatten(), minlength=cfg.vocab_size)
+        model.fit_clock(counts)
     meta = dict(task=task, seed=seed, steps=steps, width=width, lr=lr, config=asdict(cfg),
-                parameters=sum(p.numel() for p in model.parameters()), counts=counts.tolist(),
-                calibration_batches=warm, inactive=(~model.reader.active).nonzero().flatten().tolist(),
+                parameters=sum(p.numel() for p in model.parameters()), shared_init_sha256=initial_hash,
+                counts=counts.tolist() if cfg.window else None, calibration_batches=warm,
+                inactive=(~model.reader.active).nonzero().flatten().tolist() if cfg.window else None,
                 gpu=torch.cuda.get_device_name(), torch=str(torch.__version__), cuda=torch.version.cuda)
     save(out / "config.json", meta)
     print(meta, flush=True)
@@ -94,6 +125,9 @@ def train(task, seed, steps, out, lr=0.002, width=96):
                     mask = (y >= tasks.VALUES[0]) & (y <= tasks.VALUES[-1])
                     n = int(((result.logits.argmax(-1) == y) & mask).sum())
                     size = int(mask.sum())
+                elif name == "pcfg":
+                    n = int((result.logits.argmax(-1) == y).sum())
+                    size = y.numel()
                 else:
                     _, n, _, size = COPY[name].score_logits(result.logits, y)
                 totals[name][0] += n
@@ -111,7 +145,8 @@ def train(task, seed, steps, out, lr=0.002, width=96):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("task", choices=[*TASKS, "joint"])
+    parser.add_argument("task", choices=[*ALL_TASKS, "joint", "joint4"])
+    parser.add_argument("--no-order", action="store_true", help="Remove ordered memory and clock calibration")
     parser.add_argument("out", type=Path)
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--steps", type=int, default=1600)

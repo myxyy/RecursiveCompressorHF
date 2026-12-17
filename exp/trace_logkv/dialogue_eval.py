@@ -135,12 +135,13 @@ def _rows(transcript, replica):
                    externally_inserted_eot=interrupted, injected_error=False)
 
 
-def _run(model, device, path, seed, replicas, length=None):
+def _run(model, device, path, seed, replicas, length=None, max_passes=12):
     stress = length is None
     summaries, probes = [], []
     with path.open("x") as log:
         for r in range(replicas):
-            decoded = _fixed_point(model, _prompts(seed+r, stress), length, device)
+            decoded = _fixed_point(model, _prompts(seed+r, stress), length, device,
+                                   max_passes=max_passes)
             if decoded is None:
                 transcript = _sequential(model, _prompts(seed+r, stress), length, device)
                 passes = None
@@ -190,11 +191,12 @@ def _run(model, device, path, seed, replicas, length=None):
 
 
 @torch.inference_mode()
-def evaluate_dialogue(model, out: Path) -> dict:
+def evaluate_dialogue(model, out: Path, max_passes=12) -> dict:
     """Score fixed in-domain batches, four historical streams and silent keys."""
     device = next(model.parameters()).device
     model.eval()
     with torch.autocast("cuda", dtype=torch.bfloat16, enabled=device.type == "cuda"):
         return dict(in_domain=measure(model, data("dialogue", 2048), device),
-                    free=_run(model, device, out / "free.jsonl", 50000, 4, 65536),
-                    stress=_run(model, device, out / "stress.jsonl", 60000, 16))
+                    free=_run(model, device, out / "free.jsonl", 50000, 4, 65536, max_passes),
+                    stress=_run(model, device, out / "stress.jsonl", 60000, 16,
+                                max_passes=max_passes))
