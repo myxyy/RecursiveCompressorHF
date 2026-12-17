@@ -1,0 +1,423 @@
+{
+  "checkpoint_sha256": "21255c92364266ea4b2db0186460d6517a5d2fbf70c2e304a674d6096f7db9ef",
+  "feedback": {
+    "free": {
+      "response_tokens": 139822,
+      "changed": 0,
+      "chunk": 4096,
+      "batch": 4
+    },
+    "stress": {
+      "response_tokens": 707072,
+      "changed": 0,
+      "chunk": 4096,
+      "batch": 4
+    }
+  },
+  "raw_sha256": {
+    "free": "b2c79346a0e36ed9dacc82d82f3ad6352e8ac0f988224fe1ccacb93c5d793bea",
+    "stress": "7de2eac5fd4a0a097440e130242697add8db179f22725cc2c909893b373a32dd"
+  },
+  "free": {
+    "replicas": [
+      {
+        "replica": 0,
+        "questions": 4452,
+        "correct": 4451,
+        "model_generated_tokens": 17498,
+        "first_error": 32764,
+        "interrupted": 0,
+        "fixed_point_passes": 3,
+        "history_tokens": 65541
+      },
+      {
+        "replica": 1,
+        "questions": 4292,
+        "correct": 4290,
+        "model_generated_tokens": 17458,
+        "first_error": 20476,
+        "interrupted": 0,
+        "fixed_point_passes": 3,
+        "history_tokens": 65541
+      },
+      {
+        "replica": 2,
+        "questions": 4375,
+        "correct": 4373,
+        "model_generated_tokens": 17478,
+        "first_error": 44668,
+        "interrupted": 0,
+        "fixed_point_passes": 3,
+        "history_tokens": 65538
+      },
+      {
+        "replica": 3,
+        "questions": 4438,
+        "correct": 4437,
+        "model_generated_tokens": 17494,
+        "first_error": 65532,
+        "interrupted": 0,
+        "fixed_point_passes": 3,
+        "history_tokens": 65539
+      },
+      {
+        "replica": 4,
+        "questions": 4400,
+        "correct": 4399,
+        "model_generated_tokens": 17484,
+        "first_error": 14332,
+        "interrupted": 0,
+        "fixed_point_passes": 3,
+        "history_tokens": 65537
+      },
+      {
+        "replica": 5,
+        "questions": 4367,
+        "correct": 4367,
+        "model_generated_tokens": 17476,
+        "first_error": null,
+        "interrupted": 0,
+        "fixed_point_passes": 3,
+        "history_tokens": 65538
+      },
+      {
+        "replica": 6,
+        "questions": 4299,
+        "correct": 4299,
+        "model_generated_tokens": 17460,
+        "first_error": null,
+        "interrupted": 0,
+        "fixed_point_passes": 3,
+        "history_tokens": 65542
+      },
+      {
+        "replica": 7,
+        "questions": 4359,
+        "correct": 4358,
+        "model_generated_tokens": 17474,
+        "first_error": 53244,
+        "interrupted": 0,
+        "fixed_point_passes": 3,
+        "history_tokens": 65538
+      }
+    ],
+    "requested_length": 65536,
+    "seed": 80000,
+    "mode": "free",
+    "no_state_resets": true,
+    "max_response_tokens": 16,
+    "temperature": 0.0,
+    "passes_per_block": [
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "windows": {
+      "0-2048": {
+        "questions": 1024,
+        "correct": 1024,
+        "accuracy": 1.0,
+        "format_errors": 0,
+        "interrupted": 0
+      },
+      "2048-4096": {
+        "questions": 1094,
+        "correct": 1094,
+        "accuracy": 1.0,
+        "format_errors": 0,
+        "interrupted": 0
+      },
+      "4096-8192": {
+        "questions": 2229,
+        "correct": 2229,
+        "accuracy": 1.0,
+        "format_errors": 0,
+        "interrupted": 0
+      },
+      "8192-16384": {
+        "questions": 4327,
+        "correct": 4326,
+        "accuracy": 0.9997688929974579,
+        "format_errors": 0,
+        "interrupted": 0
+      },
+      "16384-32768": {
+        "questions": 8771,
+        "correct": 8769,
+        "accuracy": 0.9997719758294379,
+        "format_errors": 0,
+        "interrupted": 0
+      },
+      "32768-65536": {
+        "questions": 17537,
+        "correct": 17532,
+        "accuracy": 0.9997148885214119,
+        "format_errors": 0,
+        "interrupted": 0
+      }
+    },
+    "overall": {
+      "questions": 34982,
+      "correct": 34974,
+      "accuracy": 0.9997713109599222,
+      "format_errors": 0,
+      "interrupted": 0
+    },
+    "audit_passed": true
+  },
+  "stress": {
+    "questions": 512,
+    "correct": 512,
+    "accuracy": 1.0,
+    "min_gap": 41204,
+    "max_gap": 41486,
+    "seed": 90000,
+    "replicas": 64,
+    "sequential_fallbacks": 0,
+    "passes_per_block": [
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        3,
+        2,
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2
+      ]
+    ]
+  }
+}
