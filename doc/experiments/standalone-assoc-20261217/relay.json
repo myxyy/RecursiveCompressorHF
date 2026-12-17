@@ -1,0 +1,1966 @@
+{
+  "rows": [
+    {
+      "point": {
+        "model_sha256": "bf034365f8fceb892120103a622f250849915da69dcd5343f3b864b43ef530ee",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "51ceb9c37861de503c8dd629435aa7a347662a82262475fb59728e1001258278",
+            "get_count": 4131,
+            "get_correct": 505,
+            "get_accuracy": 0.12224642943597192,
+            "complete_get_count": 4129,
+            "complete_get_correct": 505,
+            "complete_get_accuracy": 0.12230564301283604,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 205,
+                "accuracy": 0.21465968586387435
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 165,
+                "accuracy": 0.090311986863711
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 134,
+                "accuracy": 0.10105580693815988
+              },
+              "129+": {
+                "count": 23,
+                "correct": 1,
+                "accuracy": 0.043478260869565216
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "ea2b203340db28bb0575c8347fdfe4c68ba1066e61905b2850ce2acd33930f15",
+            "get_count": 70184,
+            "get_correct": 8367,
+            "get_accuracy": 0.11921520574489912,
+            "complete_get_count": 70182,
+            "complete_get_correct": 8367,
+            "complete_get_accuracy": 0.11921860306061383,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 3260,
+                "accuracy": 0.20612038442083966
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 2747,
+                "accuracy": 0.09461972995315514
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 2229,
+                "accuracy": 0.09240910410016169
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 131,
+                "accuracy": 0.10781893004115227
+              }
+            }
+          }
+        }
+      },
+      "full": {
+        "model_sha256": "eb910d1cd3afc53296d604b4433949cd5e6c992b292aefcf6b80a9b13535e1e7",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "cd1ce86335a44b7cf5f6b0c81c20b142f3535dbfa595b10de3c46fcd87bc4f9f",
+            "get_count": 4131,
+            "get_correct": 4131,
+            "get_accuracy": 1.0,
+            "complete_get_count": 4129,
+            "complete_get_correct": 4129,
+            "complete_get_accuracy": 1.0,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 955,
+                "accuracy": 1.0
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 1827,
+                "accuracy": 1.0
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 1326,
+                "accuracy": 1.0
+              },
+              "129+": {
+                "count": 23,
+                "correct": 23,
+                "accuracy": 1.0
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "d6a3175409a5eea14bcf255bcbfbbfe2eff6dae0a8d486cd5d1c6a41b02780e1",
+            "get_count": 70184,
+            "get_correct": 70165,
+            "get_accuracy": 0.9997292830274707,
+            "complete_get_count": 70182,
+            "complete_get_correct": 70163,
+            "complete_get_accuracy": 0.9997292753127582,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 15811,
+                "accuracy": 0.9996838644410724
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 29024,
+                "accuracy": 0.99972444199504
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 24115,
+                "accuracy": 0.999751254093943
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 1215,
+                "accuracy": 1.0
+              }
+            }
+          }
+        }
+      },
+      "relay": {
+        "model_sha256": "514e746564953463bec3b35bb4d3cae1f534cf66ccf5eed3accc3f5a52074c58",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "cd1ce86335a44b7cf5f6b0c81c20b142f3535dbfa595b10de3c46fcd87bc4f9f",
+            "get_count": 4131,
+            "get_correct": 4131,
+            "get_accuracy": 1.0,
+            "complete_get_count": 4129,
+            "complete_get_correct": 4129,
+            "complete_get_accuracy": 1.0,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 955,
+                "accuracy": 1.0
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 1827,
+                "accuracy": 1.0
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 1326,
+                "accuracy": 1.0
+              },
+              "129+": {
+                "count": 23,
+                "correct": 23,
+                "accuracy": 1.0
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "6b589a12fa8e08876a78ad0ac3dfb9ba3832c56741d0e7b20d18a65d9f6e5eee",
+            "get_count": 70184,
+            "get_correct": 70165,
+            "get_accuracy": 0.9997292830274707,
+            "complete_get_count": 70182,
+            "complete_get_correct": 70163,
+            "complete_get_accuracy": 0.9997292753127582,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 15816,
+                "accuracy": 1.0
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 29032,
+                "accuracy": 1.0
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 24120,
+                "accuracy": 0.9999585423489905
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 1197,
+                "accuracy": 0.9851851851851852
+              }
+            }
+          }
+        },
+        "cuts": {
+          "1": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "cd1ce86335a44b7cf5f6b0c81c20b142f3535dbfa595b10de3c46fcd87bc4f9f",
+              "get_count": 4131,
+              "get_correct": 4131,
+              "get_accuracy": 1.0,
+              "complete_get_count": 4129,
+              "complete_get_correct": 4129,
+              "complete_get_accuracy": 1.0,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 955,
+                  "accuracy": 1.0
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 1827,
+                  "accuracy": 1.0
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 1326,
+                  "accuracy": 1.0
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 23,
+                  "accuracy": 1.0
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "c4d7ee3404798d2f5077675ceda3f5d923eaeb550685cb11ff35877117acd317",
+              "get_count": 70184,
+              "get_correct": 70164,
+              "get_accuracy": 0.9997150347657586,
+              "complete_get_count": 70182,
+              "complete_get_correct": 70162,
+              "complete_get_accuracy": 0.9997150266450087,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 15816,
+                  "accuracy": 1.0
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 29032,
+                  "accuracy": 1.0
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 24119,
+                  "accuracy": 0.999917084697981
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 1197,
+                  "accuracy": 0.9851851851851852
+                }
+              }
+            }
+          },
+          "2": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "14505469faf2f180367936cabdc926f4b6413416540c7eba3bf70d4ded31daec",
+              "get_count": 4131,
+              "get_correct": 259,
+              "get_accuracy": 0.06269668361171629,
+              "complete_get_count": 4129,
+              "complete_get_correct": 258,
+              "complete_get_accuracy": 0.06248486316299346,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 55,
+                  "accuracy": 0.05759162303664921
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 112,
+                  "accuracy": 0.06130268199233716
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 92,
+                  "accuracy": 0.0693815987933635
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 0,
+                  "accuracy": 0.0
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "f5c30ee2b64d16e075ce6f42662aedb101f4c0477c264878024283e0bfb233b3",
+              "get_count": 70184,
+              "get_correct": 4214,
+              "get_accuracy": 0.06004217485466773,
+              "complete_get_count": 70182,
+              "complete_get_correct": 4214,
+              "complete_get_accuracy": 0.06004388589666866,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 984,
+                  "accuracy": 0.0622154779969651
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 1808,
+                  "accuracy": 0.062276109120969966
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 1366,
+                  "accuracy": 0.05663115127896853
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 56,
+                  "accuracy": 0.04609053497942387
+                }
+              }
+            }
+          },
+          "3": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "cd1ce86335a44b7cf5f6b0c81c20b142f3535dbfa595b10de3c46fcd87bc4f9f",
+              "get_count": 4131,
+              "get_correct": 4131,
+              "get_accuracy": 1.0,
+              "complete_get_count": 4129,
+              "complete_get_correct": 4129,
+              "complete_get_accuracy": 1.0,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 955,
+                  "accuracy": 1.0
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 1827,
+                  "accuracy": 1.0
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 1326,
+                  "accuracy": 1.0
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 23,
+                  "accuracy": 1.0
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "628435f061ddf0d75a674b68fa4e6141ff5ff610abc896f981027a5dc969abbf",
+              "get_count": 70184,
+              "get_correct": 70108,
+              "get_accuracy": 0.9989171321098826,
+              "complete_get_count": 70182,
+              "complete_get_correct": 70106,
+              "complete_get_accuracy": 0.9989171012510331,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 15800,
+                  "accuracy": 0.9989883662114315
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 29009,
+                  "accuracy": 0.9992077707357399
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 24101,
+                  "accuracy": 0.9991708469798102
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 1198,
+                  "accuracy": 0.9860082304526749
+                }
+              }
+            }
+          },
+          "all": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "d31618db055194508706c743fcbb5b5a13a4e2916915583c202800b0f7c1826c",
+              "get_count": 4131,
+              "get_correct": 272,
+              "get_accuracy": 0.06584362139917696,
+              "complete_get_count": 4129,
+              "complete_get_correct": 271,
+              "complete_get_accuracy": 0.06563332526035359,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 55,
+                  "accuracy": 0.05759162303664921
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 121,
+                  "accuracy": 0.0662287903667214
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 96,
+                  "accuracy": 0.07239819004524888
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 0,
+                  "accuracy": 0.0
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "8df0791046255b122c6cb490d66eae2cfc75115a929be22a1eaf8f3f5d1eaea2",
+              "get_count": 70184,
+              "get_correct": 4189,
+              "get_accuracy": 0.059685968311865956,
+              "complete_get_count": 70182,
+              "complete_get_correct": 4189,
+              "complete_get_accuracy": 0.059687669202929526,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 999,
+                  "accuracy": 0.0631638846737481
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 1804,
+                  "accuracy": 0.062138330118489946
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 1334,
+                  "accuracy": 0.05530450644666473
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 52,
+                  "accuracy": 0.04279835390946502
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "point": {
+        "model_sha256": "151b77de281694282a0b9142123f0ec67c547e846d1de17e7acaf84c6891bc2e",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "88926f65166375aedab42b13397dbf981f5f0a89ba6ba1c9aae14b59f95691c9",
+            "get_count": 4131,
+            "get_correct": 0,
+            "get_accuracy": 0.0,
+            "complete_get_count": 4129,
+            "complete_get_correct": 0,
+            "complete_get_accuracy": 0.0,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 0,
+                "accuracy": 0.0
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 0,
+                "accuracy": 0.0
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 0,
+                "accuracy": 0.0
+              },
+              "129+": {
+                "count": 23,
+                "correct": 0,
+                "accuracy": 0.0
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "8b621ee43a18ebb6d00ca7d1e7c85b6461a2b45557d995d999ff8d7fd4900441",
+            "get_count": 70184,
+            "get_correct": 0,
+            "get_accuracy": 0.0,
+            "complete_get_count": 70182,
+            "complete_get_correct": 0,
+            "complete_get_accuracy": 0.0,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 0,
+                "accuracy": 0.0
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 0,
+                "accuracy": 0.0
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 0,
+                "accuracy": 0.0
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 0,
+                "accuracy": 0.0
+              }
+            }
+          }
+        }
+      },
+      "full": {
+        "model_sha256": "974c11232c22b4c660f5ed375e521a92ed16d509ef5068feece47ec943be9c50",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "efff7eb0bd7d42b21738cbeb1ff97ac374c69272da62ee065a73655899de9887",
+            "get_count": 4131,
+            "get_correct": 3810,
+            "get_accuracy": 0.9222948438634713,
+            "complete_get_count": 4129,
+            "complete_get_correct": 3808,
+            "complete_get_accuracy": 0.9222572051344151,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 892,
+                "accuracy": 0.9340314136125655
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 1678,
+                "accuracy": 0.9184455391351943
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 1218,
+                "accuracy": 0.918552036199095
+              },
+              "129+": {
+                "count": 23,
+                "correct": 22,
+                "accuracy": 0.9565217391304348
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "61e1d4eb027bef98ad4a26e0f30d35506b44adccca244226a5d1234944894e72",
+            "get_count": 70184,
+            "get_correct": 64469,
+            "get_accuracy": 0.9185711843155135,
+            "complete_get_count": 70182,
+            "complete_get_correct": 64467,
+            "complete_get_accuracy": 0.9185688638112337,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 14559,
+                "accuracy": 0.9205235204855842
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 26604,
+                "accuracy": 0.9163681454946266
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 22273,
+                "accuracy": 0.9233862609344554
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 1033,
+                "accuracy": 0.8502057613168724
+              }
+            }
+          }
+        }
+      },
+      "relay": {
+        "model_sha256": "103c728f6e011b9fd48ea020005c1ac0aeb6b70b55ed6e6c973abc1c3d437b9e",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "2d6d7799d1fedb18e6c57c54ee035fb7aaf863b409e47da7483ba590adb1513f",
+            "get_count": 4131,
+            "get_correct": 586,
+            "get_accuracy": 0.14185427257322683,
+            "complete_get_count": 4129,
+            "complete_get_correct": 586,
+            "complete_get_accuracy": 0.14192298377331072,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 242,
+                "accuracy": 0.2534031413612565
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 192,
+                "accuracy": 0.10509031198686371
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 150,
+                "accuracy": 0.11312217194570136
+              },
+              "129+": {
+                "count": 23,
+                "correct": 2,
+                "accuracy": 0.08695652173913043
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "ee15ceb6aff8e890bff4c1a691914c2dd319599a54438e3746349cacbc009452",
+            "get_count": 70184,
+            "get_correct": 9046,
+            "get_accuracy": 0.1288897754473954,
+            "complete_get_count": 70182,
+            "complete_get_correct": 9045,
+            "complete_get_accuracy": 0.12887919979481918,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 3719,
+                "accuracy": 0.2351416287303996
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 2902,
+                "accuracy": 0.099958666299256
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 2296,
+                "accuracy": 0.09518676671779777
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 129,
+                "accuracy": 0.10617283950617284
+              }
+            }
+          }
+        },
+        "cuts": {
+          "1": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "f92d15197886376d1844b4da20f1a27de37c9a37d8cbdc5a47e769b06ba736cd",
+              "get_count": 4131,
+              "get_correct": 578,
+              "get_accuracy": 0.13991769547325103,
+              "complete_get_count": 4129,
+              "complete_get_correct": 578,
+              "complete_get_accuracy": 0.1399854686364737,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 240,
+                  "accuracy": 0.2513089005235602
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 190,
+                  "accuracy": 0.10399562123700054
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 146,
+                  "accuracy": 0.11010558069381599
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 2,
+                  "accuracy": 0.08695652173913043
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "ed960f39fd4f513e28c1f4442ddc3a811656ea82aabf53c3b76084fbdfd29bb9",
+              "get_count": 70184,
+              "get_correct": 9066,
+              "get_accuracy": 0.12917474068163684,
+              "complete_get_count": 70182,
+              "complete_get_correct": 9065,
+              "complete_get_accuracy": 0.1291641731498105,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 3747,
+                  "accuracy": 0.23691198786039452
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 2903,
+                  "accuracy": 0.099993111049876
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 2289,
+                  "accuracy": 0.0948965631607313
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 127,
+                  "accuracy": 0.10452674897119342
+                }
+              }
+            }
+          },
+          "2": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "12d4b27b2dfea729badd87b72f119e10d9f7383b72b0a2fb1a26b69295bb65e0",
+              "get_count": 4131,
+              "get_correct": 496,
+              "get_accuracy": 0.12006778019849915,
+              "complete_get_count": 4129,
+              "complete_get_correct": 496,
+              "complete_get_accuracy": 0.12012593848389441,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 194,
+                  "accuracy": 0.2031413612565445
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 174,
+                  "accuracy": 0.09523809523809523
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 127,
+                  "accuracy": 0.09577677224736049
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 1,
+                  "accuracy": 0.043478260869565216
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "d9a259c946da024ba0914cc9b8b49000af0750ed871f7955c3685e17bffcce8e",
+              "get_count": 70184,
+              "get_correct": 7991,
+              "get_accuracy": 0.11385785934116038,
+              "complete_get_count": 70182,
+              "complete_get_correct": 7990,
+              "complete_get_accuracy": 0.11384685531902768,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 3059,
+                  "accuracy": 0.19341173495194738
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 2657,
+                  "accuracy": 0.09151970239735464
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 2165,
+                  "accuracy": 0.08975581443555408
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 110,
+                  "accuracy": 0.09053497942386832
+                }
+              }
+            }
+          },
+          "3": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "eb84585992fa4f0a08aa5858f80b4fd003c0a0322612d7c8abd7d4c83152f5f3",
+              "get_count": 4131,
+              "get_correct": 577,
+              "get_accuracy": 0.13967562333575406,
+              "complete_get_count": 4129,
+              "complete_get_correct": 577,
+              "complete_get_accuracy": 0.1397432792443691,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 234,
+                  "accuracy": 0.2450261780104712
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 191,
+                  "accuracy": 0.10454296661193213
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 150,
+                  "accuracy": 0.11312217194570136
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 2,
+                  "accuracy": 0.08695652173913043
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "0d6b1bb41d96598a1ad71a5ccde61e3a881cfe09fe4004c1cfe72fdb1c9bd44d",
+              "get_count": 70184,
+              "get_correct": 9132,
+              "get_accuracy": 0.13011512595463354,
+              "complete_get_count": 70182,
+              "complete_get_correct": 9131,
+              "complete_get_accuracy": 0.13010458522128182,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 3777,
+                  "accuracy": 0.23880880121396056
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 2911,
+                  "accuracy": 0.10026866905483604
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 2317,
+                  "accuracy": 0.09605737738899714
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 127,
+                  "accuracy": 0.10452674897119342
+                }
+              }
+            }
+          },
+          "all": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "0c217b97b963192985464fa8f65f28ef51085a97f31be23fddd943000fab7042",
+              "get_count": 4131,
+              "get_correct": 569,
+              "get_accuracy": 0.13773904623577826,
+              "complete_get_count": 4129,
+              "complete_get_correct": 569,
+              "complete_get_accuracy": 0.1378057641075321,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 231,
+                  "accuracy": 0.2418848167539267
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 191,
+                  "accuracy": 0.10454296661193213
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 146,
+                  "accuracy": 0.11010558069381599
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 1,
+                  "accuracy": 0.043478260869565216
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "cc42aead81df5e2bae2c6dd513952c43f6dab8cb55ac7aca07f41ecdebbceff1",
+              "get_count": 70184,
+              "get_correct": 9033,
+              "get_accuracy": 0.1287045480451385,
+              "complete_get_count": 70182,
+              "complete_get_correct": 9032,
+              "complete_get_accuracy": 0.12869396711407483,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 3707,
+                  "accuracy": 0.2343829033889732
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 2903,
+                  "accuracy": 0.099993111049876
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 2301,
+                  "accuracy": 0.09539405497284524
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 122,
+                  "accuracy": 0.10041152263374485
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "point": {
+        "model_sha256": "67b9362d60667856b5ef88319a3c52b65a7320efd9c3fb8597938a4fa4447f80",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "0cf4639be5bf537bc34e0a81afb33aa4db43153121005ecec933ee73339fb3f7",
+            "get_count": 4131,
+            "get_correct": 296,
+            "get_accuracy": 0.07165335269910433,
+            "complete_get_count": 4129,
+            "complete_get_correct": 296,
+            "complete_get_accuracy": 0.07168806006296924,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 58,
+                "accuracy": 0.060732984293193716
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 133,
+                "accuracy": 0.07279693486590039
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 105,
+                "accuracy": 0.07918552036199095
+              },
+              "129+": {
+                "count": 23,
+                "correct": 0,
+                "accuracy": 0.0
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "28b2c1e433e772ade54976c90d331ea9a2c46cf6708b5b2b0367beac4aa781bf",
+            "get_count": 70184,
+            "get_correct": 4582,
+            "get_accuracy": 0.0652855351647099,
+            "complete_get_count": 70182,
+            "complete_get_correct": 4582,
+            "complete_get_accuracy": 0.06528739562850873,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 1018,
+                "accuracy": 0.06436519979767324
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 1867,
+                "accuracy": 0.06430834940755029
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 1608,
+                "accuracy": 0.06666390282326604
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 89,
+                "accuracy": 0.07325102880658436
+              }
+            }
+          }
+        }
+      },
+      "full": {
+        "model_sha256": "615f7ada82876201b1df1fe964d673532cc243674c2996d1633ed06191e4ed06",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "96cf8715b5b48b0205f222305c01a11a04b58d288f17eb683ec67f61791a38e4",
+            "get_count": 4131,
+            "get_correct": 3559,
+            "get_accuracy": 0.8615347373517308,
+            "complete_get_count": 4129,
+            "complete_get_correct": 3557,
+            "complete_get_accuracy": 0.861467667716154,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 874,
+                "accuracy": 0.9151832460732985
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 1576,
+                "accuracy": 0.8626163108921729
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 1096,
+                "accuracy": 0.8265460030165912
+              },
+              "129+": {
+                "count": 23,
+                "correct": 13,
+                "accuracy": 0.5652173913043478
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "bf9aaedb7b7d5316c9cedc62331ba97149457e68d68b39c276723e2117b1992b",
+            "get_count": 70184,
+            "get_correct": 59804,
+            "get_accuracy": 0.8521030434287017,
+            "complete_get_count": 70182,
+            "complete_get_correct": 59803,
+            "complete_get_accuracy": 0.8521130774272605,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 14254,
+                "accuracy": 0.9012392513909965
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 24808,
+                "accuracy": 0.8545053733810967
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 19854,
+                "accuracy": 0.82310020314249
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 888,
+                "accuracy": 0.7308641975308642
+              }
+            }
+          }
+        }
+      },
+      "relay": {
+        "model_sha256": "a4c292c7e71f34bf168365535a4ed61c13e2f4b582578f92fb1901e45ff4d395",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "0cf4639be5bf537bc34e0a81afb33aa4db43153121005ecec933ee73339fb3f7",
+            "get_count": 4131,
+            "get_correct": 296,
+            "get_accuracy": 0.07165335269910433,
+            "complete_get_count": 4129,
+            "complete_get_correct": 296,
+            "complete_get_accuracy": 0.07168806006296924,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 58,
+                "accuracy": 0.060732984293193716
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 133,
+                "accuracy": 0.07279693486590039
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 105,
+                "accuracy": 0.07918552036199095
+              },
+              "129+": {
+                "count": 23,
+                "correct": 0,
+                "accuracy": 0.0
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "28b2c1e433e772ade54976c90d331ea9a2c46cf6708b5b2b0367beac4aa781bf",
+            "get_count": 70184,
+            "get_correct": 4582,
+            "get_accuracy": 0.0652855351647099,
+            "complete_get_count": 70182,
+            "complete_get_correct": 4582,
+            "complete_get_accuracy": 0.06528739562850873,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 1018,
+                "accuracy": 0.06436519979767324
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 1867,
+                "accuracy": 0.06430834940755029
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 1608,
+                "accuracy": 0.06666390282326604
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 89,
+                "accuracy": 0.07325102880658436
+              }
+            }
+          }
+        },
+        "cuts": {
+          "1": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "0cf4639be5bf537bc34e0a81afb33aa4db43153121005ecec933ee73339fb3f7",
+              "get_count": 4131,
+              "get_correct": 296,
+              "get_accuracy": 0.07165335269910433,
+              "complete_get_count": 4129,
+              "complete_get_correct": 296,
+              "complete_get_accuracy": 0.07168806006296924,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 58,
+                  "accuracy": 0.060732984293193716
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 133,
+                  "accuracy": 0.07279693486590039
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 105,
+                  "accuracy": 0.07918552036199095
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 0,
+                  "accuracy": 0.0
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "28b2c1e433e772ade54976c90d331ea9a2c46cf6708b5b2b0367beac4aa781bf",
+              "get_count": 70184,
+              "get_correct": 4582,
+              "get_accuracy": 0.0652855351647099,
+              "complete_get_count": 70182,
+              "complete_get_correct": 4582,
+              "complete_get_accuracy": 0.06528739562850873,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 1018,
+                  "accuracy": 0.06436519979767324
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 1867,
+                  "accuracy": 0.06430834940755029
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 1608,
+                  "accuracy": 0.06666390282326604
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 89,
+                  "accuracy": 0.07325102880658436
+                }
+              }
+            }
+          },
+          "2": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "0cf4639be5bf537bc34e0a81afb33aa4db43153121005ecec933ee73339fb3f7",
+              "get_count": 4131,
+              "get_correct": 296,
+              "get_accuracy": 0.07165335269910433,
+              "complete_get_count": 4129,
+              "complete_get_correct": 296,
+              "complete_get_accuracy": 0.07168806006296924,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 58,
+                  "accuracy": 0.060732984293193716
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 133,
+                  "accuracy": 0.07279693486590039
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 105,
+                  "accuracy": 0.07918552036199095
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 0,
+                  "accuracy": 0.0
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "28b2c1e433e772ade54976c90d331ea9a2c46cf6708b5b2b0367beac4aa781bf",
+              "get_count": 70184,
+              "get_correct": 4582,
+              "get_accuracy": 0.0652855351647099,
+              "complete_get_count": 70182,
+              "complete_get_correct": 4582,
+              "complete_get_accuracy": 0.06528739562850873,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 1018,
+                  "accuracy": 0.06436519979767324
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 1867,
+                  "accuracy": 0.06430834940755029
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 1608,
+                  "accuracy": 0.06666390282326604
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 89,
+                  "accuracy": 0.07325102880658436
+                }
+              }
+            }
+          },
+          "3": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "0cf4639be5bf537bc34e0a81afb33aa4db43153121005ecec933ee73339fb3f7",
+              "get_count": 4131,
+              "get_correct": 296,
+              "get_accuracy": 0.07165335269910433,
+              "complete_get_count": 4129,
+              "complete_get_correct": 296,
+              "complete_get_accuracy": 0.07168806006296924,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 58,
+                  "accuracy": 0.060732984293193716
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 133,
+                  "accuracy": 0.07279693486590039
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 105,
+                  "accuracy": 0.07918552036199095
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 0,
+                  "accuracy": 0.0
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "28b2c1e433e772ade54976c90d331ea9a2c46cf6708b5b2b0367beac4aa781bf",
+              "get_count": 70184,
+              "get_correct": 4582,
+              "get_accuracy": 0.0652855351647099,
+              "complete_get_count": 70182,
+              "complete_get_correct": 4582,
+              "complete_get_accuracy": 0.06528739562850873,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 1018,
+                  "accuracy": 0.06436519979767324
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 1867,
+                  "accuracy": 0.06430834940755029
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 1608,
+                  "accuracy": 0.06666390282326604
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 89,
+                  "accuracy": 0.07325102880658436
+                }
+              }
+            }
+          },
+          "all": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "0cf4639be5bf537bc34e0a81afb33aa4db43153121005ecec933ee73339fb3f7",
+              "get_count": 4131,
+              "get_correct": 296,
+              "get_accuracy": 0.07165335269910433,
+              "complete_get_count": 4129,
+              "complete_get_correct": 296,
+              "complete_get_accuracy": 0.07168806006296924,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 58,
+                  "accuracy": 0.060732984293193716
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 133,
+                  "accuracy": 0.07279693486590039
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 105,
+                  "accuracy": 0.07918552036199095
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 0,
+                  "accuracy": 0.0
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "28b2c1e433e772ade54976c90d331ea9a2c46cf6708b5b2b0367beac4aa781bf",
+              "get_count": 70184,
+              "get_correct": 4582,
+              "get_accuracy": 0.0652855351647099,
+              "complete_get_count": 70182,
+              "complete_get_correct": 4582,
+              "complete_get_accuracy": 0.06528739562850873,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 1018,
+                  "accuracy": 0.06436519979767324
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 1867,
+                  "accuracy": 0.06430834940755029
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 1608,
+                  "accuracy": 0.06666390282326604
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 89,
+                  "accuracy": 0.07325102880658436
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "point": {
+        "model_sha256": "2a12b1333edd0ee197c147cdc83e2e72e2e0d7cf9cb75138184ba5754eefba7c",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "afa32642c778b2daf4dfd95dcc9b6d487ac33a2a2ac6f0dea8334eb4e8c1876c",
+            "get_count": 4131,
+            "get_correct": 296,
+            "get_accuracy": 0.07165335269910433,
+            "complete_get_count": 4129,
+            "complete_get_correct": 296,
+            "complete_get_accuracy": 0.07168806006296924,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 63,
+                "accuracy": 0.06596858638743455
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 132,
+                "accuracy": 0.0722495894909688
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 101,
+                "accuracy": 0.07616892911010557
+              },
+              "129+": {
+                "count": 23,
+                "correct": 0,
+                "accuracy": 0.0
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "2693a69d44115ac00e8bd35a3d649591aac26289afd492181e6e9d56a8d7cb70",
+            "get_count": 70184,
+            "get_correct": 5033,
+            "get_accuracy": 0.07171150119685399,
+            "complete_get_count": 70182,
+            "complete_get_correct": 5033,
+            "complete_get_accuracy": 0.07171354478356273,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 1076,
+                "accuracy": 0.0680323722812342
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 2117,
+                "accuracy": 0.07291953706255166
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 1748,
+                "accuracy": 0.07246797396459517
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 92,
+                "accuracy": 0.0757201646090535
+              }
+            }
+          }
+        }
+      },
+      "full": {
+        "model_sha256": "78fb9afe636b5107718ea776227c296b2cadd772eedcc975de782eea99731778",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "cd1ce86335a44b7cf5f6b0c81c20b142f3535dbfa595b10de3c46fcd87bc4f9f",
+            "get_count": 4131,
+            "get_correct": 4131,
+            "get_accuracy": 1.0,
+            "complete_get_count": 4129,
+            "complete_get_correct": 4129,
+            "complete_get_accuracy": 1.0,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 955,
+                "accuracy": 1.0
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 1827,
+                "accuracy": 1.0
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 1326,
+                "accuracy": 1.0
+              },
+              "129+": {
+                "count": 23,
+                "correct": 23,
+                "accuracy": 1.0
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "7594b33712130a53e9bd6460ee52703711339a71ae6641eb3716b9d131a471e3",
+            "get_count": 70184,
+            "get_correct": 70166,
+            "get_accuracy": 0.9997435312891827,
+            "complete_get_count": 70182,
+            "complete_get_correct": 70164,
+            "complete_get_accuracy": 0.9997435239805078,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 15811,
+                "accuracy": 0.9996838644410724
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 29028,
+                "accuracy": 0.99986222099752
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 24116,
+                "accuracy": 0.9997927117449525
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 1211,
+                "accuracy": 0.9967078189300411
+              }
+            }
+          }
+        }
+      },
+      "relay": {
+        "model_sha256": "4a4a88cb84688a9debd421615610e4933e7fed2d40875219c23a1664f0f4f4a0",
+        "gold": {
+          "0-2048": {
+            "tokens": 65536,
+            "get_predictions_sha256": "f9b20a110f3ba25d55fc300f7ba2e28e44539b5e7f3e732f18dac41784ddd073",
+            "get_count": 4131,
+            "get_correct": 1879,
+            "get_accuracy": 0.45485354635681435,
+            "complete_get_count": 4129,
+            "complete_get_correct": 1878,
+            "complete_get_accuracy": 0.4548316783724873,
+            "by_age_turns": {
+              "1-8": {
+                "count": 955,
+                "correct": 479,
+                "accuracy": 0.5015706806282723
+              },
+              "9-32": {
+                "count": 1827,
+                "correct": 789,
+                "accuracy": 0.4318555008210181
+              },
+              "33-128": {
+                "count": 1326,
+                "correct": 597,
+                "accuracy": 0.4502262443438914
+              },
+              "129+": {
+                "count": 23,
+                "correct": 14,
+                "accuracy": 0.6086956521739131
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 1048576,
+            "get_predictions_sha256": "baad806cd3f715b1e0c4f05b4a6e40db7e4467ee63349d009e0678e29a85d7f0",
+            "get_count": 70184,
+            "get_correct": 31723,
+            "get_accuracy": 0.4519976062920324,
+            "complete_get_count": 70182,
+            "complete_get_correct": 31723,
+            "complete_get_accuracy": 0.45201048701946367,
+            "by_age_turns": {
+              "1-8": {
+                "count": 15816,
+                "correct": 8145,
+                "accuracy": 0.5149848254931715
+              },
+              "9-32": {
+                "count": 29032,
+                "correct": 12598,
+                "accuracy": 0.43393496831082945
+              },
+              "33-128": {
+                "count": 24121,
+                "correct": 10448,
+                "accuracy": 0.4331495377471912
+              },
+              "129+": {
+                "count": 1215,
+                "correct": 532,
+                "accuracy": 0.4378600823045268
+              }
+            }
+          }
+        },
+        "cuts": {
+          "1": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "824baba5e71f22a083bad160c98cb2d34986c3027b0f62cebf77fd07a497187d",
+              "get_count": 4131,
+              "get_correct": 1877,
+              "get_accuracy": 0.45436940208182036,
+              "complete_get_count": 4129,
+              "complete_get_correct": 1876,
+              "complete_get_accuracy": 0.454347299588278,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 480,
+                  "accuracy": 0.5026178010471204
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 786,
+                  "accuracy": 0.4302134646962233
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 597,
+                  "accuracy": 0.4502262443438914
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 14,
+                  "accuracy": 0.6086956521739131
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "6e8c0546c08114ae96420845d30f189d91da702c6ccbb623bff92cf5892a6e67",
+              "get_count": 70184,
+              "get_correct": 31723,
+              "get_accuracy": 0.4519976062920324,
+              "complete_get_count": 70182,
+              "complete_get_correct": 31723,
+              "complete_get_accuracy": 0.45201048701946367,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 8151,
+                  "accuracy": 0.5153641881638846
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 12605,
+                  "accuracy": 0.43417608156516946
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 10435,
+                  "accuracy": 0.43261058828406784
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 532,
+                  "accuracy": 0.4378600823045268
+                }
+              }
+            }
+          },
+          "2": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "e0536ac978af7d222c3b8c72be7da416980492597bef2b42a0e954d83519956f",
+              "get_count": 4131,
+              "get_correct": 447,
+              "get_accuracy": 0.10820624546114742,
+              "complete_get_count": 4129,
+              "complete_get_correct": 447,
+              "complete_get_accuracy": 0.10825865827076774,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 157,
+                  "accuracy": 0.1643979057591623
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 168,
+                  "accuracy": 0.09195402298850575
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 121,
+                  "accuracy": 0.09125188536953242
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 1,
+                  "accuracy": 0.043478260869565216
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "b06cb2fcf5ab02fd2347143c13d605d07e2bf8ff36db5e7a1e1a13145d3d7193",
+              "get_count": 70184,
+              "get_correct": 7095,
+              "get_accuracy": 0.10109141684714465,
+              "complete_get_count": 70182,
+              "complete_get_correct": 7095,
+              "complete_get_accuracy": 0.10109429768316662,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 2290,
+                  "accuracy": 0.14479008598887202
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 2530,
+                  "accuracy": 0.08714521906861394
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 2151,
+                  "accuracy": 0.08917540732142117
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 124,
+                  "accuracy": 0.10205761316872428
+                }
+              }
+            }
+          },
+          "3": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "528dbb0f983f3a56445ee8fafc4c2234c9d762e5caf6043ca4aaa50986757ca8",
+              "get_count": 4131,
+              "get_correct": 1879,
+              "get_accuracy": 0.45485354635681435,
+              "complete_get_count": 4129,
+              "complete_get_correct": 1878,
+              "complete_get_accuracy": 0.4548316783724873,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 480,
+                  "accuracy": 0.5026178010471204
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 788,
+                  "accuracy": 0.43130815544608647
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 597,
+                  "accuracy": 0.4502262443438914
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 14,
+                  "accuracy": 0.6086956521739131
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "4244cbe062a55800f95820df961581066445b868d6752a6d6b3bef56fbbbc66e",
+              "get_count": 70184,
+              "get_correct": 31702,
+              "get_accuracy": 0.4516983927960789,
+              "complete_get_count": 70182,
+              "complete_get_correct": 31702,
+              "complete_get_accuracy": 0.4517112649967228,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 8141,
+                  "accuracy": 0.5147319170460294
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 12595,
+                  "accuracy": 0.4338316340589694
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 10436,
+                  "accuracy": 0.43265204593507733
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 530,
+                  "accuracy": 0.43621399176954734
+                }
+              }
+            }
+          },
+          "all": {
+            "0-2048": {
+              "tokens": 65536,
+              "get_predictions_sha256": "691de017ef2d40e8867eab6880f1f09889c1d0de839f6ca83e14d01799b1f241",
+              "get_count": 4131,
+              "get_correct": 451,
+              "get_accuracy": 0.10917453401113532,
+              "complete_get_count": 4129,
+              "complete_get_correct": 451,
+              "complete_get_accuracy": 0.10922741583918624,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 955,
+                  "correct": 153,
+                  "accuracy": 0.16020942408376965
+                },
+                "9-32": {
+                  "count": 1827,
+                  "correct": 174,
+                  "accuracy": 0.09523809523809523
+                },
+                "33-128": {
+                  "count": 1326,
+                  "correct": 123,
+                  "accuracy": 0.09276018099547512
+                },
+                "129+": {
+                  "count": 23,
+                  "correct": 1,
+                  "accuracy": 0.043478260869565216
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 1048576,
+              "get_predictions_sha256": "dccfa7a82861c83f1520e9358d5860d20d4e58b9f4dde7fa3a9fb46c81cbac8a",
+              "get_count": 70184,
+              "get_correct": 7063,
+              "get_accuracy": 0.10063547247235838,
+              "complete_get_count": 70182,
+              "complete_get_correct": 7063,
+              "complete_get_accuracy": 0.10063834031518053,
+              "by_age_turns": {
+                "1-8": {
+                  "count": 15816,
+                  "correct": 2266,
+                  "accuracy": 0.14327263530601922
+                },
+                "9-32": {
+                  "count": 29032,
+                  "correct": 2529,
+                  "accuracy": 0.08711077431799394
+                },
+                "33-128": {
+                  "count": 24121,
+                  "correct": 2155,
+                  "accuracy": 0.08934123792545914
+                },
+                "129+": {
+                  "count": 1215,
+                  "correct": 113,
+                  "accuracy": 0.09300411522633745
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "point": {
+      "0-2048": {
+        "get_accuracy": 0.06638828370854515,
+        "by_age_turns": {
+          "1-8": 0.08534031413612565,
+          "9-32": 0.058839627805145046,
+          "33-128": 0.0641025641025641,
+          "129+": 0.010869565217391304
+        }
+      },
+      "32768-65536": {
+        "get_accuracy": 0.06405306052661575,
+        "by_age_turns": {
+          "1-8": 0.08462948912493677,
+          "9-32": 0.05796190410581427,
+          "33-128": 0.05788524522200572,
+          "129+": 0.06419753086419754
+        }
+      }
+    },
+    "full": {
+      "0-2048": {
+        "get_accuracy": 0.9459573953038005,
+        "by_age_turns": {
+          "1-8": 0.962303664921466,
+          "9-32": 0.9452654625068418,
+          "33-128": 0.9362745098039216,
+          "129+": 0.8804347826086957
+        }
+      },
+      "32768-65536": {
+        "get_accuracy": 0.9425367605152172,
+        "by_age_turns": {
+          "1-8": 0.9552826251896813,
+          "9-32": 0.9426150454670708,
+          "33-128": 0.9365076074789602,
+          "129+": 0.8944444444444444
+        }
+      }
+    },
+    "relay": {
+      "0-2048": {
+        "get_accuracy": 0.4170902929072864,
+        "by_age_turns": {
+          "1-8": 0.4539267015706806,
+          "9-32": 0.40243568691844556,
+          "33-128": 0.4106334841628959,
+          "129+": 0.42391304347826086
+        }
+      },
+      "32768-65536": {
+        "get_accuracy": 0.4114755499829021,
+        "by_age_turns": {
+          "1-8": 0.4536229135053111,
+          "9-32": 0.39955049600440895,
+          "33-128": 0.39873968740931137,
+          "129+": 0.4006172839506173
+        }
+      }
+    }
+  }
+}
