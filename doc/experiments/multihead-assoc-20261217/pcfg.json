@@ -1,0 +1,961 @@
+{
+  "data": {
+    "oracle_seeds": [
+      50000,
+      50001,
+      50002,
+      50003
+    ],
+    "streams": 4,
+    "length": 65536,
+    "inputs_sha256": "6f0225494280b10208e53a184d501085dfd3eb96b4d53fe92b926be82da04c59",
+    "targets_sha256": "80a0c83b1e83a3100fd257649a48bfad0834ffb58568ea11169020d5c16d4d2f"
+  },
+  "summary": {
+    "h1": {
+      "0-2048": {
+        "nll": 3.1767399126617137,
+        "illegal_probability": 0.03879714354112096,
+        "close_accuracy": 0.883535417996171
+      },
+      "32768-65536": {
+        "nll": 3.1804343395375496,
+        "illegal_probability": 0.03998342672842914,
+        "close_accuracy": 0.8884563168822872
+      },
+      "by_gap": {
+        "0-6": 0.997167868177137,
+        "7-31": 0.8310308182784272,
+        "32+": 0.43974666210201985
+      }
+    },
+    "h2": {
+      "0-2048": {
+        "nll": 3.1726813593963676,
+        "illegal_probability": 0.03721448396460403,
+        "close_accuracy": 0.8899170389278876
+      },
+      "32768-65536": {
+        "nll": 3.174998671123353,
+        "illegal_probability": 0.037934723007809035,
+        "close_accuracy": 0.899956077303945
+      },
+      "by_gap": {
+        "0-6": 0.9966529351184346,
+        "7-31": 0.8298163048428724,
+        "32+": 0.5438206093803493
+      }
+    },
+    "h4": {
+      "0-2048": {
+        "nll": 3.1333870480401584,
+        "illegal_probability": 0.019184684365341376,
+        "close_accuracy": 0.952137843012125
+      },
+      "32768-65536": {
+        "nll": 3.141582205280658,
+        "illegal_probability": 0.02049823573147952,
+        "close_accuracy": 0.9466938188787734
+      },
+      "by_gap": {
+        "0-6": 0.997779351184346,
+        "7-31": 0.9357826020950357,
+        "32+": 0.6995891817870592
+      }
+    }
+  },
+  "runs": {
+    "h1": [
+      {
+        "task": "pcfg",
+        "mode": "h1",
+        "seed": 0,
+        "stage": "phase",
+        "weights_sha256": "9f000d4303de0e2d1ac5e29da53bbf28c6892e800dc029b32c05e6b30ac0a6c2",
+        "parameters": 228549,
+        "gold": {
+          "0-2048": {
+            "tokens": 8192,
+            "nll": 3.1693093785064583,
+            "illegal_probability": 0.03686189866881229,
+            "close_count": 1567,
+            "close_correct": 1409,
+            "close_accuracy": 0.8991703892788768,
+            "by_gap": {
+              "0-6": {
+                "count": 977,
+                "correct": 975,
+                "accuracy": 0.9979529170931423
+              },
+              "7-31": {
+                "count": 407,
+                "correct": 334,
+                "accuracy": 0.8206388206388207
+              },
+              "32+": {
+                "count": 183,
+                "correct": 100,
+                "accuracy": 0.546448087431694
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 1059,
+                "correct": 1053,
+                "accuracy": 0.9943342776203966
+              },
+              "nonleaf": {
+                "count": 508,
+                "correct": 356,
+                "accuracy": 0.7007874015748031
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 131072,
+            "nll": 3.1765855694342764,
+            "illegal_probability": 0.03841658321068431,
+            "close_count": 25044,
+            "close_correct": 22549,
+            "close_accuracy": 0.9003753394026514,
+            "by_gap": {
+              "0-6": {
+                "count": 15536,
+                "correct": 15494,
+                "accuracy": 0.9972966014418125
+              },
+              "7-31": {
+                "count": 6587,
+                "correct": 5554,
+                "accuracy": 0.843175952633976
+              },
+              "32+": {
+                "count": 2921,
+                "correct": 1501,
+                "accuracy": 0.5138651146867511
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 16764,
+                "correct": 16641,
+                "accuracy": 0.9926628489620616
+              },
+              "nonleaf": {
+                "count": 8280,
+                "correct": 5908,
+                "accuracy": 0.7135265700483092
+              }
+            }
+          }
+        },
+        "seconds": 1.7677591269894037
+      },
+      {
+        "task": "pcfg",
+        "mode": "h1",
+        "seed": 1,
+        "stage": "phase",
+        "weights_sha256": "e54772efe47409c1893e2b7ad075a54d829c8d817db97dd941d6ca4834843118",
+        "parameters": 228549,
+        "gold": {
+          "0-2048": {
+            "tokens": 8192,
+            "nll": 3.184170446816969,
+            "illegal_probability": 0.04073238841342963,
+            "close_count": 1567,
+            "close_correct": 1360,
+            "close_accuracy": 0.8679004467134652,
+            "by_gap": {
+              "0-6": {
+                "count": 977,
+                "correct": 977,
+                "accuracy": 1.0
+              },
+              "7-31": {
+                "count": 407,
+                "correct": 321,
+                "accuracy": 0.7886977886977887
+              },
+              "32+": {
+                "count": 183,
+                "correct": 62,
+                "accuracy": 0.33879781420765026
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 1059,
+                "correct": 1057,
+                "accuracy": 0.9981114258734656
+              },
+              "nonleaf": {
+                "count": 508,
+                "correct": 303,
+                "accuracy": 0.5964566929133859
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 131072,
+            "nll": 3.184283109640823,
+            "illegal_probability": 0.04155027024617397,
+            "close_count": 25044,
+            "close_correct": 21952,
+            "close_accuracy": 0.8765372943619231,
+            "by_gap": {
+              "0-6": {
+                "count": 15536,
+                "correct": 15490,
+                "accuracy": 0.9970391349124614
+              },
+              "7-31": {
+                "count": 6587,
+                "correct": 5394,
+                "accuracy": 0.8188856839228784
+              },
+              "32+": {
+                "count": 2921,
+                "correct": 1068,
+                "accuracy": 0.3656282095172886
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 16764,
+                "correct": 16656,
+                "accuracy": 0.9935576234788833
+              },
+              "nonleaf": {
+                "count": 8280,
+                "correct": 5296,
+                "accuracy": 0.6396135265700483
+              }
+            }
+          }
+        },
+        "seconds": 1.5541169780190103
+      }
+    ],
+    "h2": [
+      {
+        "task": "pcfg",
+        "mode": "h2",
+        "seed": 0,
+        "stage": "phase",
+        "weights_sha256": "1260fd7be8ce6e2fd59c682a91328f16e4e5321221cfb08e278cb7c6f2795691",
+        "parameters": 228646,
+        "gold": {
+          "0-2048": {
+            "tokens": 8192,
+            "nll": 3.168450459980214,
+            "illegal_probability": 0.035316809520534065,
+            "close_count": 1567,
+            "close_correct": 1400,
+            "close_accuracy": 0.8934269304403318,
+            "by_gap": {
+              "0-6": {
+                "count": 977,
+                "correct": 974,
+                "accuracy": 0.9969293756397134
+              },
+              "7-31": {
+                "count": 407,
+                "correct": 326,
+                "accuracy": 0.800982800982801
+              },
+              "32+": {
+                "count": 183,
+                "correct": 100,
+                "accuracy": 0.546448087431694
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 1059,
+                "correct": 1055,
+                "accuracy": 0.996222851746931
+              },
+              "nonleaf": {
+                "count": 508,
+                "correct": 345,
+                "accuracy": 0.6791338582677166
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 131072,
+            "nll": 3.1720262219255533,
+            "illegal_probability": 0.036021781199081726,
+            "close_count": 25044,
+            "close_correct": 22743,
+            "close_accuracy": 0.9081217057977958,
+            "by_gap": {
+              "0-6": {
+                "count": 15536,
+                "correct": 15489,
+                "accuracy": 0.9969747682801235
+              },
+              "7-31": {
+                "count": 6587,
+                "correct": 5568,
+                "accuracy": 0.8453013511461971
+              },
+              "32+": {
+                "count": 2921,
+                "correct": 1686,
+                "accuracy": 0.577199589181787
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 16764,
+                "correct": 16644,
+                "accuracy": 0.9928418038654259
+              },
+              "nonleaf": {
+                "count": 8280,
+                "correct": 6099,
+                "accuracy": 0.7365942028985507
+              }
+            }
+          }
+        },
+        "seconds": 1.4812502269924153
+      },
+      {
+        "task": "pcfg",
+        "mode": "h2",
+        "seed": 1,
+        "stage": "phase",
+        "weights_sha256": "2aaf380ab63e649fb166440d17d76918a2612303ff7f90e606c45c72c65a452c",
+        "parameters": 228646,
+        "gold": {
+          "0-2048": {
+            "tokens": 8192,
+            "nll": 3.1769122588125214,
+            "illegal_probability": 0.03911215840867399,
+            "close_count": 1567,
+            "close_correct": 1389,
+            "close_accuracy": 0.8864071474154436,
+            "by_gap": {
+              "0-6": {
+                "count": 977,
+                "correct": 977,
+                "accuracy": 1.0
+              },
+              "7-31": {
+                "count": 407,
+                "correct": 310,
+                "accuracy": 0.7616707616707616
+              },
+              "32+": {
+                "count": 183,
+                "correct": 102,
+                "accuracy": 0.5573770491803278
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 1059,
+                "correct": 1058,
+                "accuracy": 0.9990557129367328
+              },
+              "nonleaf": {
+                "count": 508,
+                "correct": 331,
+                "accuracy": 0.6515748031496063
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 131072,
+            "nll": 3.1779711203211525,
+            "illegal_probability": 0.03984766481653634,
+            "close_count": 25044,
+            "close_correct": 22334,
+            "close_accuracy": 0.8917904488100943,
+            "by_gap": {
+              "0-6": {
+                "count": 15536,
+                "correct": 15479,
+                "accuracy": 0.9963311019567456
+              },
+              "7-31": {
+                "count": 6587,
+                "correct": 5364,
+                "accuracy": 0.8143312585395476
+              },
+              "32+": {
+                "count": 2921,
+                "correct": 1491,
+                "accuracy": 0.5104416295789114
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 16764,
+                "correct": 16653,
+                "accuracy": 0.9933786685755189
+              },
+              "nonleaf": {
+                "count": 8280,
+                "correct": 5681,
+                "accuracy": 0.6861111111111111
+              }
+            }
+          }
+        },
+        "seconds": 1.39576769300038
+      }
+    ],
+    "h4": [
+      {
+        "task": "pcfg",
+        "mode": "h4",
+        "seed": 0,
+        "stage": "phase",
+        "weights_sha256": "889bdf6fbdfa186054bb50eda75739f88a0b116f1e1361c50c09d522d79c7886",
+        "parameters": 228840,
+        "gold": {
+          "0-2048": {
+            "tokens": 8192,
+            "nll": 3.1369117206165527,
+            "illegal_probability": 0.020559702408126768,
+            "close_count": 1567,
+            "close_correct": 1480,
+            "close_accuracy": 0.9444798978940651,
+            "by_gap": {
+              "0-6": {
+                "count": 977,
+                "correct": 973,
+                "accuracy": 0.9959058341862845
+              },
+              "7-31": {
+                "count": 407,
+                "correct": 378,
+                "accuracy": 0.9287469287469288
+              },
+              "32+": {
+                "count": 183,
+                "correct": 129,
+                "accuracy": 0.7049180327868853
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 1059,
+                "correct": 1058,
+                "accuracy": 0.9990557129367328
+              },
+              "nonleaf": {
+                "count": 508,
+                "correct": 422,
+                "accuracy": 0.8307086614173228
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 131072,
+            "nll": 3.143739514636688,
+            "illegal_probability": 0.022766091885357942,
+            "close_count": 25044,
+            "close_correct": 23620,
+            "close_accuracy": 0.9431400734706916,
+            "by_gap": {
+              "0-6": {
+                "count": 15536,
+                "correct": 15501,
+                "accuracy": 0.9977471678681772
+              },
+              "7-31": {
+                "count": 6587,
+                "correct": 6118,
+                "accuracy": 0.9287991498405951
+              },
+              "32+": {
+                "count": 2921,
+                "correct": 2001,
+                "accuracy": 0.6850393700787402
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 16764,
+                "correct": 16721,
+                "accuracy": 0.9974349797184443
+              },
+              "nonleaf": {
+                "count": 8280,
+                "correct": 6899,
+                "accuracy": 0.8332125603864734
+              }
+            }
+          }
+        },
+        "seconds": 1.2807022630004212
+      },
+      {
+        "task": "pcfg",
+        "mode": "h4",
+        "seed": 1,
+        "stage": "phase",
+        "weights_sha256": "dd5f69be869313b1242d7e74b2ffdca46a970efc4506e0bed600b63c44a02816",
+        "parameters": 228840,
+        "gold": {
+          "0-2048": {
+            "tokens": 8192,
+            "nll": 3.1298623754637642,
+            "illegal_probability": 0.017809666322555984,
+            "close_count": 1567,
+            "close_correct": 1504,
+            "close_accuracy": 0.9597957881301851,
+            "by_gap": {
+              "0-6": {
+                "count": 977,
+                "correct": 977,
+                "accuracy": 1.0
+              },
+              "7-31": {
+                "count": 407,
+                "correct": 386,
+                "accuracy": 0.9484029484029484
+              },
+              "32+": {
+                "count": 183,
+                "correct": 141,
+                "accuracy": 0.7704918032786885
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 1059,
+                "correct": 1059,
+                "accuracy": 1.0
+              },
+              "nonleaf": {
+                "count": 508,
+                "correct": 445,
+                "accuracy": 0.8759842519685039
+              }
+            }
+          },
+          "32768-65536": {
+            "tokens": 131072,
+            "nll": 3.1394248959246274,
+            "illegal_probability": 0.018230379577601097,
+            "close_count": 25044,
+            "close_correct": 23798,
+            "close_accuracy": 0.9502475642868551,
+            "by_gap": {
+              "0-6": {
+                "count": 15536,
+                "correct": 15502,
+                "accuracy": 0.997811534500515
+              },
+              "7-31": {
+                "count": 6587,
+                "correct": 6210,
+                "accuracy": 0.9427660543494762
+              },
+              "32+": {
+                "count": 2921,
+                "correct": 2086,
+                "accuracy": 0.7141389934953783
+              }
+            },
+            "by_children": {
+              "leaf": {
+                "count": 16764,
+                "correct": 16754,
+                "accuracy": 0.9994034836554522
+              },
+              "nonleaf": {
+                "count": 8280,
+                "correct": 7044,
+                "accuracy": 0.8507246376811595
+              }
+            }
+          }
+        },
+        "seconds": 1.2094004310201854
+      }
+    ]
+  },
+  "adjusted": {
+    "summary": {
+      "h2": {
+        "0-2048": {
+          "nll": 3.1739892998387997,
+          "illegal_probability": 0.03816853202073478,
+          "close_accuracy": 0.8921506062539886
+        },
+        "32768-65536": {
+          "nll": 3.1758487920538006,
+          "illegal_probability": 0.03852842634748688,
+          "close_accuracy": 0.8972608209551189
+        },
+        "by_gap": {
+          "0-6": 0.996556385169928,
+          "7-31": 0.8254136936389859,
+          "32+": 0.531153714481342
+        }
+      },
+      "h4": {
+        "0-2048": {
+          "nll": 3.1976771477061448,
+          "illegal_probability": 0.05108906523473156,
+          "close_accuracy": 0.9154435226547544
+        },
+        "32768-65536": {
+          "nll": 3.1967914560707436,
+          "illegal_probability": 0.043857578870417746,
+          "close_accuracy": 0.9075626896661875
+        },
+        "by_gap": {
+          "0-6": 0.9901197219361483,
+          "7-31": 0.8550933657203583,
+          "32+": 0.5867853474837385
+        }
+      }
+    },
+    "runs": {
+      "h2": [
+        {
+          "task": "pcfg",
+          "seed": 0,
+          "mode": "h2",
+          "intervention": "both",
+          "weights_sha256": "1260fd7be8ce6e2fd59c682a91328f16e4e5321221cfb08e278cb7c6f2795691",
+          "gold": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.170738436841802,
+              "illegal_probability": 0.0371950878304137,
+              "close_count": 1567,
+              "close_correct": 1404,
+              "close_accuracy": 0.8959795788130185,
+              "by_gap": {
+                "0-6": {
+                  "count": 977,
+                  "correct": 974,
+                  "accuracy": 0.9969293756397134
+                },
+                "7-31": {
+                  "count": 407,
+                  "correct": 329,
+                  "accuracy": 0.8083538083538083
+                },
+                "32+": {
+                  "count": 183,
+                  "correct": 101,
+                  "accuracy": 0.5519125683060109
+                }
+              },
+              "by_children": {
+                "leaf": {
+                  "count": 1059,
+                  "correct": 1053,
+                  "accuracy": 0.9943342776203966
+                },
+                "nonleaf": {
+                  "count": 508,
+                  "correct": 351,
+                  "accuracy": 0.6909448818897638
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.1736847716637158,
+              "illegal_probability": 0.03719880609430948,
+              "close_count": 25044,
+              "close_correct": 22623,
+              "close_accuracy": 0.9033301389554385,
+              "by_gap": {
+                "0-6": {
+                  "count": 15536,
+                  "correct": 15486,
+                  "accuracy": 0.9967816683831102
+                },
+                "7-31": {
+                  "count": 6587,
+                  "correct": 5516,
+                  "accuracy": 0.8374070138150903
+                },
+                "32+": {
+                  "count": 2921,
+                  "correct": 1621,
+                  "accuracy": 0.5549469359808284
+                }
+              },
+              "by_children": {
+                "leaf": {
+                  "count": 16764,
+                  "correct": 16637,
+                  "accuracy": 0.9924242424242424
+                },
+                "nonleaf": {
+                  "count": 8280,
+                  "correct": 5986,
+                  "accuracy": 0.7229468599033816
+                }
+              }
+            }
+          }
+        },
+        {
+          "task": "pcfg",
+          "seed": 1,
+          "mode": "h2",
+          "intervention": "both",
+          "weights_sha256": "2aaf380ab63e649fb166440d17d76918a2612303ff7f90e606c45c72c65a452c",
+          "gold": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.1772401628357976,
+              "illegal_probability": 0.03914197621105586,
+              "close_count": 1567,
+              "close_correct": 1392,
+              "close_accuracy": 0.8883216336949585,
+              "by_gap": {
+                "0-6": {
+                  "count": 977,
+                  "correct": 977,
+                  "accuracy": 1.0
+                },
+                "7-31": {
+                  "count": 407,
+                  "correct": 313,
+                  "accuracy": 0.769041769041769
+                },
+                "32+": {
+                  "count": 183,
+                  "correct": 102,
+                  "accuracy": 0.5573770491803278
+                }
+              },
+              "by_children": {
+                "leaf": {
+                  "count": 1059,
+                  "correct": 1058,
+                  "accuracy": 0.9990557129367328
+                },
+                "nonleaf": {
+                  "count": 508,
+                  "correct": 334,
+                  "accuracy": 0.65748031496063
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.178012812443886,
+              "illegal_probability": 0.039858046600664276,
+              "close_count": 25044,
+              "close_correct": 22319,
+              "close_accuracy": 0.8911915029547995,
+              "by_gap": {
+                "0-6": {
+                  "count": 15536,
+                  "correct": 15479,
+                  "accuracy": 0.9963311019567456
+                },
+                "7-31": {
+                  "count": 6587,
+                  "correct": 5358,
+                  "accuracy": 0.8134203734628814
+                },
+                "32+": {
+                  "count": 2921,
+                  "correct": 1482,
+                  "accuracy": 0.5073604929818555
+                }
+              },
+              "by_children": {
+                "leaf": {
+                  "count": 16764,
+                  "correct": 16650,
+                  "accuracy": 0.9931997136721546
+                },
+                "nonleaf": {
+                  "count": 8280,
+                  "correct": 5669,
+                  "accuracy": 0.6846618357487922
+                }
+              }
+            }
+          }
+        }
+      ],
+      "h4": [
+        {
+          "task": "pcfg",
+          "seed": 0,
+          "mode": "h4",
+          "intervention": "both",
+          "weights_sha256": "889bdf6fbdfa186054bb50eda75739f88a0b116f1e1361c50c09d522d79c7886",
+          "gold": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.1664598114535156,
+              "illegal_probability": 0.024137640982472064,
+              "close_count": 1567,
+              "close_correct": 1434,
+              "close_accuracy": 0.9151244416081685,
+              "by_gap": {
+                "0-6": {
+                  "count": 977,
+                  "correct": 970,
+                  "accuracy": 0.9928352098259979
+                },
+                "7-31": {
+                  "count": 407,
+                  "correct": 355,
+                  "accuracy": 0.8722358722358723
+                },
+                "32+": {
+                  "count": 183,
+                  "correct": 109,
+                  "accuracy": 0.5956284153005464
+                }
+              },
+              "by_children": {
+                "leaf": {
+                  "count": 1059,
+                  "correct": 1049,
+                  "accuracy": 0.9905571293673276
+                },
+                "nonleaf": {
+                  "count": 508,
+                  "correct": 385,
+                  "accuracy": 0.7578740157480315
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.1790940666177567,
+              "illegal_probability": 0.025784346777002143,
+              "close_count": 25044,
+              "close_correct": 22852,
+              "close_accuracy": 0.9124740456796039,
+              "by_gap": {
+                "0-6": {
+                  "count": 15536,
+                  "correct": 15430,
+                  "accuracy": 0.9931771369721936
+                },
+                "7-31": {
+                  "count": 6587,
+                  "correct": 5699,
+                  "accuracy": 0.8651890086534082
+                },
+                "32+": {
+                  "count": 2921,
+                  "correct": 1723,
+                  "accuracy": 0.5898664840807942
+                }
+              },
+              "by_children": {
+                "leaf": {
+                  "count": 16764,
+                  "correct": 16603,
+                  "accuracy": 0.9903960868527798
+                },
+                "nonleaf": {
+                  "count": 8280,
+                  "correct": 6249,
+                  "accuracy": 0.7547101449275362
+                }
+              }
+            }
+          }
+        },
+        {
+          "task": "pcfg",
+          "seed": 1,
+          "mode": "h4",
+          "intervention": "both",
+          "weights_sha256": "dd5f69be869313b1242d7e74b2ffdca46a970efc4506e0bed600b63c44a02816",
+          "gold": {
+            "0-2048": {
+              "tokens": 8192,
+              "nll": 3.228894483958774,
+              "illegal_probability": 0.07804048948699105,
+              "close_count": 1567,
+              "close_correct": 1435,
+              "close_accuracy": 0.9157626037013401,
+              "by_gap": {
+                "0-6": {
+                  "count": 977,
+                  "correct": 968,
+                  "accuracy": 0.9907881269191402
+                },
+                "7-31": {
+                  "count": 407,
+                  "correct": 339,
+                  "accuracy": 0.8329238329238329
+                },
+                "32+": {
+                  "count": 183,
+                  "correct": 128,
+                  "accuracy": 0.6994535519125683
+                }
+              },
+              "by_children": {
+                "leaf": {
+                  "count": 1059,
+                  "correct": 1041,
+                  "accuracy": 0.9830028328611898
+                },
+                "nonleaf": {
+                  "count": 508,
+                  "correct": 394,
+                  "accuracy": 0.7755905511811023
+                }
+              }
+            },
+            "32768-65536": {
+              "tokens": 131072,
+              "nll": 3.2144888455237304,
+              "illegal_probability": 0.06193081096383335,
+              "close_count": 25044,
+              "close_correct": 22606,
+              "close_accuracy": 0.9026513336527712,
+              "by_gap": {
+                "0-6": {
+                  "count": 15536,
+                  "correct": 15335,
+                  "accuracy": 0.987062306900103
+                },
+                "7-31": {
+                  "count": 6587,
+                  "correct": 5566,
+                  "accuracy": 0.8449977227873083
+                },
+                "32+": {
+                  "count": 2921,
+                  "correct": 1705,
+                  "accuracy": 0.5837042108866827
+                }
+              },
+              "by_children": {
+                "leaf": {
+                  "count": 16764,
+                  "correct": 16493,
+                  "accuracy": 0.9838344070627535
+                },
+                "nonleaf": {
+                  "count": 8280,
+                  "correct": 6113,
+                  "accuracy": 0.7382850241545894
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
