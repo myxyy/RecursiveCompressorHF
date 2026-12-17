@@ -1,0 +1,496 @@
+{
+  "rows": {
+    "base": {
+      "pair": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1024,
+        "exact": 0,
+        "correct": 12390,
+        "digits": 20480,
+        "request_count": 2048,
+        "request_exact": 1024
+      },
+      "interrupt": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 10247,
+        "digits": 46080,
+        "request_count": 6144,
+        "request_exact": 576
+      },
+      "wait": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 128,
+        "exact": 0,
+        "correct": 1841,
+        "digits": 5120,
+        "request_count": 512,
+        "request_exact": 104
+      },
+      "turns": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 256,
+        "exact": 0,
+        "correct": 50152,
+        "digits": 327680,
+        "request_count": 32768,
+        "request_exact": 1012
+      },
+      "capacity": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 19270,
+        "digits": 40960,
+        "request_count": 1024,
+        "request_exact": 0
+      },
+      "single": {
+        "by_seed": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "n": 64,
+        "exact": 64,
+        "correct": 640,
+        "digits": 640,
+        "request_count": 64,
+        "request_exact": 64
+      },
+      "stream": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 64,
+        "exact": 0,
+        "correct": 940,
+        "digits": 2560,
+        "request_count": 256,
+        "request_exact": 64
+      }
+    },
+    "joint": {
+      "pair": {
+        "by_seed": [
+          256,
+          256,
+          256,
+          256
+        ],
+        "n": 1024,
+        "exact": 1024,
+        "correct": 20480,
+        "digits": 20480,
+        "request_count": 2048,
+        "request_exact": 2048
+      },
+      "interrupt": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 27492,
+        "digits": 46080,
+        "request_count": 6144,
+        "request_exact": 1024
+      },
+      "wait": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 128,
+        "exact": 0,
+        "correct": 2815,
+        "digits": 5120,
+        "request_count": 512,
+        "request_exact": 0
+      },
+      "turns": {
+        "by_seed": [
+          52,
+          63,
+          58,
+          26
+        ],
+        "n": 256,
+        "exact": 199,
+        "correct": 327606,
+        "digits": 327680,
+        "request_count": 32768,
+        "request_exact": 32694
+      },
+      "capacity": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 33693,
+        "digits": 40960,
+        "request_count": 1024,
+        "request_exact": 0
+      }
+    },
+    "eventpause": {
+      "pair": {
+        "by_seed": [
+          256,
+          256,
+          256,
+          256
+        ],
+        "n": 1024,
+        "exact": 1024,
+        "correct": 20480,
+        "digits": 20480,
+        "request_count": 2048,
+        "request_exact": 2048
+      },
+      "interrupt": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 43558,
+        "digits": 46080,
+        "request_count": 6144,
+        "request_exact": 3925
+      },
+      "wait": {
+        "by_seed": [
+          0,
+          0,
+          3,
+          11
+        ],
+        "n": 128,
+        "exact": 14,
+        "correct": 4826,
+        "digits": 5120,
+        "request_count": 512,
+        "request_exact": 218
+      },
+      "turns": {
+        "by_seed": [
+          54,
+          62,
+          60,
+          52
+        ],
+        "n": 256,
+        "exact": 228,
+        "correct": 327649,
+        "digits": 327680,
+        "request_count": 32768,
+        "request_exact": 32737
+      },
+      "capacity": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 33696,
+        "digits": 40960,
+        "request_count": 1024,
+        "request_exact": 0
+      }
+    },
+    "visible": {
+      "pair": {
+        "by_seed": [
+          256,
+          256,
+          256,
+          256
+        ],
+        "n": 1024,
+        "exact": 1024,
+        "correct": 20480,
+        "digits": 20480,
+        "request_count": 2048,
+        "request_exact": 2048
+      },
+      "interrupt": {
+        "by_seed": [
+          128,
+          128,
+          128,
+          128
+        ],
+        "n": 512,
+        "exact": 512,
+        "correct": 46080,
+        "digits": 46080,
+        "request_count": 6144,
+        "request_exact": 6144
+      },
+      "wait": {
+        "by_seed": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "n": 128,
+        "exact": 128,
+        "correct": 5120,
+        "digits": 5120,
+        "request_count": 512,
+        "request_exact": 512
+      },
+      "turns": {
+        "by_seed": [
+          64,
+          61,
+          64,
+          63
+        ],
+        "n": 256,
+        "exact": 252,
+        "correct": 327676,
+        "digits": 327680,
+        "request_count": 32768,
+        "request_exact": 32764
+      },
+      "capacity": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 33696,
+        "digits": 40960,
+        "request_count": 1024,
+        "request_exact": 0
+      },
+      "single": {
+        "by_seed": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "n": 64,
+        "exact": 64,
+        "correct": 640,
+        "digits": 640,
+        "request_count": 64,
+        "request_exact": 64
+      },
+      "stream": {
+        "by_seed": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "n": 64,
+        "exact": 64,
+        "correct": 2560,
+        "digits": 2560,
+        "request_count": 256,
+        "request_exact": 256
+      }
+    },
+    "visible-off": {
+      "pair": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 1024,
+        "exact": 0,
+        "correct": 12391,
+        "digits": 20480,
+        "request_count": 2048,
+        "request_exact": 1024
+      },
+      "interrupt": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 10320,
+        "digits": 46080,
+        "request_count": 6144,
+        "request_exact": 576
+      },
+      "wait": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 128,
+        "exact": 0,
+        "correct": 1871,
+        "digits": 5120,
+        "request_count": 512,
+        "request_exact": 128
+      },
+      "turns": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 256,
+        "exact": 0,
+        "correct": 50052,
+        "digits": 327680,
+        "request_count": 32768,
+        "request_exact": 1024
+      },
+      "capacity": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 19268,
+        "digits": 40960,
+        "request_count": 1024,
+        "request_exact": 0
+      }
+    },
+    "visible-blind": {
+      "pair": {
+        "by_seed": [
+          243,
+          256,
+          237,
+          256
+        ],
+        "n": 1024,
+        "exact": 992,
+        "correct": 20445,
+        "digits": 20480,
+        "request_count": 2048,
+        "request_exact": 2016
+      },
+      "interrupt": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 42850,
+        "digits": 46080,
+        "request_count": 6144,
+        "request_exact": 3022
+      },
+      "wait": {
+        "by_seed": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "n": 128,
+        "exact": 1,
+        "correct": 4746,
+        "digits": 5120,
+        "request_count": 512,
+        "request_exact": 146
+      },
+      "turns": {
+        "by_seed": [
+          6,
+          61,
+          0,
+          51
+        ],
+        "n": 256,
+        "exact": 118,
+        "correct": 325323,
+        "digits": 327680,
+        "request_count": 32768,
+        "request_exact": 30894
+      },
+      "capacity": {
+        "by_seed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 512,
+        "exact": 0,
+        "correct": 33593,
+        "digits": 40960,
+        "request_count": 1024,
+        "request_exact": 0
+      }
+    }
+  },
+  "alternate_chunk": {
+    "changed": 0,
+    "compared": 46080
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "training_runs": 40,
+  "training_sha256": {
+    "0": "dda25f224f0243902ee49ffbe6f4ce2a0bb395ef9076ad409f7f18368c68ec3d",
+    "1": "749e34fd7f7ee0afb35d8e6647098f50aa71a7bfc94d1a4a1cd555dfec803665",
+    "2": "dc7725573e49d35f901be12dd20fd555dfaeac6a3e538fa6f2f36305b4401b50",
+    "3": "09d8d0c9c5b7e6f1b8cecd16c2d163cb476048e81c7eb2b423fb4614352a2f13"
+  },
+  "paused_sha256": {
+    "0": "9187153f06346af6c8bbf25b53244622cf4bfee572901f68ec5bb764e7bda40a",
+    "1": "04fcb23762f394757a8e2385afbb11c754c07e721f2edda1bbdb1779d1bb1c49",
+    "2": "100824394e49846b544fd74dd1d8af929c4cb56da8b85805efc7dc2c116723e7",
+    "3": "3cb6e0f78eb59ce1771f4fdbb07cd3c9e26e739438ece03755ee305ccecdb2f2"
+  },
+  "evaluations": 72,
+  "stress": {
+    "evaluations": 28,
+    "cells": 112,
+    "cases": [
+      "normal",
+      "cancel",
+      "pause",
+      "many"
+    ],
+    "digits": 1921024,
+    "requests": 200704,
+    "streams": 12544
+  },
+  "cells": 576,
+  "cases": [
+    "pair",
+    "within",
+    "repeat",
+    "mixed",
+    "transfer",
+    "larger",
+    "long",
+    "single"
+  ],
+  "digits": 5078016,
+  "requests": 529920,
+  "streams": 89856,
+  "confirmation_cells": 136
+}
