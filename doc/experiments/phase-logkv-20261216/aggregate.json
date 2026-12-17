@@ -1,0 +1,6512 @@
+{
+  "copying-active": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.987928479116573,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.5668835818261467,
+      "digit_mass": 0.8016053039754163
+    },
+    "variable": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31744,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32768,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33928,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31744,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32768,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33928,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    }
+  },
+  "copying-bound": {
+    "seeds": [
+      1
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        1
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "128": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "1024": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "2048": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "8192": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "131072": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 7680,
+        "exact": 768
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 7680,
+        "exact": 768
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9405788836328156,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.410140558071992,
+      "digit_mass": 0.5884853217036183
+    }
+  },
+  "copying-contextual": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "mean_distinct_reads": 9.75,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9879285402639084,
+      "top1_match": 0.95,
+      "top1_in_support": 0.95,
+      "diag_mass": 0.40630365232178767,
+      "digit_mass": 0.5906884841204023
+    },
+    "full": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "3": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "4": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "5": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "6": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "7": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "9": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "10": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "11": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "12": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "13": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "14": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "16": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "24": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "32": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "48": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "64": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "96": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "256": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "384": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "512": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "768": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1536": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "3072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "4096": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "6144": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "12288": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "16384": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "24576": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "32768": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "49152": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "65536": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "98304": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 28672,
+        "digits": 286720,
+        "exact": 28672
+      },
+      "beyond": {
+        "n": 13312,
+        "digits": 133120,
+        "exact": 13312
+      },
+      "mean_distinct_reads": 9.75,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9879285402639084,
+      "top1_match": 0.95,
+      "top1_in_support": 0.95,
+      "diag_mass": 0.40630365232178767,
+      "digit_mass": 0.5906884841204023
+    },
+    "variable": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16050,
+          "exact": 847
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 23840,
+          "exact": 729
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 30910,
+          "exact": 673
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31643,
+          "exact": 627
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32863,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16042,
+          "exact": 851
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24076,
+          "exact": 802
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31271,
+          "exact": 752
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32173,
+          "exact": 770
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33527,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    },
+    "probe": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 2051,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "write_zero",
+          "n": 1024,
+          "digits": 1407,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "read_zero",
+          "n": 1024,
+          "digits": 1896,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "both_zero",
+          "n": 1024,
+          "digits": 2216,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "memory_off",
+          "n": 1024,
+          "digits": 927,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8193,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 2051,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "write_zero",
+          "n": 1024,
+          "digits": 1435,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "read_zero",
+          "n": 1024,
+          "digits": 1902,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "both_zero",
+          "n": 1024,
+          "digits": 2216,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "memory_off",
+          "n": 1024,
+          "digits": 927,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8193,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    }
+  },
+  "copying-direct": {
+    "seeds": [
+      0,
+      1
+    ],
+    "train": 0.6031796875,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1
+      ],
+      "scores": {
+        "1": {
+          "n": 512,
+          "digits": 4436,
+          "exact": 249
+        },
+        "128": {
+          "n": 512,
+          "digits": 2550,
+          "exact": 0
+        },
+        "1024": {
+          "n": 512,
+          "digits": 2344,
+          "exact": 0
+        },
+        "2048": {
+          "n": 512,
+          "digits": 2470,
+          "exact": 0
+        },
+        "8192": {
+          "n": 512,
+          "digits": 2375,
+          "exact": 0
+        },
+        "131072": {
+          "n": 512,
+          "digits": 2013,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 1536,
+        "digits": 9330,
+        "exact": 249
+      },
+      "beyond": {
+        "n": 1536,
+        "digits": 6858,
+        "exact": 0
+      },
+      "mean_distinct_reads": 9.373046875,
+      "mean_distinct_writes": 6.6328125,
+      "gate_zero": 0.0,
+      "gate_digits": 0.3752287202870065,
+      "top1_match": 0.004296875,
+      "top1_in_support": 0.54609375,
+      "diag_mass": 0.05405445834911503,
+      "digit_mass": 0.271952447525382
+    }
+  },
+  "copying-direct-ramp": {
+    "seeds": [
+      0,
+      1
+    ],
+    "train": 0.772734375,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1
+      ],
+      "scores": {
+        "1": {
+          "n": 512,
+          "digits": 3998,
+          "exact": 256
+        },
+        "128": {
+          "n": 512,
+          "digits": 3950,
+          "exact": 256
+        },
+        "1024": {
+          "n": 512,
+          "digits": 3949,
+          "exact": 256
+        },
+        "2048": {
+          "n": 512,
+          "digits": 3929,
+          "exact": 245
+        },
+        "8192": {
+          "n": 512,
+          "digits": 2093,
+          "exact": 0
+        },
+        "131072": {
+          "n": 512,
+          "digits": 1637,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 1536,
+        "digits": 11897,
+        "exact": 768
+      },
+      "beyond": {
+        "n": 1536,
+        "digits": 7659,
+        "exact": 245
+      },
+      "mean_distinct_reads": 7.0234375,
+      "mean_distinct_writes": 6.0,
+      "gate_zero": 0.0030487810726344995,
+      "gate_digits": 0.4047567491207695,
+      "top1_match": 0.5,
+      "top1_in_support": 0.50234375,
+      "diag_mass": 0.045499023734532164,
+      "digit_mass": 0.06969517782510185
+    }
+  },
+  "copying-hybrid": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.999015625,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10231,
+          "exact": 1016
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10232,
+          "exact": 1016
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10232,
+          "exact": 1017
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10226,
+          "exact": 1010
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10232,
+          "exact": 1016
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10232,
+          "exact": 1016
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30695,
+        "exact": 3049
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30690,
+        "exact": 3042
+      },
+      "mean_distinct_reads": 9.75,
+      "mean_distinct_writes": 9.75,
+      "gate_zero": 0.0,
+      "gate_digits": 0.8815937966719047,
+      "top1_match": 0.95,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.3741076218826708,
+      "digit_mass": 0.5575352766071434
+    },
+    "full": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 2551,
+          "exact": 248
+        },
+        "2": {
+          "n": 256,
+          "digits": 2543,
+          "exact": 239
+        },
+        "3": {
+          "n": 256,
+          "digits": 2549,
+          "exact": 246
+        },
+        "4": {
+          "n": 256,
+          "digits": 2549,
+          "exact": 246
+        },
+        "5": {
+          "n": 256,
+          "digits": 2554,
+          "exact": 250
+        },
+        "6": {
+          "n": 256,
+          "digits": 2550,
+          "exact": 247
+        },
+        "7": {
+          "n": 256,
+          "digits": 2552,
+          "exact": 248
+        },
+        "8": {
+          "n": 256,
+          "digits": 2555,
+          "exact": 251
+        },
+        "9": {
+          "n": 256,
+          "digits": 2553,
+          "exact": 249
+        },
+        "10": {
+          "n": 256,
+          "digits": 2551,
+          "exact": 247
+        },
+        "11": {
+          "n": 256,
+          "digits": 2549,
+          "exact": 246
+        },
+        "12": {
+          "n": 256,
+          "digits": 2547,
+          "exact": 244
+        },
+        "13": {
+          "n": 256,
+          "digits": 2550,
+          "exact": 246
+        },
+        "14": {
+          "n": 256,
+          "digits": 2550,
+          "exact": 247
+        },
+        "16": {
+          "n": 256,
+          "digits": 2555,
+          "exact": 252
+        },
+        "24": {
+          "n": 256,
+          "digits": 2551,
+          "exact": 247
+        },
+        "32": {
+          "n": 256,
+          "digits": 2553,
+          "exact": 249
+        },
+        "48": {
+          "n": 256,
+          "digits": 2553,
+          "exact": 250
+        },
+        "64": {
+          "n": 256,
+          "digits": 2550,
+          "exact": 247
+        },
+        "96": {
+          "n": 256,
+          "digits": 2554,
+          "exact": 250
+        },
+        "128": {
+          "n": 256,
+          "digits": 2552,
+          "exact": 248
+        },
+        "192": {
+          "n": 256,
+          "digits": 2552,
+          "exact": 249
+        },
+        "256": {
+          "n": 256,
+          "digits": 2552,
+          "exact": 248
+        },
+        "384": {
+          "n": 256,
+          "digits": 2556,
+          "exact": 252
+        },
+        "512": {
+          "n": 256,
+          "digits": 2553,
+          "exact": 250
+        },
+        "768": {
+          "n": 256,
+          "digits": 2554,
+          "exact": 251
+        },
+        "1024": {
+          "n": 256,
+          "digits": 2552,
+          "exact": 249
+        },
+        "1536": {
+          "n": 256,
+          "digits": 2557,
+          "exact": 253
+        },
+        "2048": {
+          "n": 256,
+          "digits": 2546,
+          "exact": 242
+        },
+        "3072": {
+          "n": 256,
+          "digits": 2551,
+          "exact": 247
+        },
+        "4096": {
+          "n": 256,
+          "digits": 2553,
+          "exact": 249
+        },
+        "6144": {
+          "n": 256,
+          "digits": 2554,
+          "exact": 250
+        },
+        "8192": {
+          "n": 256,
+          "digits": 2552,
+          "exact": 248
+        },
+        "12288": {
+          "n": 256,
+          "digits": 2556,
+          "exact": 252
+        },
+        "16384": {
+          "n": 256,
+          "digits": 2547,
+          "exact": 243
+        },
+        "24576": {
+          "n": 256,
+          "digits": 2545,
+          "exact": 242
+        },
+        "32768": {
+          "n": 256,
+          "digits": 2553,
+          "exact": 249
+        },
+        "49152": {
+          "n": 256,
+          "digits": 2543,
+          "exact": 240
+        },
+        "65536": {
+          "n": 256,
+          "digits": 2553,
+          "exact": 251
+        },
+        "98304": {
+          "n": 256,
+          "digits": 2549,
+          "exact": 245
+        },
+        "131072": {
+          "n": 256,
+          "digits": 2552,
+          "exact": 248
+        }
+      },
+      "within": {
+        "n": 7168,
+        "digits": 71447,
+        "exact": 6949
+      },
+      "beyond": {
+        "n": 3328,
+        "digits": 33154,
+        "exact": 3206
+      },
+      "mean_distinct_reads": 9.0,
+      "mean_distinct_writes": 9.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.8384277712559196,
+      "top1_match": 0.8,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.2658713758473699,
+      "digit_mass": 0.49153722411469936
+    },
+    "variable": {
+      "seeds": [
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 2048,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 4083,
+          "exact": 500
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5110,
+          "exact": 502
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 6076,
+          "exact": 450
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 7301,
+          "exact": 256
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 10084,
+          "exact": 252
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 12116,
+          "exact": 238
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 12403,
+          "exact": 241
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 11897,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5110,
+          "exact": 502
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 2048,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 4083,
+          "exact": 500
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5110,
+          "exact": 502
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 6075,
+          "exact": 451
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 7309,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 10072,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 12135,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 12409,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 11967,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5110,
+          "exact": 502
+        }
+      ]
+    },
+    "probe": {
+      "seeds": [
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 2051,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5110,
+          "exact": 503
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5111,
+          "exact": 504
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "write_zero",
+          "n": 512,
+          "digits": 657,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "read_zero",
+          "n": 512,
+          "digits": 887,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "both_zero",
+          "n": 512,
+          "digits": 1108,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "memory_off",
+          "n": 512,
+          "digits": 630,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8193,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5109,
+          "exact": 502
+        },
+        {
+          "task": "selective",
+          "T": 2051,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5108,
+          "exact": 501
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5112,
+          "exact": 505
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "write_zero",
+          "n": 512,
+          "digits": 652,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "read_zero",
+          "n": 512,
+          "digits": 865,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "both_zero",
+          "n": 512,
+          "digits": 1108,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "memory_off",
+          "n": 512,
+          "digits": 630,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8193,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5109,
+          "exact": 502
+        }
+      ]
+    }
+  },
+  "copying-margin": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9879285402639084,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.5269255826707762,
+      "digit_mass": 0.7541260089403178
+    },
+    "confirm": [
+      {
+        "T": 32771,
+        "M": 10,
+        "n": 1024,
+        "contextual": {
+          "exact": 1024,
+          "digits": 10240
+        },
+        "margin": {
+          "exact": 1024,
+          "digits": 10240
+        }
+      },
+      {
+        "T": 4127,
+        "M": 15,
+        "n": 1024,
+        "contextual": {
+          "exact": 1024,
+          "digits": 15360
+        },
+        "margin": {
+          "exact": 1024,
+          "digits": 15360
+        }
+      },
+      {
+        "T": 4127,
+        "M": 20,
+        "n": 1024,
+        "contextual": {
+          "exact": 727,
+          "digits": 19866
+        },
+        "margin": {
+          "exact": 1024,
+          "digits": 20480
+        }
+      },
+      {
+        "T": 4127,
+        "M": 28,
+        "n": 1024,
+        "contextual": {
+          "exact": 678,
+          "digits": 27880
+        },
+        "margin": {
+          "exact": 1021,
+          "digits": 28669
+        }
+      },
+      {
+        "T": 4127,
+        "M": 30,
+        "n": 1024,
+        "contextual": {
+          "exact": 694,
+          "digits": 29776
+        },
+        "margin": {
+          "exact": 1022,
+          "digits": 30718
+        }
+      },
+      {
+        "T": 4127,
+        "M": 32,
+        "n": 1024,
+        "contextual": {
+          "exact": 631,
+          "digits": 31874
+        },
+        "margin": {
+          "exact": 1020,
+          "digits": 32764
+        }
+      }
+    ],
+    "variable": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31742,
+          "exact": 1022
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32766,
+          "exact": 1022
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33926,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31744,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32768,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33928,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    }
+  },
+  "copying-mild": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.34485937499999997,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 3880,
+          "exact": 0
+        },
+        "128": {
+          "n": 1024,
+          "digits": 3627,
+          "exact": 0
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 3434,
+          "exact": 0
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 3419,
+          "exact": 0
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 2961,
+          "exact": 0
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 1956,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 10941,
+        "exact": 0
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 8336,
+        "exact": 0
+      },
+      "mean_distinct_reads": 2.5634765625,
+      "mean_distinct_writes": 5.1845703125,
+      "gate_zero": 0.41226130005392214,
+      "gate_digits": 0.2276665906364152,
+      "top1_match": 0.00029296875,
+      "top1_in_support": 0.001953125,
+      "diag_mass": 0.0004893898292402562,
+      "digit_mass": 0.004768707079728989
+    }
+  },
+  "copying-read": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9879285402639084,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.5269255826707762,
+      "digit_mass": 0.7541260089403178
+    },
+    "variable": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31742,
+          "exact": 1022
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32766,
+          "exact": 1022
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33926,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31744,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32768,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33928,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    }
+  },
+  "dialogue-active": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.9477274869401258,
+    "association": {
+      "distinct": 13.00214517625232,
+      "shared": {
+        "n": 12847,
+        "correct": 7557,
+        "match": 11093
+      },
+      "unique": {
+        "n": 21649,
+        "correct": 17538,
+        "match": 18624
+      },
+      "missing": {
+        "n": 0,
+        "correct": 0,
+        "match": 0
+      }
+    },
+    "in_domain": {
+      "mean": 0.770636649721617,
+      "correct": 12734,
+      "n": 16524
+    },
+    "late": {
+      "mean": 0.7274756493506493,
+      "correct": 25095,
+      "n": 34496
+    },
+    "held": {
+      "mean": 0.0703125,
+      "correct": 36,
+      "n": 512
+    }
+  },
+  "dialogue-contextual": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.9477274869401258,
+    "association": {
+      "distinct": 13.5,
+      "shared": {
+        "n": 10827,
+        "correct": 7677,
+        "match": 10827
+      },
+      "unique": {
+        "n": 23669,
+        "correct": 23663,
+        "match": 23669
+      },
+      "missing": {
+        "n": 0,
+        "correct": 0,
+        "match": 0
+      }
+    },
+    "in_domain": {
+      "mean": 0.9459573953038005,
+      "correct": 15631,
+      "n": 16524
+    },
+    "late": {
+      "mean": 0.9085111317254174,
+      "correct": 31340,
+      "n": 34496
+    },
+    "held": {
+      "mean": 0.6171875,
+      "correct": 316,
+      "n": 512
+    }
+  },
+  "dialogue-hybrid": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.8712818521584543,
+    "association": {
+      "distinct": 13.540410482374767,
+      "shared": {
+        "n": 8811,
+        "correct": 4795,
+        "match": 8690
+      },
+      "unique": {
+        "n": 24824,
+        "correct": 24619,
+        "match": 24745
+      },
+      "missing": {
+        "n": 861,
+        "correct": 37,
+        "match": 0
+      }
+    },
+    "in_domain": {
+      "mean": 0.862079399661099,
+      "correct": 14245,
+      "n": 16524
+    },
+    "late": {
+      "mean": 0.853751159554731,
+      "correct": 29451,
+      "n": 34496
+    },
+    "held": {
+      "mean": 0.21875,
+      "correct": 112,
+      "n": 512
+    }
+  },
+  "dialogue-margin": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.9477274869401258,
+    "association": {
+      "distinct": 13.5,
+      "shared": {
+        "n": 10827,
+        "correct": 7677,
+        "match": 10827
+      },
+      "unique": {
+        "n": 23669,
+        "correct": 23663,
+        "match": 23669
+      },
+      "missing": {
+        "n": 0,
+        "correct": 0,
+        "match": 0
+      }
+    },
+    "in_domain": {
+      "mean": 0.9459573953038005,
+      "correct": 15631,
+      "n": 16524
+    },
+    "late": {
+      "mean": 0.9085111317254174,
+      "correct": 31340,
+      "n": 34496
+    },
+    "held": {
+      "mean": 0.6171875,
+      "correct": 316,
+      "n": 512
+    }
+  },
+  "dialogue-mild": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.9855696431075713,
+    "association": {
+      "distinct": 15.75,
+      "shared": {
+        "n": 1091,
+        "correct": 572,
+        "match": 974
+      },
+      "unique": {
+        "n": 33405,
+        "correct": 33397,
+        "match": 33405
+      },
+      "missing": {
+        "n": 0,
+        "correct": 0,
+        "match": 0
+      }
+    },
+    "in_domain": {
+      "mean": 0.9854756717501816,
+      "correct": 16284,
+      "n": 16524
+    },
+    "late": {
+      "mean": 0.984722866419295,
+      "correct": 33969,
+      "n": 34496
+    },
+    "held": {
+      "mean": 0.7265625,
+      "correct": 372,
+      "n": 512
+    }
+  },
+  "dialogue-read": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.9477274869401258,
+    "association": {
+      "distinct": 13.5,
+      "shared": {
+        "n": 10827,
+        "correct": 7677,
+        "match": 10827
+      },
+      "unique": {
+        "n": 23669,
+        "correct": 23218,
+        "match": 23187
+      },
+      "missing": {
+        "n": 0,
+        "correct": 0,
+        "match": 0
+      }
+    },
+    "in_domain": {
+      "mean": 0.929920116194626,
+      "correct": 15366,
+      "n": 16524
+    },
+    "late": {
+      "mean": 0.8956110853432282,
+      "correct": 30895,
+      "n": 34496
+    },
+    "held": {
+      "mean": 0.609375,
+      "correct": 312,
+      "n": 512
+    }
+  },
+  "dialogue-union": {
+    "seeds": [
+      0,
+      1
+    ],
+    "train": 0.9177320764670776,
+    "association": {
+      "distinct": 14.5,
+      "shared": {
+        "n": 3260,
+        "correct": 1859,
+        "match": 3201
+      },
+      "unique": {
+        "n": 13988,
+        "correct": 13816,
+        "match": 13988
+      },
+      "missing": {
+        "n": 0,
+        "correct": 0,
+        "match": 0
+      }
+    },
+    "in_domain": {
+      "mean": 0.9238683127572016,
+      "correct": 7633,
+      "n": 8262
+    },
+    "late": {
+      "mean": 0.9088010204081632,
+      "correct": 15675,
+      "n": 17248
+    },
+    "held": {
+      "mean": 0.68359375,
+      "correct": 175,
+      "n": 256
+    }
+  },
+  "pcfg-contextual": {
+    "seeds": [
+      0,
+      1
+    ],
+    "train": 0.194973765661414,
+    "0-2048": {
+      "n": 272,
+      "valid": 134,
+      "legal_fraction": 0.35247802734375,
+      "gold_nll": 3.1767399126617137,
+      "gold_illegal": 0.03879714354112096
+    },
+    "32768-65536": {
+      "n": 4565,
+      "valid": 2287,
+      "legal_fraction": 0.3314247131347656,
+      "gold_nll": 3.1804343395375496,
+      "gold_illegal": 0.03998342672842914
+    }
+  },
+  "pcfg-hybrid": {
+    "seeds": [
+      0,
+      1
+    ],
+    "train": 0.1938432440913191,
+    "0-2048": {
+      "n": 316,
+      "valid": 173,
+      "legal_fraction": 0.35595703125,
+      "gold_nll": 3.1800689763592898,
+      "gold_illegal": 0.040741172421039806
+    },
+    "32768-65536": {
+      "n": 4811,
+      "valid": 2376,
+      "legal_fraction": 0.3416328430175781,
+      "gold_nll": 3.1842970180343375,
+      "gold_illegal": 0.0421007377059347
+    }
+  },
+  "pcfg-mild": {
+    "seeds": [
+      0,
+      1
+    ],
+    "train": 0.19859576450295113,
+    "0-2048": {
+      "n": 311,
+      "valid": 180,
+      "legal_fraction": 0.3946533203125,
+      "gold_nll": 3.160663235632178,
+      "gold_illegal": 0.031976570396144766
+    },
+    "32768-65536": {
+      "n": 4840,
+      "valid": 2576,
+      "legal_fraction": 0.37828826904296875,
+      "gold_nll": 3.1669332066126707,
+      "gold_illegal": 0.033475247338043856
+    }
+  },
+  "selective-active": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9832906404623145,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.5645777753128853,
+      "digit_mass": 0.7985678578859841
+    },
+    "variable": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31744,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32768,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33928,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31744,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32768,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33928,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    }
+  },
+  "selective-bound": {
+    "seeds": [
+      1,
+      2
+    ],
+    "train": 0.7977578125,
+    "copy_eval": {
+      "seeds": [
+        1,
+        2
+      ],
+      "scores": {
+        "1": {
+          "n": 512,
+          "digits": 4150,
+          "exact": 264
+        },
+        "128": {
+          "n": 512,
+          "digits": 4123,
+          "exact": 261
+        },
+        "1024": {
+          "n": 512,
+          "digits": 3934,
+          "exact": 257
+        },
+        "2048": {
+          "n": 512,
+          "digits": 3968,
+          "exact": 263
+        },
+        "8192": {
+          "n": 512,
+          "digits": 3844,
+          "exact": 259
+        },
+        "131072": {
+          "n": 512,
+          "digits": 3690,
+          "exact": 257
+        }
+      },
+      "within": {
+        "n": 1536,
+        "digits": 12207,
+        "exact": 782
+      },
+      "beyond": {
+        "n": 1536,
+        "digits": 11502,
+        "exact": 779
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 8.736328125,
+      "gate_zero": 0.0,
+      "gate_digits": 0.6620103630322773,
+      "top1_match": 0.6359375,
+      "top1_in_support": 0.755078125,
+      "diag_mass": 0.22193271178876975,
+      "digit_mass": 0.40102852957869783
+    }
+  },
+  "selective-broad": {
+    "seeds": [
+      0
+    ],
+    "train": 0.323265625,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 1218,
+          "exact": 0
+        },
+        "128": {
+          "n": 256,
+          "digits": 596,
+          "exact": 0
+        },
+        "1024": {
+          "n": 256,
+          "digits": 582,
+          "exact": 0
+        },
+        "2048": {
+          "n": 256,
+          "digits": 559,
+          "exact": 0
+        },
+        "8192": {
+          "n": 256,
+          "digits": 533,
+          "exact": 0
+        },
+        "131072": {
+          "n": 256,
+          "digits": 402,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 2396,
+        "exact": 0
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 1494,
+        "exact": 0
+      },
+      "mean_distinct_reads": 1.0,
+      "mean_distinct_writes": 7.515625,
+      "gate_zero": 0.48639255669186837,
+      "gate_digits": 0.7923633290622092,
+      "top1_match": 0.0,
+      "top1_in_support": 0.105078125,
+      "diag_mass": 7.984043909116127e-05,
+      "digit_mass": 0.0007984043910176277
+    }
+  },
+  "selective-context": {
+    "seeds": [
+      0
+    ],
+    "train": 0.3054375,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 1082,
+          "exact": 0
+        },
+        "128": {
+          "n": 256,
+          "digits": 645,
+          "exact": 0
+        },
+        "1024": {
+          "n": 256,
+          "digits": 603,
+          "exact": 0
+        },
+        "2048": {
+          "n": 256,
+          "digits": 605,
+          "exact": 0
+        },
+        "8192": {
+          "n": 256,
+          "digits": 553,
+          "exact": 0
+        },
+        "131072": {
+          "n": 256,
+          "digits": 502,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 2330,
+        "exact": 0
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 1660,
+        "exact": 0
+      },
+      "mean_distinct_reads": 2.0,
+      "mean_distinct_writes": 8.71484375,
+      "gate_zero": 0.3312195793668359,
+      "gate_digits": 0.5410316737331883,
+      "top1_match": 0.037890625,
+      "top1_in_support": 0.137890625,
+      "diag_mass": 0.00011116046792707788,
+      "digit_mass": 0.0012398385268597857
+    }
+  },
+  "selective-contextual": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "mean_distinct_reads": 7.5009765625,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9832907062506081,
+      "top1_match": 0.70009765625,
+      "top1_in_support": 0.70009765625,
+      "diag_mass": 0.4327059542298282,
+      "digit_mass": 0.6164919513045606
+    },
+    "full": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "3": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "4": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "5": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "6": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "7": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "9": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "10": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "11": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "12": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "13": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "14": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "16": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "24": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "32": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "48": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "64": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "96": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "256": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "384": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "512": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "768": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1536": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "3072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "4096": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "6144": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "12288": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "16384": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "24576": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "32768": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "49152": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "65536": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "98304": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 28672,
+        "digits": 286720,
+        "exact": 28672
+      },
+      "beyond": {
+        "n": 13312,
+        "digits": 133120,
+        "exact": 13312
+      },
+      "mean_distinct_reads": 7.5009765625,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9832907062506081,
+      "top1_match": 0.70009765625,
+      "top1_in_support": 0.70009765625,
+      "diag_mass": 0.4327059542298282,
+      "digit_mass": 0.6164919513045606
+    },
+    "variable": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 14297,
+          "exact": 771
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 19292,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 25710,
+          "exact": 510
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 26367,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 27869,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 14338,
+          "exact": 770
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 19712,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 26833,
+          "exact": 517
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 27450,
+          "exact": 517
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 29432,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    },
+    "probe": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 2051,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "write_zero",
+          "n": 1024,
+          "digits": 533,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "read_zero",
+          "n": 1024,
+          "digits": 1951,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "both_zero",
+          "n": 1024,
+          "digits": 2216,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "memory_off",
+          "n": 1024,
+          "digits": 369,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8193,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 2051,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "write_zero",
+          "n": 1024,
+          "digits": 487,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "read_zero",
+          "n": 1024,
+          "digits": 1957,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "both_zero",
+          "n": 1024,
+          "digits": 2216,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "memory_off",
+          "n": 1024,
+          "digits": 368,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8193,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    }
+  },
+  "selective-decouple": {
+    "seeds": [
+      0,
+      1
+    ],
+    "train": 0.75325,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1
+      ],
+      "scores": {
+        "1": {
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        "128": {
+          "n": 512,
+          "digits": 3404,
+          "exact": 256
+        },
+        "1024": {
+          "n": 512,
+          "digits": 3245,
+          "exact": 256
+        },
+        "2048": {
+          "n": 512,
+          "digits": 3289,
+          "exact": 256
+        },
+        "8192": {
+          "n": 512,
+          "digits": 3143,
+          "exact": 256
+        },
+        "131072": {
+          "n": 512,
+          "digits": 3038,
+          "exact": 256
+        }
+      },
+      "within": {
+        "n": 1536,
+        "digits": 11769,
+        "exact": 1024
+      },
+      "beyond": {
+        "n": 1536,
+        "digits": 9470,
+        "exact": 768
+      },
+      "mean_distinct_reads": 8.5,
+      "mean_distinct_writes": 9.404296875,
+      "gate_zero": 0.22019128506430166,
+      "gate_digits": 0.9085135611074804,
+      "top1_match": 0.5138671875,
+      "top1_in_support": 0.5609375,
+      "diag_mass": 0.2362740506701457,
+      "digit_mass": 0.35769250779942663
+    }
+  },
+  "selective-diffuse": {
+    "seeds": [
+      0
+    ],
+    "train": 0.98278125,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 2525,
+          "exact": 222
+        },
+        "128": {
+          "n": 256,
+          "digits": 2523,
+          "exact": 222
+        },
+        "1024": {
+          "n": 256,
+          "digits": 2517,
+          "exact": 216
+        },
+        "2048": {
+          "n": 256,
+          "digits": 2503,
+          "exact": 207
+        },
+        "8192": {
+          "n": 256,
+          "digits": 2519,
+          "exact": 220
+        },
+        "131072": {
+          "n": 256,
+          "digits": 2503,
+          "exact": 205
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 7565,
+        "exact": 660
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 7525,
+        "exact": 632
+      },
+      "mean_distinct_reads": 9.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9839677966578165,
+      "top1_match": 0.2,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.1976510824105177,
+      "digit_mass": 0.597214775802429
+    }
+  },
+  "selective-direct": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.454296875,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 5082,
+          "exact": 256
+        },
+        "128": {
+          "n": 1024,
+          "digits": 4460,
+          "exact": 256
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 4381,
+          "exact": 256
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 4369,
+          "exact": 256
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 4306,
+          "exact": 256
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 4079,
+          "exact": 256
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 13923,
+        "exact": 768
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 12754,
+        "exact": 768
+      },
+      "mean_distinct_reads": 4.3935546875,
+      "mean_distinct_writes": 4.896484375,
+      "gate_zero": 0.0,
+      "gate_digits": 0.2870093271097253,
+      "top1_match": 0.35810546875,
+      "top1_in_support": 0.52080078125,
+      "diag_mass": 0.12730205914098092,
+      "digit_mass": 0.2747157066161916
+    },
+    "variable": {
+      "seeds": [
+        0
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 1024,
+          "exact": 256
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 2048,
+          "exact": 256
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 3072,
+          "exact": 256
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 4096,
+          "exact": 256
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 6134,
+          "exact": 246
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 7922,
+          "exact": 242
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 8174,
+          "exact": 239
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 8473,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 1024,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 2048,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 3072,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 4096,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 6144,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 7936,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 8192,
+          "exact": 256
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 256,
+          "digits": 8483,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        }
+      ]
+    }
+  },
+  "selective-direct-ramp": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.7229375,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 7516,
+          "exact": 513
+        },
+        "128": {
+          "n": 1024,
+          "digits": 7451,
+          "exact": 512
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 7400,
+          "exact": 512
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 7402,
+          "exact": 512
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 7280,
+          "exact": 512
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 6822,
+          "exact": 512
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 22367,
+        "exact": 1537
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 21504,
+        "exact": 1536
+      },
+      "mean_distinct_reads": 5.6591796875,
+      "mean_distinct_writes": 6.6669921875,
+      "gate_zero": 0.0,
+      "gate_digits": 0.5030979028260538,
+      "top1_match": 0.64326171875,
+      "top1_in_support": 0.92158203125,
+      "diag_mass": 0.24493549890660737,
+      "digit_mass": 0.5283818897639744
+    }
+  },
+  "selective-early": {
+    "seeds": [
+      0
+    ],
+    "train": 0.3715,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 1213,
+          "exact": 0
+        },
+        "128": {
+          "n": 256,
+          "digits": 899,
+          "exact": 0
+        },
+        "1024": {
+          "n": 256,
+          "digits": 597,
+          "exact": 0
+        },
+        "2048": {
+          "n": 256,
+          "digits": 546,
+          "exact": 0
+        },
+        "8192": {
+          "n": 256,
+          "digits": 464,
+          "exact": 0
+        },
+        "131072": {
+          "n": 256,
+          "digits": 399,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 2709,
+        "exact": 0
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 1409,
+        "exact": 0
+      },
+      "mean_distinct_reads": 1.0,
+      "mean_distinct_writes": 8.5078125,
+      "gate_zero": 0.5257341272813979,
+      "gate_digits": 0.28816551425773884,
+      "top1_match": 0.0015625,
+      "top1_in_support": 0.12109375,
+      "diag_mass": 8.918551057864884e-05,
+      "digit_mass": 0.0008983453504161573
+    }
+  },
+  "selective-focused": {
+    "seeds": [
+      0
+    ],
+    "train": 0.341328125,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 972,
+          "exact": 0
+        },
+        "128": {
+          "n": 256,
+          "digits": 869,
+          "exact": 0
+        },
+        "1024": {
+          "n": 256,
+          "digits": 849,
+          "exact": 0
+        },
+        "2048": {
+          "n": 256,
+          "digits": 807,
+          "exact": 0
+        },
+        "8192": {
+          "n": 256,
+          "digits": 832,
+          "exact": 0
+        },
+        "131072": {
+          "n": 256,
+          "digits": 558,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 2690,
+        "exact": 0
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 2197,
+        "exact": 0
+      },
+      "mean_distinct_reads": 9.2734375,
+      "mean_distinct_writes": 4.92578125,
+      "gate_zero": 0.0,
+      "gate_digits": 0.06989162349537761,
+      "top1_match": 0.0390625,
+      "top1_in_support": 0.150390625,
+      "diag_mass": 0.004356254425192951,
+      "digit_mass": 0.042619330973998115
+    }
+  },
+  "selective-hybrid": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.8643246705813056,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.45639050497985895,
+      "digit_mass": 0.6674511215902708
+    },
+    "full": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "2": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "3": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "4": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "5": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "6": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "7": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "8": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "9": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "10": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "11": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "12": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "13": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "14": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "16": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "24": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "32": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "48": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "64": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "96": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "128": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "192": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "256": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "384": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "512": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "768": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "1024": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "1536": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "2048": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "3072": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "4096": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "6144": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "8192": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "12288": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "16384": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "24576": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "32768": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "49152": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "65536": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "98304": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "131072": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        }
+      },
+      "within": {
+        "n": 7168,
+        "digits": 71680,
+        "exact": 7168
+      },
+      "beyond": {
+        "n": 3328,
+        "digits": 33280,
+        "exact": 3328
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.8547126707541566,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.43692014089587666,
+      "digit_mass": 0.6419633471110001
+    },
+    "variable": {
+      "seeds": [
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 2048,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 4096,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 6144,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 8192,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 12287,
+          "exact": 511
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 15856,
+          "exact": 496
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 16373,
+          "exact": 501
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 16917,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 2048,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 4096,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 6144,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 8192,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 12288,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 15872,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 16384,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 16964,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        }
+      ]
+    },
+    "probe": {
+      "seeds": [
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 2051,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "write_zero",
+          "n": 512,
+          "digits": 705,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "read_zero",
+          "n": 512,
+          "digits": 881,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "both_zero",
+          "n": 512,
+          "digits": 1109,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "memory_off",
+          "n": 512,
+          "digits": 651,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8193,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 2051,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "write_zero",
+          "n": 512,
+          "digits": 674,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "read_zero",
+          "n": 512,
+          "digits": 778,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "both_zero",
+          "n": 512,
+          "digits": 1109,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8191,
+          "M": 10,
+          "P": 0,
+          "condition": "memory_off",
+          "n": 512,
+          "digits": 651,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8193,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        }
+      ]
+    }
+  },
+  "selective-leak": {
+    "seeds": [
+      1
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        1
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "128": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "1024": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "2048": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "8192": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "131072": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 7680,
+        "exact": 768
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 7680,
+        "exact": 768
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9311246875526195,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.48845183236493683,
+      "digit_mass": 0.7417063553659744
+    }
+  },
+  "selective-limit": {
+    "seeds": [
+      1
+    ],
+    "train": 0.75096875,
+    "copy_eval": {
+      "seeds": [
+        1
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 2094,
+          "exact": 72
+        },
+        "128": {
+          "n": 256,
+          "digits": 1787,
+          "exact": 59
+        },
+        "1024": {
+          "n": 256,
+          "digits": 1792,
+          "exact": 59
+        },
+        "2048": {
+          "n": 256,
+          "digits": 1782,
+          "exact": 53
+        },
+        "8192": {
+          "n": 256,
+          "digits": 1826,
+          "exact": 63
+        },
+        "131072": {
+          "n": 256,
+          "digits": 1784,
+          "exact": 59
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 5673,
+        "exact": 190
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 5392,
+        "exact": 175
+      },
+      "mean_distinct_reads": 9.0,
+      "mean_distinct_writes": 7.73828125,
+      "gate_zero": 0.0,
+      "gate_digits": 0.575957930760228,
+      "top1_match": 0.43359375,
+      "top1_in_support": 0.84375,
+      "diag_mass": 0.18022886777836153,
+      "digit_mass": 0.4788200937315496
+    }
+  },
+  "selective-margin": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9832907062506081,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.5642146849855801,
+      "digit_mass": 0.7982258633170303
+    },
+    "confirm": [
+      {
+        "T": 32771,
+        "M": 10,
+        "n": 1024,
+        "contextual": {
+          "exact": 1024,
+          "digits": 10240
+        },
+        "margin": {
+          "exact": 1024,
+          "digits": 10240
+        }
+      },
+      {
+        "T": 4127,
+        "M": 15,
+        "n": 1024,
+        "contextual": {
+          "exact": 768,
+          "digits": 13002
+        },
+        "margin": {
+          "exact": 1024,
+          "digits": 15360
+        }
+      },
+      {
+        "T": 4127,
+        "M": 20,
+        "n": 1024,
+        "contextual": {
+          "exact": 768,
+          "digits": 18063
+        },
+        "margin": {
+          "exact": 1024,
+          "digits": 20480
+        }
+      },
+      {
+        "T": 4127,
+        "M": 28,
+        "n": 1024,
+        "contextual": {
+          "exact": 516,
+          "digits": 24360
+        },
+        "margin": {
+          "exact": 1024,
+          "digits": 28672
+        }
+      },
+      {
+        "T": 4127,
+        "M": 30,
+        "n": 1024,
+        "contextual": {
+          "exact": 516,
+          "digits": 26101
+        },
+        "margin": {
+          "exact": 1024,
+          "digits": 30720
+        }
+      },
+      {
+        "T": 4127,
+        "M": 32,
+        "n": 1024,
+        "contextual": {
+          "exact": 512,
+          "digits": 27719
+        },
+        "margin": {
+          "exact": 1024,
+          "digits": 32768
+        }
+      }
+    ],
+    "variable": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31736,
+          "exact": 1016
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32766,
+          "exact": 1022
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33912,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31744,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32768,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33928,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    }
+  },
+  "selective-mild": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 0.3493359375,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 4211,
+          "exact": 0
+        },
+        "128": {
+          "n": 1024,
+          "digits": 3362,
+          "exact": 0
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 2853,
+          "exact": 0
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 2764,
+          "exact": 0
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 2340,
+          "exact": 0
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 1822,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 10426,
+        "exact": 0
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 6926,
+        "exact": 0
+      },
+      "mean_distinct_reads": 2.1162109375,
+      "mean_distinct_writes": 4.2451171875,
+      "gate_zero": 0.27221653409955354,
+      "gate_digits": 0.4680334744658694,
+      "top1_match": 0.0130859375,
+      "top1_in_support": 0.0578125,
+      "diag_mass": 0.0003382170463466185,
+      "digit_mass": 0.005149427059693421
+    }
+  },
+  "selective-push": {
+    "seeds": [
+      0,
+      1
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1
+      ],
+      "scores": {
+        "1": {
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        "128": {
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        "1024": {
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        "2048": {
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        "8192": {
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        },
+        "131072": {
+          "n": 512,
+          "digits": 5120,
+          "exact": 512
+        }
+      },
+      "within": {
+        "n": 1536,
+        "digits": 15360,
+        "exact": 1536
+      },
+      "beyond": {
+        "n": 1536,
+        "digits": 15360,
+        "exact": 1536
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.8863082646218856,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.4708470321494468,
+      "digit_mass": 0.7113313539228856
+    }
+  },
+  "selective-quiet": {
+    "seeds": [
+      0
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "128": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "1024": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "2048": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "8192": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        },
+        "131072": {
+          "n": 256,
+          "digits": 2560,
+          "exact": 256
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 7680,
+        "exact": 768
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 7680,
+        "exact": 768
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.946020830215366,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.48682809629830304,
+      "digit_mass": 0.7435236277392964
+    }
+  },
+  "selective-read": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train": 1.0,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": {
+        "1": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "128": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "1024": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "2048": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "8192": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        "131072": {
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      },
+      "within": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "beyond": {
+        "n": 3072,
+        "digits": 30720,
+        "exact": 3072
+      },
+      "mean_distinct_reads": 10.0,
+      "mean_distinct_writes": 10.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.9832907062506081,
+      "top1_match": 1.0,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.5642146849855801,
+      "digit_mass": 0.7982258633170303
+    },
+    "variable": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rows": [
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31736,
+          "exact": 1016
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32766,
+          "exact": 1022
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33912,
+          "exact": 0
+        },
+        {
+          "task": "copying",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 4,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 4096,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 8,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 8192,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 12,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 12288,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 16,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 16384,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 24,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 24576,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 31,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 31744,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 32,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 32768,
+          "exact": 1024
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 40,
+          "P": 0,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 33928,
+          "exact": 0
+        },
+        {
+          "task": "selective",
+          "T": 8192,
+          "M": 10,
+          "P": 2048,
+          "condition": "normal",
+          "n": 1024,
+          "digits": 10240,
+          "exact": 1024
+        }
+      ]
+    }
+  },
+  "selective-relaxed": {
+    "seeds": [
+      0
+    ],
+    "train": 0.4326875,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 1317,
+          "exact": 0
+        },
+        "128": {
+          "n": 256,
+          "digits": 1135,
+          "exact": 0
+        },
+        "1024": {
+          "n": 256,
+          "digits": 710,
+          "exact": 0
+        },
+        "2048": {
+          "n": 256,
+          "digits": 624,
+          "exact": 0
+        },
+        "8192": {
+          "n": 256,
+          "digits": 498,
+          "exact": 0
+        },
+        "131072": {
+          "n": 256,
+          "digits": 349,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 3162,
+        "exact": 0
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 1471,
+        "exact": 0
+      },
+      "mean_distinct_reads": 1.0,
+      "mean_distinct_writes": 8.90234375,
+      "gate_zero": 0.005132438624962598,
+      "gate_digits": 0.718519573463891,
+      "top1_match": 0.0265625,
+      "top1_in_support": 0.109765625,
+      "diag_mass": 0.009233382062757312,
+      "digit_mass": 0.09668197350197011
+    }
+  },
+  "selective-soft": {
+    "seeds": [
+      0
+    ],
+    "train": 0.68090625,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 1907,
+          "exact": 28
+        },
+        "128": {
+          "n": 256,
+          "digits": 1754,
+          "exact": 38
+        },
+        "1024": {
+          "n": 256,
+          "digits": 1659,
+          "exact": 23
+        },
+        "2048": {
+          "n": 256,
+          "digits": 1606,
+          "exact": 19
+        },
+        "8192": {
+          "n": 256,
+          "digits": 1638,
+          "exact": 22
+        },
+        "131072": {
+          "n": 256,
+          "digits": 1600,
+          "exact": 19
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 5320,
+        "exact": 89
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 4844,
+        "exact": 60
+      },
+      "mean_distinct_reads": 9.0,
+      "mean_distinct_writes": 8.66796875,
+      "gate_zero": 0.0,
+      "gate_digits": 0.7811659411105211,
+      "top1_match": 0.20625,
+      "top1_in_support": 0.72734375,
+      "diag_mass": 0.13712368328777208,
+      "digit_mass": 0.5054741830763859
+    }
+  },
+  "selective-sparse": {
+    "seeds": [
+      0
+    ],
+    "train": 0.304796875,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 1116,
+          "exact": 0
+        },
+        "128": {
+          "n": 256,
+          "digits": 594,
+          "exact": 0
+        },
+        "1024": {
+          "n": 256,
+          "digits": 574,
+          "exact": 0
+        },
+        "2048": {
+          "n": 256,
+          "digits": 559,
+          "exact": 0
+        },
+        "8192": {
+          "n": 256,
+          "digits": 528,
+          "exact": 0
+        },
+        "131072": {
+          "n": 256,
+          "digits": 449,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 2284,
+        "exact": 0
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 1536,
+        "exact": 0
+      },
+      "mean_distinct_reads": 1.0,
+      "mean_distinct_writes": 8.66796875,
+      "gate_zero": 0.5445592347661561,
+      "gate_digits": 0.5730267762974677,
+      "top1_match": 0.055859375,
+      "top1_in_support": 0.150390625,
+      "diag_mass": 2.591658581005661e-05,
+      "digit_mass": 0.00025916585819157683
+    }
+  },
+  "selective-split": {
+    "seeds": [
+      0,
+      1
+    ],
+    "train": 0.995984375,
+    "copy_eval": {
+      "seeds": [
+        0,
+        1
+      ],
+      "scores": {
+        "1": {
+          "n": 512,
+          "digits": 5105,
+          "exact": 498
+        },
+        "128": {
+          "n": 512,
+          "digits": 5098,
+          "exact": 492
+        },
+        "1024": {
+          "n": 512,
+          "digits": 5098,
+          "exact": 491
+        },
+        "2048": {
+          "n": 512,
+          "digits": 5095,
+          "exact": 488
+        },
+        "8192": {
+          "n": 512,
+          "digits": 5102,
+          "exact": 494
+        },
+        "131072": {
+          "n": 512,
+          "digits": 5097,
+          "exact": 489
+        }
+      },
+      "within": {
+        "n": 1536,
+        "digits": 15301,
+        "exact": 1481
+      },
+      "beyond": {
+        "n": 1536,
+        "digits": 15294,
+        "exact": 1471
+      },
+      "mean_distinct_reads": 9.0,
+      "mean_distinct_writes": 9.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.8617124136245309,
+      "top1_match": 0.75,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.37058104480053544,
+      "digit_mass": 0.6985723155048167
+    }
+  },
+  "selective-token": {
+    "seeds": [
+      0
+    ],
+    "train": 0.332109375,
+    "copy_eval": {
+      "seeds": [
+        0
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 1283,
+          "exact": 1
+        },
+        "128": {
+          "n": 256,
+          "digits": 599,
+          "exact": 0
+        },
+        "1024": {
+          "n": 256,
+          "digits": 590,
+          "exact": 0
+        },
+        "2048": {
+          "n": 256,
+          "digits": 593,
+          "exact": 0
+        },
+        "8192": {
+          "n": 256,
+          "digits": 552,
+          "exact": 0
+        },
+        "131072": {
+          "n": 256,
+          "digits": 508,
+          "exact": 0
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 2472,
+        "exact": 1
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 1653,
+        "exact": 0
+      },
+      "mean_distinct_reads": 1.0,
+      "mean_distinct_writes": 8.66796875,
+      "gate_zero": 0.2735744120640032,
+      "gate_digits": 0.5613410091014647,
+      "top1_match": 0.0140625,
+      "top1_in_support": 0.136328125,
+      "diag_mass": 0.00014369460581302405,
+      "digit_mass": 0.0014369460588776945
+    }
+  },
+  "selective-warm": {
+    "seeds": [
+      1
+    ],
+    "train": 0.99640625,
+    "copy_eval": {
+      "seeds": [
+        1
+      ],
+      "scores": {
+        "1": {
+          "n": 256,
+          "digits": 2550,
+          "exact": 248
+        },
+        "128": {
+          "n": 256,
+          "digits": 2550,
+          "exact": 247
+        },
+        "1024": {
+          "n": 256,
+          "digits": 2551,
+          "exact": 248
+        },
+        "2048": {
+          "n": 256,
+          "digits": 2550,
+          "exact": 246
+        },
+        "8192": {
+          "n": 256,
+          "digits": 2551,
+          "exact": 247
+        },
+        "131072": {
+          "n": 256,
+          "digits": 2549,
+          "exact": 246
+        }
+      },
+      "within": {
+        "n": 768,
+        "digits": 7651,
+        "exact": 743
+      },
+      "beyond": {
+        "n": 768,
+        "digits": 7650,
+        "exact": 739
+      },
+      "mean_distinct_reads": 9.0,
+      "mean_distinct_writes": 9.0,
+      "gate_zero": 0.0,
+      "gate_digits": 0.8754241334408335,
+      "top1_match": 0.8,
+      "top1_in_support": 1.0,
+      "diag_mass": 0.3766199270971151,
+      "digit_mass": 0.7057887794589773
+    }
+  }
+}
