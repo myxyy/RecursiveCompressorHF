@@ -1,0 +1,1267 @@
+{
+  "training_replayed": true,
+  "runs": {
+    "copying-0": {
+      "checkpoint_sha256": "dced550ce8a68e54e3bc0c45fd76967402bf85e3f183b5a5b09d41d7a90803c6",
+      "steps": 1600,
+      "tokens": 30544768,
+      "parameters": 227537,
+      "peak_bytes": 3764803584,
+      "seconds": 185.90647646298748,
+      "max_length": 2044,
+      "data_sha256": "9e9d14ee5b75726532de183a19ed2bb05761111bad5fd3c9454dd328c54b60d9",
+      "inactive": [
+        0
+      ],
+      "diagnostics": {
+        "marker_lag_weights": [
+          0.00044714848627336323,
+          3.4357050026301295e-05,
+          6.716655479976907e-05,
+          5.709001925424673e-05,
+          2.483151365595404e-05,
+          4.490655192057602e-05,
+          1.2219405107316561e-05,
+          4.66065393993631e-05,
+          0.00013174260675441474,
+          0.0011661966564133763,
+          0.9976551532745361,
+          5.734659862355329e-05,
+          4.959016587235965e-05,
+          3.204802851541899e-05,
+          5.6922301155282184e-05,
+          0.00011669532977975905
+        ],
+        "top_lag": 11,
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 64,
+              "digits": 640
+            }
+          },
+          "all_active": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 92
+            }
+          },
+          "no_order": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 92
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 323
+            }
+          }
+        }
+      }
+    },
+    "selective-copying-0": {
+      "checkpoint_sha256": "591ed8dc0c64ce13dcd2fd2603eaea8965e614e0b08aac2675980a1ca28d7d78",
+      "steps": 1600,
+      "tokens": 26823936,
+      "parameters": 227537,
+      "peak_bytes": 3872827904,
+      "seconds": 168.89117916300893,
+      "max_length": 2045,
+      "data_sha256": "f416f2b1cdd6d908a122ec6bef03ea7afb57015a442385910b89bb17fd41ef6f",
+      "inactive": [
+        0
+      ],
+      "diagnostics": {
+        "marker_lag_weights": [
+          0.001023382879793644,
+          0.00018392023048363626,
+          0.0006648317212238908,
+          0.00045863393461331725,
+          0.00021815774380229414,
+          0.0003052779647987336,
+          0.00013264369044918567,
+          0.0009357407107017934,
+          0.00172773702070117,
+          0.009595486335456371,
+          0.9829878807067871,
+          0.0002521589631214738,
+          0.00028818362625315785,
+          0.00018317173817194998,
+          0.00033423028071410954,
+          0.0007085616234689951
+        ],
+        "top_lag": 11,
+        "probes": {
+          "intact": {
+            "selective-copying": {
+              "n": 64,
+              "exact": 64,
+              "digits": 640
+            }
+          },
+          "all_active": {
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 92
+            }
+          },
+          "no_order": {
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 92
+            }
+          },
+          "no_successor": {
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 112
+            }
+          }
+        }
+      }
+    },
+    "selective-copying-1": {
+      "checkpoint_sha256": "0d1c4a4ed745a22575a568eacba43d73f311d2c0aadc59d5a888cbecf17bd2c0",
+      "steps": 1600,
+      "tokens": 26604800,
+      "parameters": 227537,
+      "peak_bytes": 3812592640,
+      "seconds": 168.5588590069965,
+      "max_length": 2007,
+      "data_sha256": "e27e1b0ce8756e327ea77f55893069b66dd67533076839ff72de9a7b53b7b2dc",
+      "inactive": [
+        0
+      ],
+      "diagnostics": {
+        "marker_lag_weights": [
+          0.0021794065833091736,
+          5.178810533834621e-05,
+          0.00011199936852790415,
+          0.00028232569457031786,
+          0.0002703449863474816,
+          0.0001388600649079308,
+          5.1188610086683184e-05,
+          0.000134691406856291,
+          0.00012287779827602208,
+          0.0006801983690820634,
+          0.9956283569335938,
+          3.6530102079268545e-05,
+          8.06015232228674e-05,
+          3.313411434646696e-05,
+          8.538553083781153e-05,
+          0.00011222495959373191
+        ],
+        "top_lag": 11,
+        "probes": {
+          "intact": {
+            "selective-copying": {
+              "n": 64,
+              "exact": 64,
+              "digits": 640
+            }
+          },
+          "all_active": {
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 80
+            }
+          },
+          "no_order": {
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 76
+            }
+          },
+          "no_successor": {
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 151
+            }
+          }
+        }
+      }
+    },
+    "dialogue-0": {
+      "checkpoint_sha256": "364c36c10ca8286f3f46ad78c91fb5b6b5fb8ea4b1c7130d50e637bd2ba3068e",
+      "steps": 1600,
+      "tokens": 24760320,
+      "parameters": 237905,
+      "peak_bytes": 884187136,
+      "seconds": 119.42923096299637,
+      "max_length": 2048,
+      "data_sha256": "af37c74a834e0a8bc6262239a1b00cdfb7d4e3b5d702a8cf4f046d08b2cbccc6",
+      "inactive": [],
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 541,
+            "accuracy": 0.9981549815498155,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1061,
+            "accuracy": 0.9990583804143126,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2200,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4363,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8624,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17307,
+          "accuracy": 0.999884453174649,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "diagnostics": {
+        "eot_write": 0.009125598706305027,
+        "min_value_write": 0.8746918439865112,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69864,
+          "changed": 0,
+          "sequential_length": 9216,
+          "turns": 1227,
+          "reference_turns": 1227,
+          "identical": true
+        },
+        "probes": {
+          "intact": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 6582
+            }
+          },
+          "all_active": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 6582
+            }
+          },
+          "no_order": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 2707
+            }
+          },
+          "no_successor": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 400
+            }
+          }
+        }
+      }
+    },
+    "dialogue-1": {
+      "checkpoint_sha256": "5d22a5bfcc5036f29fee385d2aed74cd5ca222246e5fdbce03a6ed68927b9caa",
+      "steps": 1600,
+      "tokens": 24190976,
+      "parameters": 237905,
+      "peak_bytes": 884187136,
+      "seconds": 118.30118900799425,
+      "max_length": 2048,
+      "data_sha256": "4e76c0059075dfd8bd840db8932e6067b2e92e86d6d3bc44666d10138d201792",
+      "inactive": [],
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1062,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2200,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4363,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8623,
+            "accuracy": 0.9998840445269017,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17308,
+          "accuracy": 0.9999422265873246,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "diagnostics": {
+        "eot_write": 0.01825842633843422,
+        "min_value_write": 0.889761745929718,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69864,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 6582
+            }
+          },
+          "all_active": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 6582
+            }
+          },
+          "no_order": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 5037
+            }
+          },
+          "no_successor": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 419
+            }
+          }
+        }
+      }
+    },
+    "dialogue-2": {
+      "checkpoint_sha256": "bf35b812c0f0694cf71c4fdaa267585fd139b8de8587a55be6d3123d36d66de6",
+      "steps": 1600,
+      "tokens": 24465408,
+      "parameters": 237905,
+      "peak_bytes": 884187136,
+      "seconds": 118.88775315601379,
+      "max_length": 2048,
+      "data_sha256": "8624cdcfdf1de065fd66185736feb3c8c380dbd139df72d46d76d3ee659a055e",
+      "inactive": [],
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1060,
+            "accuracy": 0.9981167608286252,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2200,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4363,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8624,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17307,
+          "accuracy": 0.999884453174649,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "diagnostics": {
+        "eot_write": 0.005201419349759817,
+        "min_value_write": 0.84137362241745,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69864,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 6582
+            }
+          },
+          "all_active": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 6582
+            }
+          },
+          "no_order": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 990
+            }
+          },
+          "no_successor": {
+            "dialogue": {
+              "n": 6582,
+              "exact": 368
+            }
+          }
+        }
+      }
+    },
+    "joint-0": {
+      "checkpoint_sha256": "deca5d317cb252ee6411969bc3ff03b1977a8a99af9e1ae2fca14c7404861e3a",
+      "steps": 2400,
+      "tokens": 41446848,
+      "parameters": 237905,
+      "peak_bytes": 3929678848,
+      "seconds": 241.5012721879757,
+      "max_length": 2048,
+      "data_sha256": "f1aa45ccf42e9e8966d4d42c676ede991abac8f1a63c60e6afd0d19e5b27aede",
+      "inactive": [
+        0
+      ],
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1061,
+            "accuracy": 0.9990583804143126,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2200,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4362,
+            "accuracy": 0.99977079990832,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8623,
+            "accuracy": 0.9998840445269017,
+            "format_errors": 1,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17306,
+          "accuracy": 0.9998266797619736,
+          "format_errors": 1,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          4,
+          2,
+          2,
+          3
+        ]
+      },
+      "dialogue-bf16": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1061,
+            "accuracy": 0.9990583804143126,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2200,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4362,
+            "accuracy": 0.99977079990832,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8623,
+            "accuracy": 0.9998840445269017,
+            "format_errors": 1,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17306,
+          "accuracy": 0.9998266797619736,
+          "format_errors": 1,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          4,
+          2,
+          2,
+          3
+        ]
+      },
+      "diagnostics": {
+        "marker_lag_weights": [
+          0.0006396265234798193,
+          0.0006549534155055881,
+          0.0005090365302748978,
+          0.00025423604529350996,
+          0.00046773607027716935,
+          0.0009062705212272704,
+          0.0006219443748705089,
+          0.0006796558736823499,
+          0.0008024745620787144,
+          0.001613963395357132,
+          0.9912910461425781,
+          0.0002473541535437107,
+          0.00029875102336518466,
+          0.000260041793808341,
+          0.00028183235554024577,
+          0.0004709929635282606
+        ],
+        "top_lag": 11,
+        "eot_write": 0.008119864389300346,
+        "min_value_write": 0.9044963717460632,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69863,
+          "changed": 0,
+          "sequential_length": 9216,
+          "turns": 1227,
+          "reference_turns": 1227,
+          "identical": true
+        },
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 64,
+              "digits": 640
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 64,
+              "digits": 640
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6581
+            }
+          },
+          "all_active": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 98
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 98
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6581
+            }
+          },
+          "no_order": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 92
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 92
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 489
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 406
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 406
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 354
+            }
+          }
+        }
+      }
+    },
+    "joint-1": {
+      "checkpoint_sha256": "7d4ecd4c7edc9eddc2c80966a5b3c4fd797e8cca1e216950619740b092533e80",
+      "steps": 2400,
+      "tokens": 39202880,
+      "parameters": 237905,
+      "peak_bytes": 3828272128,
+      "seconds": 230.39526678901166,
+      "max_length": 2048,
+      "data_sha256": "0d788d5a05da184794481797e772a9e026391b9cd35b7bbaa15969de82fcfc96",
+      "inactive": [
+        0
+      ],
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1061,
+            "accuracy": 0.9990583804143126,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2199,
+            "accuracy": 0.9995454545454545,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4363,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8623,
+            "accuracy": 0.9998840445269017,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17306,
+          "accuracy": 0.9998266797619736,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          3,
+          2,
+          3,
+          2
+        ]
+      },
+      "dialogue-bf16": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1061,
+            "accuracy": 0.9990583804143126,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2199,
+            "accuracy": 0.9995454545454545,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4363,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8623,
+            "accuracy": 0.9998840445269017,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17306,
+          "accuracy": 0.9998266797619736,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          3,
+          2,
+          3,
+          2
+        ]
+      },
+      "diagnostics": {
+        "marker_lag_weights": [
+          0.0023598712868988514,
+          0.0007081494550220668,
+          0.0005628014914691448,
+          0.00030216260347515345,
+          0.0008426611311733723,
+          0.0007301914738491178,
+          0.0004285620234441012,
+          0.00025439332239329815,
+          0.0004961852682754397,
+          0.0007990810554474592,
+          0.9911921620368958,
+          0.00019664458523038775,
+          0.0002930093614850193,
+          0.00035457214107736945,
+          0.00024059164570644498,
+          0.00023893686011433601
+        ],
+        "top_lag": 11,
+        "eot_write": 0.0281116534024477,
+        "min_value_write": 0.8801500201225281,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69864,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 64,
+              "digits": 640
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 64,
+              "digits": 640
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6580
+            }
+          },
+          "all_active": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 91
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 91
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6580
+            }
+          },
+          "no_order": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 80
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 80
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6300
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 4,
+              "digits": 469
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 4,
+              "digits": 470
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 419
+            }
+          }
+        }
+      }
+    },
+    "joint-2": {
+      "checkpoint_sha256": "0bf6dfa35ab21355b2c09e0496f53e0294169baaeedad5ccc0e35d4990bfe3f4",
+      "steps": 2400,
+      "tokens": 42907392,
+      "parameters": 237905,
+      "peak_bytes": 3889120256,
+      "seconds": 250.74896371201612,
+      "max_length": 2048,
+      "data_sha256": "942157ebc96fa5f785e638056b326ba5479862bb60ac555081a7c5b1c7c06020",
+      "inactive": [
+        0
+      ],
+      "dialogue": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1062,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2200,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4363,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8624,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17309,
+          "accuracy": 1.0,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "dialogue-bf16": {
+        "windows": {
+          "0-2048": {
+            "questions": 518,
+            "correct": 518,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "2048-4096": {
+            "questions": 542,
+            "correct": 542,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "4096-8192": {
+            "questions": 1062,
+            "correct": 1062,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "8192-16384": {
+            "questions": 2200,
+            "correct": 2200,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "16384-32768": {
+            "questions": 4363,
+            "correct": 4363,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          },
+          "32768-65536": {
+            "questions": 8624,
+            "correct": 8624,
+            "accuracy": 1.0,
+            "format_errors": 0,
+            "interrupted": 0
+          }
+        },
+        "overall": {
+          "questions": 17309,
+          "correct": 17309,
+          "accuracy": 1.0,
+          "format_errors": 0,
+          "interrupted": 0
+        },
+        "stress": {
+          "correct": 128,
+          "questions": 128,
+          "min_gap": 41177,
+          "max_gap": 41501
+        },
+        "get_correct": 4131,
+        "get_count": 4131,
+        "passes": [
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      "diagnostics": {
+        "marker_lag_weights": [
+          0.0019248627359047532,
+          0.0014545306330546737,
+          0.000545382674317807,
+          0.0007825090433470905,
+          0.0016196237411350012,
+          0.0007733803940936923,
+          0.0006954206619411707,
+          0.0005543541046790779,
+          0.0008158656419254839,
+          0.00231873313896358,
+          0.9870285987854004,
+          0.00022547760454472154,
+          0.00032069787266664207,
+          0.0002960556303150952,
+          0.0004752027161885053,
+          0.0001692890073172748
+        ],
+        "top_lag": 11,
+        "eot_write": 0.010383824817836285,
+        "min_value_write": 0.8653782606124878,
+        "feedback": {
+          "chunk": 997,
+          "response_tokens": 69864,
+          "changed": 0
+        },
+        "probes": {
+          "intact": {
+            "copying": {
+              "n": 64,
+              "exact": 64,
+              "digits": 640
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 64,
+              "digits": 640
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6581
+            }
+          },
+          "all_active": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 72
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 72
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 6581
+            }
+          },
+          "no_order": {
+            "copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 80
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 0,
+              "digits": 80
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 2043
+            }
+          },
+          "no_successor": {
+            "copying": {
+              "n": 64,
+              "exact": 1,
+              "digits": 397
+            },
+            "selective-copying": {
+              "n": 64,
+              "exact": 1,
+              "digits": 398
+            },
+            "dialogue": {
+              "n": 6582,
+              "exact": 389
+            }
+          }
+        }
+      }
+    }
+  }
+}
